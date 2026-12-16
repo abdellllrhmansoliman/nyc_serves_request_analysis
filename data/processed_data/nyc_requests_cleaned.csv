@@ -1,0 +1,1094 @@
+unique_key,created_date,closed_date,agency,agency_name,complaint_type,descriptor,location_type,street_name,borough,status
+71477508,2026-12-15T01:51:12.000,2026-12-15T01:52:48.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,WALL STREET,MANHATTAN,Closed
+71470239,2026-12-15T01:49:21.000,2026-12-15T01:52:06.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,WALL STREET,MANHATTAN,Closed
+71471473,2026-12-15T01:48:05.000,2026-12-15T02:02:42.000,NYPD,New York City Police Department,Illegal Parking,Blocked Bike Lane,Street/Sidewalk,LAFAYETTE AVENUE,BROOKLYN,Closed
+71472793,2026-12-15T01:37:55.000,2026-12-15T01:39:25.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,83 STREET,BROOKLYN,Closed
+71477305,2026-12-15T01:33:52.000,2026-12-15T01:55:49.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,AVENUE B,MANHATTAN,Closed
+71471411,2026-12-15T01:29:59.000,2026-12-15T01:59:02.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,CARROLL STREET,BROOKLYN,Closed
+71478575,2026-12-15T01:28:53.000,2026-12-15T01:49:02.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,MULBERRY STREET,MANHATTAN,Closed
+71477537,2026-12-15T01:28:28.000,2026-12-15T01:30:59.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,157 STREET,QUEENS,Closed
+71470383,2026-12-15T01:25:22.000,2026-12-15T01:59:02.000,NYPD,New York City Police Department,Noise - Vehicle,Engine Idling,Street/Sidewalk,WEST 58 STREET,MANHATTAN,Closed
+71475834,2026-12-15T01:25:12.000,2026-12-15T01:31:15.000,NYPD,New York City Police Department,Illegal Parking,Commercial Overnight Parking,Street/Sidewalk,CORNELIA STREET,BROOKLYN,Closed
+71470256,2026-12-15T01:13:14.000,2026-12-15T01:22:25.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,76 STREET,QUEENS,Closed
+71470316,2026-12-15T01:12:38.000,2026-12-15T02:02:28.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,103 STREET,QUEENS,Closed
+71469864,2026-12-15T01:10:59.000,2026-12-15T01:30:20.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,EAST 211 STREET,BRONX,Closed
+71471719,2026-12-15T01:06:28.000,2026-12-15T01:55:49.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,NAVY WALK,BROOKLYN,Closed
+71479105,2026-12-15T01:04:38.000,2026-12-15T02:02:33.000,NYPD,New York City Police Department,Noise - Commercial,Loud Music/Party,Store/Commercial,CORONA AVENUE,QUEENS,Closed
+71479927,2026-12-15T01:04:01.000,2026-12-15T01:35:13.000,DSNY,Department of Sanitation,Commercial Disposal Complaint,Waste Disposal,Sidewalk,BROADWAY,MANHATTAN,Closed
+71478791,2026-12-15T01:01:22.000,2026-12-15T01:10:25.000,NYPD,New York City Police Department,Noise - Street/Sidewalk,Loud Music/Party,Street/Sidewalk,EAST 4 STREET,MANHATTAN,Closed
+71474812,2026-12-15T00:56:33.000,2026-12-15T01:31:41.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,WEST 153 STREET,MANHATTAN,Closed
+71476055,2026-12-15T00:56:10.000,2026-12-15T01:03:00.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,WASHINGTON AVENUE,BRONX,Closed
+71478792,2026-12-15T00:55:09.000,2026-12-15T01:10:34.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,EAST 4 STREET,MANHATTAN,Closed
+71477528,2026-12-15T00:51:50.000,2026-12-15T01:35:49.000,NYPD,New York City Police Department,Illegal Parking,Commercial Overnight Parking,Street/Sidewalk,101 AVENUE,QUEENS,Closed
+71480557,2026-12-15T00:48:16.000,2026-12-15T01:35:26.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,62 DRIVE,QUEENS,Closed
+71470314,2026-12-15T00:48:13.000,2026-12-15T02:03:00.000,NYPD,New York City Police Department,Noise - Street/Sidewalk,Loud Music/Party,Street/Sidewalk,CORONA AVENUE,QUEENS,Closed
+71471732,2026-12-15T00:47:37.000,2026-12-15T00:50:14.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,WALL STREET,MANHATTAN,Closed
+71471904,2026-12-15T00:45:53.000,2026-12-15T00:59:30.000,NYPD,New York City Police Department,Noise - Residential,Loud Television,Residential Building/House,HILLSIDE AVENUE,MANHATTAN,Closed
+71475651,2026-12-15T00:45:33.000,2026-12-15T01:35:12.000,NYPD,New York City Police Department,Noise - Commercial,Loud Music/Party,Store/Commercial,MULBERRY STREET,MANHATTAN,Closed
+71477282,2026-12-15T00:44:11.000,2026-12-15T00:53:15.000,NYPD,New York City Police Department,Noise - Vehicle,Car/Truck Horn,Street/Sidewalk,PUTNAM AVENUE,BROOKLYN,Closed
+71472729,2026-12-15T00:44:01.000,2026-12-15T01:27:00.000,NYPD,New York City Police Department,Blocked Driveway,Partial Access,Street/Sidewalk,EAST 230 STREET,BRONX,Closed
+71471728,2026-12-15T00:43:31.000,2026-12-15T01:22:29.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,EAST 143 STREET,BRONX,Closed
+71476201,2026-12-15T00:41:05.000,2026-12-15T00:59:54.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,FATHER CAPODANNO BOULEVARD,STATEN ISLAND,Closed
+71473238,2026-12-15T00:40:32.000,2026-12-15T00:46:17.000,NYPD,New York City Police Department,Non-Emergency Police Matter,Other (complaint details),Park/Playground,PLAZA 67,QUEENS,Closed
+71471759,2026-12-15T00:40:25.000,2026-12-15T01:27:00.000,NYPD,New York City Police Department,Non-Emergency Police Matter,Other (complaint details),Residential Building/House,157 STREET,QUEENS,Closed
+71476169,2026-12-15T00:40:24.000,2026-12-15T01:11:19.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,BOOTH STREET,QUEENS,Closed
+71473232,2026-12-15T00:39:53.000,2026-12-15T02:02:33.000,NYPD,New York City Police Department,Noise - Commercial,Loud Music/Party,Store/Commercial,CORONA AVENUE,QUEENS,Closed
+71480524,2026-12-15T00:38:31.000,2026-12-15T00:53:24.000,NYPD,New York City Police Department,Traffic,Drag Racing,Street/Sidewalk,PRINCE STREET,MANHATTAN,Closed
+71480286,2026-12-15T00:38:09.000,2026-12-15T01:11:54.000,NYPD,New York City Police Department,Illegal Parking,Commercial Overnight Parking,Street/Sidewalk,SCHAEFER STREET,BROOKLYN,Closed
+71472025,2026-12-15T00:37:33.000,2026-12-15T00:50:14.000,NYPD,New York City Police Department,Noise - Street/Sidewalk,Loud Music/Party,Street/Sidewalk,FRANCIS LEWIS BOULEVARD,QUEENS,Closed
+71479112,2026-12-15T00:36:41.000,2026-12-15T00:50:13.000,NYPD,New York City Police Department,Noise - Street/Sidewalk,Loud Talking,Street/Sidewalk,BELL BOULEVARD,QUEENS,Closed
+71479180,2026-12-15T00:34:04.000,2026-12-15T01:30:52.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,WEST 61 STREET,MANHATTAN,Closed
+71474411,2026-12-15T00:33:48.000,2026-12-15T01:11:48.000,NYPD,New York City Police Department,Illegal Parking,Commercial Overnight Parking,Street/Sidewalk,SCHAEFER STREET,BROOKLYN,Closed
+71474664,2026-12-15T00:33:47.000,2026-12-15T01:36:26.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,101 AVENUE,QUEENS,Closed
+71474668,2026-12-15T00:33:00.000,2026-12-15T01:03:02.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,80 STREET,QUEENS,Closed
+71477496,2026-12-15T00:32:49.000,2026-12-15T01:30:19.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,MOORE STREET,BROOKLYN,Closed
+71477289,2026-12-15T00:30:36.000,2026-12-15T01:12:20.000,NYPD,New York City Police Department,Illegal Parking,Commercial Overnight Parking,Street/Sidewalk,SCHAEFER STREET,BROOKLYN,Closed
+71480090,2026-12-15T00:28:05.000,2026-12-15T00:39:40.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,HOLLAND AVENUE,BRONX,Closed
+71473339,2026-12-15T00:26:34.000,2026-12-15T00:59:29.000,NYPD,New York City Police Department,Noise - Residential,Loud Television,Residential Building/House,HILLSIDE AVENUE,MANHATTAN,Closed
+71475833,2026-12-15T00:26:08.000,2026-12-15T01:12:29.000,NYPD,New York City Police Department,Illegal Parking,Commercial Overnight Parking,Street/Sidewalk,SCHAEFER STREET,BROOKLYN,Closed
+71471261,2026-12-15T00:25:31.000,2026-12-15T02:02:27.000,NYPD,New York City Police Department,Abandoned Vehicle,With License Plate,Street/Sidewalk,HOLLYWOOD AVENUE,BRONX,Closed
+71477303,2026-12-15T00:25:25.000,2026-12-15T00:50:14.000,NYPD,New York City Police Department,Noise - Street/Sidewalk,Loud Talking,Street/Sidewalk,ASTOR PLACE,MANHATTAN,Closed
+71470016,2026-12-15T00:25:22.000,2026-12-15T01:15:31.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,DECATUR STREET,BROOKLYN,Closed
+71480692,2026-12-15T00:23:00.000,2026-12-15T01:52:05.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,GRAMERCY PARK SOUTH,MANHATTAN,Closed
+71477702,2026-12-15T00:22:41.000,2026-12-15T00:59:29.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,WEST 180 STREET,MANHATTAN,Closed
+71475850,2026-12-15T00:22:25.000,2026-12-15T00:56:25.000,NYPD,New York City Police Department,Illegal Parking,Blocked Bike Lane,Street/Sidewalk,AVENUE C,MANHATTAN,Closed
+71477260,2026-12-15T00:21:26.000,2026-12-15T01:27:00.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,RICHMOND STREET,BROOKLYN,Closed
+71472846,2026-12-15T00:21:07.000,2026-12-15T01:52:05.000,NYPD,New York City Police Department,Noise - Commercial,Loud Music/Party,Store/Commercial,NEWKIRK PLAZA,BROOKLYN,Closed
+71472703,2026-12-15T00:20:53.000,2026-12-15T01:59:16.000,NYPD,New York City Police Department,Abandoned Vehicle,With License Plate,Street/Sidewalk,HOLLYWOOD AVENUE,BRONX,Closed
+71471413,2026-12-15T00:20:24.000,2026-12-15T01:31:07.000,NYPD,New York City Police Department,Noise - Residential,Loud Television,Residential Building/House,NEW YORK AVENUE,BROOKLYN,Closed
+71474226,2026-12-15T00:18:12.000,2026-12-15T01:19:21.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,CAMBRIDGE AVENUE,BRONX,Closed
+71474827,2026-12-15T00:17:46.000,2026-12-15T00:59:29.000,NYPD,New York City Police Department,Noise - Residential,Loud Television,Residential Building/House,HILLSIDE AVENUE,MANHATTAN,Closed
+71480057,2026-12-15T00:17:39.000,2026-12-15T01:59:17.000,NYPD,New York City Police Department,Abandoned Vehicle,With License Plate,Street/Sidewalk,HOLLYWOOD AVENUE,BRONX,Closed
+71474786,2026-12-15T00:17:19.000,2026-12-15T01:19:22.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,WEST 46 STREET,MANHATTAN,Closed
+71474698,2026-12-15T00:16:50.000,2026-12-15T01:30:30.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,75 ROAD,QUEENS,Closed
+71477556,2026-12-15T00:16:38.000,2026-12-15T00:38:57.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,226 STREET,QUEENS,Closed
+71477662,2026-12-15T00:10:42.000,2026-12-15T00:39:58.000,NYPD,New York City Police Department,Noise - Commercial,Loud Music/Party,Store/Commercial,EAST 36 STREET,MANHATTAN,Closed
+71471484,2026-12-15T00:09:33.000,2026-12-15T00:35:28.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,HIMROD STREET,BROOKLYN,Closed
+71474702,2026-12-15T00:09:00.000,2026-12-15T01:42:57.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,QUEENS STREET,QUEENS,Closed
+71474756,2026-12-15T00:08:31.000,2026-12-15T00:28:29.000,NYPD,New York City Police Department,Noise - Commercial,Loud Music/Party,Club/Bar/Restaurant,ROOSEVELT AVENUE,QUEENS,Closed
+71476104,2026-12-15T00:08:22.000,2026-12-15T01:45:58.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,211 STREET,QUEENS,Closed
+71479008,2026-12-15T00:08:10.000,2026-12-15T00:29:53.000,NYPD,New York City Police Department,Noise - Street/Sidewalk,Loud Music/Party,Street/Sidewalk,159 STREET,QUEENS,Closed
+71480625,2026-12-15T00:06:46.000,2026-12-15T01:59:06.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,XENIA STREET,QUEENS,Closed
+71480568,2026-12-15T00:05:39.000,2026-12-15T00:38:57.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,226 STREET,QUEENS,Closed
+71478764,2026-12-15T00:05:10.000,2026-12-15T00:56:26.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,KOSCIUSKO STREET,BROOKLYN,Closed
+71476082,2026-12-15T00:03:39.000,2026-12-15T00:53:16.000,NYPD,New York City Police Department,Blocked Driveway,Partial Access,Street/Sidewalk,PINEGROVE STREET,QUEENS,Closed
+71470402,2026-12-15T00:03:05.000,2026-12-15T00:25:47.000,NYPD,New York City Police Department,Noise - Street/Sidewalk,Loud Talking,Street/Sidewalk,WEST 127 STREET,MANHATTAN,Closed
+71472737,2026-12-15T00:02:44.000,2026-12-15T01:30:25.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,EAST 181 STREET,BRONX,Closed
+71470421,2026-12-15T00:01:31.000,2026-12-15T00:59:29.000,NYPD,New York City Police Department,Noise - Residential,Loud Television,Residential Building/House,HILLSIDE AVENUE,MANHATTAN,Closed
+71471287,2026-12-15T00:01:24.000,2026-12-15T01:30:19.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,EAST 181 STREET,BRONX,Closed
+71473136,2026-12-14T23:59:59.000,2026-12-15T01:02:14.000,NYPD,New York City Police Department,Noise - Residential,Loud Talking,Residential Building/House,RANDALL AVENUE,BRONX,Closed
+71474635,2026-12-14T23:59:18.000,2026-12-15T00:39:02.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,DUMONT AVENUE,BROOKLYN,Closed
+71479084,2026-12-14T23:57:58.000,2026-12-15T01:30:18.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,JACKSON AVENUE,QUEENS,Closed
+71474804,2026-12-14T23:57:54.000,2026-12-15T00:22:16.000,NYPD,New York City Police Department,Drug Activity,Use Indoor,Other,WEST 128 STREET,MANHATTAN,Closed
+71477547,2026-12-14T23:57:11.000,2026-12-15T01:06:50.000,NYPD,New York City Police Department,Noise - Residential,Loud Television,Residential Building/House,66 STREET,QUEENS,Closed
+71475821,2026-12-14T23:54:52.000,2026-12-15T01:45:58.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,MACDONOUGH STREET,BROOKLYN,Closed
+71476079,2026-12-14T23:54:43.000,2026-12-15T00:56:25.000,NYPD,New York City Police Department,Illegal Parking,Posted Parking Sign Violation,Street/Sidewalk,92 STREET,QUEENS,Closed
+71480841,2026-12-14T23:54:21.000,2026-12-15T00:05:18.000,DSNY,Department of Sanitation,Vendor Enforcement,Food Vendor,Street,8 AVENUE,BROOKLYN,Closed
+71480533,2026-12-14T23:53:16.000,2026-12-15T00:38:57.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,129 STREET,QUEENS,Closed
+71473280,2026-12-14T23:52:31.000,2026-12-15T00:42:59.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,WEED AVENUE,STATEN ISLAND,Closed
+71472708,2026-12-14T23:52:17.000,2026-12-15T01:49:00.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,SWINTON AVENUE,BRONX,Closed
+71477245,2026-12-14T23:51:37.000,2026-12-15T00:09:47.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,PROSPECT PLACE,BROOKLYN,Closed
+71474675,2026-12-14T23:51:28.000,2026-12-15T00:34:56.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,157 STREET,QUEENS,Closed
+71479023,2026-12-14T23:51:20.000,2026-12-15T01:22:25.000,NYPD,New York City Police Department,Abandoned Vehicle,With License Plate,Street/Sidewalk,78 STREET,QUEENS,Closed
+71473144,2026-12-14T23:50:58.000,2026-12-15T00:00:30.000,NYPD,New York City Police Department,Blocked Driveway,Partial Access,Street/Sidewalk,BEACH 100 STREET,QUEENS,Closed
+71469977,2026-12-14T23:50:14.000,2026-12-15T00:06:45.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,PROSPECT PLACE,BROOKLYN,Closed
+71473263,2026-12-14T23:48:23.000,2026-12-15T00:25:55.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,104 STREET,QUEENS,Closed
+71477649,2026-12-14T23:47:51.000,2026-12-15T01:45:59.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,JERSEY STREET,STATEN ISLAND,Closed
+71478695,2026-12-14T23:47:07.000,2026-12-15T01:03:02.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,MONTGOMERY STREET,BROOKLYN,Closed
+71473313,2026-12-14T23:47:04.000,2026-12-15T00:19:16.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,WEST 153 STREET,MANHATTAN,Closed
+71474211,2026-12-14T23:45:52.000,2026-12-15T02:03:33.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,HUGHES AVENUE,BRONX,Closed
+71476986,2026-12-14T23:44:17.000,2026-12-14T23:49:00.000,DEP,Department of Environmental Protection,Water Maintenance,No Water,N/A,WEST 156 STREET,MANHATTAN,Closed
+71474363,2026-12-14T23:44:01.000,2026-12-15T00:42:59.000,NYPD,New York City Police Department,Illegal Parking,Parking Permit Improper Use,Street/Sidewalk,LINCOLN AVENUE,BROOKLYN,Closed
+71471167,2026-12-14T23:43:08.000,2026-12-14T23:49:00.000,DEP,Department of Environmental Protection,Water Maintenance,No Water,N/A,WEST 156 STREET,MANHATTAN,Closed
+71469940,2026-12-14T23:40:32.000,2026-12-15T01:55:48.000,NYPD,New York City Police Department,Noise - Commercial,Loud Music/Party,Club/Bar/Restaurant,ESSEX STREET,MANHATTAN,Closed
+71475849,2026-12-14T23:40:12.000,2026-12-15T01:56:00.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,CLASSON AVENUE,BROOKLYN,Closed
+71477513,2026-12-14T23:40:09.000,2026-12-15T00:00:24.000,NYPD,New York City Police Department,Blocked Driveway,Partial Access,Street/Sidewalk,BEACH 100 STREET,QUEENS,Closed
+71470322,2026-12-14T23:37:06.000,2026-12-15T00:56:26.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,HORACE HARDING EXPRESSWAY,QUEENS,Closed
+71478573,2026-12-14T23:36:08.000,2026-12-15T00:30:33.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,WALLACE AVENUE,BRONX,Closed
+71473177,2026-12-14T23:34:30.000,2026-12-15T01:35:26.000,NYPD,New York City Police Department,Noise - Residential,Loud Television,Residential Building/House,SHILOH AVENUE,QUEENS,Closed
+71471495,2026-12-14T23:33:34.000,2026-12-15T00:43:02.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,JAY STREET,BROOKLYN,Closed
+71477268,2026-12-14T23:32:20.000,2026-12-15T00:10:13.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,ST JOHNS PLACE,BROOKLYN,Closed
+71478804,2026-12-14T23:31:51.000,2026-12-15T01:09:55.000,NYPD,New York City Police Department,Illegal Parking,Commercial Overnight Parking,Street/Sidewalk,NEWTON STREET,BROOKLYN,Closed
+71472695,2026-12-14T23:29:47.000,2026-12-15T02:00:36.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,GRAND CONCOURSE,BRONX,Closed
+71472606,2026-12-14T23:29:22.000,2026-12-14T23:32:00.000,DEP,Department of Environmental Protection,Water Maintenance,Water Main Break,Street,WEST 156 STREET,MANHATTAN,Closed
+71473290,2026-12-14T23:27:25.000,2026-12-15T00:29:48.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,1 AVENUE,MANHATTAN,Closed
+71475739,2026-12-14T23:26:38.000,2026-12-15T01:15:25.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,FLATLANDS 2 STREET,BROOKLYN,Closed
+71470420,2026-12-14T23:26:34.000,2026-12-15T00:59:30.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,HILLSIDE AVENUE,MANHATTAN,Closed
+71477213,2026-12-14T23:26:31.000,2026-12-15T00:19:15.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,REGENT PLACE,BROOKLYN,Closed
+71476992,2026-12-14T23:25:20.000,2026-12-14T23:30:00.000,DEP,Department of Environmental Protection,Water Maintenance,Leak,N/A,EASTERN PARKWAY,BROOKLYN,Closed
+71470224,2026-12-14T23:25:02.000,2026-12-15T00:03:43.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,DUMONT AVENUE,BROOKLYN,Closed
+71475830,2026-12-14T23:24:52.000,2026-12-15T00:00:40.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,COVERT STREET,BROOKLYN,Closed
+71476110,2026-12-14T23:23:40.000,2026-12-15T01:49:01.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,243 STREET,QUEENS,Closed
+71474762,2026-12-14T23:23:21.000,2026-12-14T23:41:39.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,89 STREET,QUEENS,Closed
+71471374,2026-12-14T23:23:07.000,2026-12-14T23:25:53.000,NYPD,New York City Police Department,Noise - Commercial,Loud Music/Party,Club/Bar/Restaurant,ROGERS AVENUE,BROOKLYN,Closed
+71477288,2026-12-14T23:22:45.000,2026-12-15T00:03:43.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,HIMROD STREET,BROOKLYN,Closed
+71480036,2026-12-14T23:22:44.000,2026-12-14T23:35:44.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,WEST FARMS ROAD,BRONX,Closed
+71477177,2026-12-14T23:22:16.000,2026-12-15T01:15:30.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,EAST 5 STREET,BROOKLYN,Closed
+71472820,2026-12-14T23:21:06.000,2026-12-14T23:25:53.000,NYPD,New York City Police Department,Noise - Commercial,Loud Music/Party,Club/Bar/Restaurant,ROGERS AVENUE,BROOKLYN,Closed
+71472946,2026-12-14T23:20:40.000,2026-12-15T00:46:16.000,NYPD,New York City Police Department,Noise - Commercial,Loud Music/Party,Store/Commercial,BOWERY,MANHATTAN,Closed
+71471734,2026-12-14T23:20:18.000,2026-12-15T00:25:06.000,NYPD,New York City Police Department,Noise - Commercial,Loud Music/Party,Club/Bar/Restaurant,WEST BROADWAY,MANHATTAN,Closed
+71480525,2026-12-14T23:19:44.000,2026-12-15T01:09:53.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,WEST 28 STREET,MANHATTAN,Closed
+71471756,2026-12-14T23:17:43.000,2026-12-14T23:19:53.000,NYPD,New York City Police Department,Noise - Residential,Loud Television,Residential Building/House,118 STREET,QUEENS,Closed
+71470247,2026-12-14T23:16:32.000,2026-12-15T00:00:24.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,BEACH 100 STREET,QUEENS,Closed
+71475726,2026-12-14T23:14:17.000,2026-12-15T01:22:46.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,85 STREET,BROOKLYN,Closed
+71478717,2026-12-14T23:14:08.000,2026-12-15T01:45:59.000,NYPD,New York City Police Department,Illegal Parking,Parking Permit Improper Use,Street/Sidewalk,LINWOOD STREET,BROOKLYN,Closed
+71480608,2026-12-14T23:12:40.000,2026-12-15T01:30:18.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,SKILLMAN AVENUE,QUEENS,Closed
+71477612,2026-12-14T23:11:12.000,2026-12-15T00:06:46.000,NYPD,New York City Police Department,Noise - Residential,Loud Talking,Residential Building/House,YELLOWSTONE BOULEVARD,QUEENS,Closed
+71474382,2026-12-14T23:09:57.000,2026-12-15T01:49:02.000,NYPD,New York City Police Department,Illegal Parking,Commercial Overnight Parking,Street/Sidewalk,LINWOOD STREET,BROOKLYN,Closed
+71480686,2026-12-14T23:09:47.000,2026-12-14T23:54:23.000,NYPD,New York City Police Department,Illegal Parking,Commercial Overnight Parking,Street/Sidewalk,WEED AVENUE,STATEN ISLAND,Closed
+71476219,2026-12-14T23:09:45.000,2026-12-15T00:09:54.000,NYPD,New York City Police Department,Noise - Street/Sidewalk,Loud Talking,Street/Sidewalk,1 AVENUE,MANHATTAN,Closed
+71472017,2026-12-14T23:08:35.000,2026-12-14T23:35:13.000,DSNY,Department of Sanitation,Vendor Enforcement,Food Vendor,Street,EAST 171 STREET,BRONX,Closed
+71480508,2026-12-14T23:07:58.000,2026-12-14T23:35:18.000,NYPD,New York City Police Department,Panhandling,N/A,Residential Building/House,MADISON STREET,MANHATTAN,Closed
+71473169,2026-12-14T23:07:23.000,2026-12-15T01:15:30.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,PALMETTO STREET,QUEENS,Closed
+71471848,2026-12-14T23:05:56.000,2026-12-14T23:51:15.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,82 STREET,QUEENS,Closed
+71477266,2026-12-14T23:05:40.000,2026-12-15T00:34:37.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,CARROLL STREET,BROOKLYN,Closed
+71480540,2026-12-14T23:05:20.000,2026-12-15T00:30:44.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,110 STREET,QUEENS,Closed
+71471856,2026-12-14T23:04:01.000,2026-12-14T23:22:38.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,110 STREET,QUEENS,Closed
+71473202,2026-12-14T23:03:18.000,2026-12-15T01:22:26.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,66 STREET,QUEENS,Closed
+71478694,2026-12-14T23:03:18.000,2026-12-15T01:49:01.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,SCHENECTADY AVENUE,BROOKLYN,Closed
+71474430,2026-12-14T23:03:04.000,2026-12-15T01:59:10.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,SOUTH 1 STREET,BROOKLYN,Closed
+71470017,2026-12-14T23:01:30.000,2026-12-15T00:03:43.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,DECATUR STREET,BROOKLYN,Closed
+71475991,2026-12-14T23:00:49.000,2026-12-15T01:37:10.000,DHS,Department of Homeless Services,Homeless Person Assistance,Non-Chronic,Street/Sidewalk,WEST 100 STREET,MANHATTAN,Closed
+71476258,2026-12-14T22:59:31.000,2026-12-15T02:02:28.000,NYPD,New York City Police Department,Illegal Parking,Double Parked Blocking Traffic,Street/Sidewalk,OVERLOOK TERRACE,MANHATTAN,Closed
+71477204,2026-12-14T22:59:22.000,2026-12-15T00:59:30.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,EAST 87 STREET,BROOKLYN,Closed
+71480534,2026-12-14T22:59:19.000,2026-12-15T00:46:18.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,92 AVENUE,QUEENS,Closed
+71475715,2026-12-14T22:58:32.000,2026-12-15T00:59:28.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,EAST EIGHTH STREET,BROOKLYN,Closed
+71471168,2026-12-14T22:58:06.000,2026-12-14T22:59:00.000,DEP,Department of Environmental Protection,Water Maintenance,No Water,N/A,WEST 156 STREET,MANHATTAN,Closed
+71478801,2026-12-14T22:57:58.000,2026-12-15T00:46:17.000,NYPD,New York City Police Department,Noise - Residential,Loud Talking,Residential Building/House,MORGAN AVENUE,BROOKLYN,Closed
+71477644,2026-12-14T22:56:47.000,2026-12-14T23:35:09.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,93 STREET,QUEENS,Closed
+71479166,2026-12-14T22:56:46.000,2026-12-14T23:41:39.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,SEGUINE PLACE,STATEN ISLAND,Closed
+71480271,2026-12-14T22:56:46.000,2026-12-14T23:24:08.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,KOSCIUSKO STREET,BROOKLYN,Closed
+71470266,2026-12-14T22:56:39.000,2026-12-15T00:22:18.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,GRAND AVENUE,QUEENS,Closed
+71469892,2026-12-14T22:55:53.000,2026-12-14T23:09:50.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,83 STREET,BROOKLYN,Closed
+71478596,2026-12-14T22:55:23.000,2026-12-14T23:22:40.000,NYPD,New York City Police Department,Noise - Residential,Loud Television,Residential Building/House,WEST STREET,MANHATTAN,Closed
+71476126,2026-12-14T22:54:39.000,2026-12-15T01:19:23.000,NYPD,New York City Police Department,Noise - Commercial,Loud Talking,Club/Bar/Restaurant,CENTER BOULEVARD,QUEENS,Closed
+71471388,2026-12-14T22:54:38.000,2026-12-15T01:39:56.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,78 STREET,BROOKLYN,Closed
+71469867,2026-12-14T22:53:44.000,2026-12-14T23:26:00.000,NYPD,New York City Police Department,Noise - Commercial,Car/Truck Horn,Store/Commercial,JANE STREET,MANHATTAN,Closed
+71476066,2026-12-14T22:52:48.000,2026-12-15T00:00:24.000,NYPD,New York City Police Department,Illegal Parking,Parking Permit Improper Use,Street/Sidewalk,BEACH 100 STREET,QUEENS,Closed
+71477549,2026-12-14T22:52:31.000,2026-12-15T01:27:04.000,NYPD,New York City Police Department,Illegal Parking,Posted Parking Sign Violation,Street/Sidewalk,60 AVENUE,QUEENS,Closed
+71471858,2026-12-14T22:52:25.000,2026-12-15T00:22:16.000,NYPD,New York City Police Department,Abandoned Vehicle,With License Plate,Street/Sidewalk,GREENFIELD AVENUE,STATEN ISLAND,Closed
+71480631,2026-12-14T22:51:12.000,2026-12-14T23:12:54.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,99 STREET,QUEENS,Closed
+71473469,2026-12-14T22:51:02.000,2026-12-15T00:29:32.000,NYPD,New York City Police Department,Illegal Parking,Commercial Overnight Parking,Street/Sidewalk,147 AVENUE,QUEENS,Closed
+71477530,2026-12-14T22:50:34.000,2026-12-15T00:39:37.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,132 STREET,QUEENS,Closed
+71471343,2026-12-14T22:50:33.000,2026-12-14T22:53:24.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,83 STREET,BROOKLYN,Closed
+71479054,2026-12-14T22:49:56.000,2026-12-15T00:31:14.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,72 STREET,QUEENS,Closed
+71469923,2026-12-14T22:49:48.000,2026-12-14T23:03:35.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,EAST 95 STREET,BROOKLYN,Closed
+71473131,2026-12-14T22:49:13.000,2026-12-14T22:59:44.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,WASHINGTON AVENUE,BRONX,Closed
+71473158,2026-12-14T22:48:47.000,2026-12-15T00:50:14.000,NYPD,New York City Police Department,Illegal Parking,Commercial Overnight Parking,Street/Sidewalk,97 STREET,QUEENS,Closed
+71472955,2026-12-14T22:48:34.000,2026-12-15T01:15:28.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,MESEROLE AVENUE,BROOKLYN,Closed
+71478595,2026-12-14T22:48:14.000,2026-12-14T22:56:40.000,NYPD,New York City Police Department,Noise - Vehicle,Car/Truck Horn,Street/Sidewalk,WAVERLY PLACE,MANHATTAN,Closed
+71473125,2026-12-14T22:48:02.000,2026-12-14T23:08:12.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,DEKALB AVENUE,BROOKLYN,Closed
+71477182,2026-12-14T22:47:24.000,2026-12-14T23:12:41.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,EAST 4 STREET,BROOKLYN,Closed
+71474763,2026-12-14T22:46:40.000,2026-12-14T23:56:45.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,84 STREET,QUEENS,Closed
+71473132,2026-12-14T22:46:36.000,2026-12-14T22:59:44.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,WASHINGTON AVENUE,BRONX,Closed
+71472792,2026-12-14T22:46:27.000,2026-12-14T22:48:59.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,83 STREET,BROOKLYN,Closed
+71470238,2026-12-14T22:45:58.000,2026-12-14T23:29:03.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,10 STREET,QUEENS,Closed
+71469925,2026-12-14T22:43:52.000,2026-12-14T23:19:50.000,NYPD,New York City Police Department,Noise - Commercial,Loud Music/Party,Club/Bar/Restaurant,ROGERS AVENUE,BROOKLYN,Closed
+71472705,2026-12-14T22:43:47.000,2026-12-15T01:39:27.000,NYPD,New York City Police Department,Noise - Street/Sidewalk,Loud Music/Party,Street/Sidewalk,DAVIS AVENUE,BRONX,Closed
+71474298,2026-12-14T22:43:02.000,2026-12-14T23:25:39.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,NOSTRAND AVENUE,BROOKLYN,Closed
+71476984,2026-12-14T22:42:53.000,2026-12-14T22:45:00.000,DEP,Department of Environmental Protection,Water Maintenance,Water Main Break,Street,WEST 156 STREET,MANHATTAN,Closed
+71474083,2026-12-14T22:42:38.000,2026-12-14T22:45:00.000,DEP,Department of Environmental Protection,Water Maintenance,Water Main Break,Street,WEST 156 STREET,MANHATTAN,Closed
+71480121,2026-12-14T22:42:31.000,2026-12-14T22:49:45.000,NYPD,New York City Police Department,Noise - Residential,Loud Talking,Residential Building/House,EAST 12 STREET,BROOKLYN,Closed
+71469706,2026-12-14T22:41:39.000,2026-12-14T22:44:00.000,DEP,Department of Environmental Protection,Water Maintenance,No Water,N/A,WEST 156 STREET,MANHATTAN,Closed
+71470296,2026-12-14T22:40:33.000,2026-12-15T01:36:25.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,47 STREET,QUEENS,Closed
+71471779,2026-12-14T22:40:14.000,2026-12-15T01:42:57.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,113 AVENUE,QUEENS,Closed
+71474232,2026-12-14T22:40:01.000,2026-12-14T23:04:35.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,WEST 14 STREET,MANHATTAN,Closed
+71480673,2026-12-14T22:39:50.000,2026-12-15T00:46:18.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,SAINT PAULS AVENUE,STATEN ISLAND,Closed
+71477627,2026-12-14T22:38:29.000,2026-12-14T23:16:10.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,26 AVENUE,QUEENS,Closed
+71477497,2026-12-14T22:37:32.000,2026-12-15T01:32:25.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,DELANCEY STREET,MANHATTAN,Closed
+71479030,2026-12-14T22:37:18.000,2026-12-14T23:19:46.000,NYPD,New York City Police Department,Noise - Residential,Loud Television,Residential Building/House,118 STREET,QUEENS,Closed
+71471512,2026-12-14T22:36:51.000,2026-12-15T00:03:43.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,METROPOLITAN AVENUE,BROOKLYN,Closed
+71478627,2026-12-14T22:36:46.000,2026-12-14T22:41:58.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,83 STREET,BROOKLYN,Closed
+71472747,2026-12-14T22:36:07.000,2026-12-14T23:16:29.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,MONROE STREET,MANHATTAN,Closed
+71476223,2026-12-14T22:35:53.000,2026-12-14T23:32:14.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,EAST 106 STREET,MANHATTAN,Closed
+71480275,2026-12-14T22:35:47.000,2026-12-14T23:48:06.000,NYPD,New York City Police Department,Animal-Abuse,No Shelter,House and Store,PILLING STREET,BROOKLYN,Closed
+71471859,2026-12-14T22:35:32.000,2026-12-15T00:16:14.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,BAY STREET,STATEN ISLAND,Closed
+71473299,2026-12-14T22:35:18.000,2026-12-14T23:04:58.000,NYPD,New York City Police Department,Noise - Vehicle,Car/Truck Horn,Street/Sidewalk,WEST 76 STREET,MANHATTAN,Closed
+71477146,2026-12-14T22:33:29.000,2026-12-15T00:46:52.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,EAST 27 STREET,BROOKLYN,Closed
+71480101,2026-12-14T22:32:06.000,2026-12-15T01:49:01.000,NYPD,New York City Police Department,Noise - Vehicle,Car/Truck Horn,Street/Sidewalk,SEDGWICK AVENUE,BRONX,Closed
+71469950,2026-12-14T22:31:15.000,2026-12-15T00:29:32.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,WOODRUFF AVENUE,BROOKLYN,Closed
+71470253,2026-12-14T22:29:59.000,2026-12-14T23:26:02.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,118 STREET,QUEENS,Closed
+71480621,2026-12-14T22:29:46.000,2026-12-14T23:08:11.000,NYPD,New York City Police Department,Noise - Street/Sidewalk,Loud Music/Party,Street/Sidewalk,102 STREET,QUEENS,Closed
+71470235,2026-12-14T22:29:12.000,2026-12-14T23:19:55.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,CASTLE HILL AVENUE,BRONX,Closed
+71477102,2026-12-14T22:29:10.000,2026-12-15T01:49:00.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,CRUGER AVENUE,BRONX,Closed
+71479001,2026-12-14T22:28:21.000,2026-12-14T22:49:44.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,WASHINGTON AVENUE,BRONX,Closed
+71476073,2026-12-14T22:27:57.000,2026-12-15T00:19:15.000,NYPD,New York City Police Department,Blocked Driveway,Partial Access,Street/Sidewalk,112 STREET,QUEENS,Closed
+71471342,2026-12-14T22:27:53.000,2026-12-14T22:42:16.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,83 STREET,BROOKLYN,Closed
+71474666,2026-12-14T22:27:29.000,2026-12-15T00:23:45.000,NYPD,New York City Police Department,Blocked Driveway,Partial Access,Street/Sidewalk,108 STREET,QUEENS,Closed
+71478549,2026-12-14T22:26:30.000,2026-12-15T01:06:49.000,NYPD,New York City Police Department,Illegal Parking,Commercial Overnight Parking,Street/Sidewalk,EAST 195 STREET,BRONX,Closed
+71474310,2026-12-14T22:26:19.000,2026-12-15T01:52:05.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,80 STREET,BROOKLYN,Closed
+71476245,2026-12-14T22:25:53.000,2026-12-14T23:20:10.000,NYPD,New York City Police Department,Illegal Parking,Double Parked Blocking Traffic,Street/Sidewalk,LENOX AVENUE,MANHATTAN,Closed
+71477307,2026-12-14T22:25:44.000,2026-12-15T02:02:28.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,SOUTH 1 STREET,BROOKLYN,Closed
+71473248,2026-12-14T22:25:33.000,2026-12-14T22:56:42.000,NYPD,New York City Police Department,Noise - Street/Sidewalk,Loud Music/Party,Street/Sidewalk,32 STREET,QUEENS,Closed
+71476987,2026-12-14T22:25:21.000,2026-12-14T22:28:00.000,DEP,Department of Environmental Protection,Water Maintenance,No Water,N/A,WEST 156 STREET,MANHATTAN,Closed
+71472751,2026-12-14T22:24:49.000,2026-12-15T01:32:11.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,BROADWAY,BRONX,Closed
+71469917,2026-12-14T22:24:49.000,2026-12-14T22:26:57.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,40 STREET,BROOKLYN,Closed
+71479103,2026-12-14T22:24:31.000,2026-12-14T22:39:47.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,HORACE HARDING EXPRESSWAY,QUEENS,Closed
+71480065,2026-12-14T22:24:24.000,2026-12-15T01:03:20.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,EAST 196 STREET,BRONX,Closed
+71471372,2026-12-14T22:24:17.000,2026-12-14T22:59:44.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,EAST NEW YORK AVENUE,BROOKLYN,Closed
+71478451,2026-12-14T22:23:38.000,2026-12-14T22:29:00.000,DEP,Department of Environmental Protection,Water Maintenance,No Water,N/A,WEST 155 STREET,MANHATTAN,Closed
+71473165,2026-12-14T22:23:18.000,2026-12-15T00:06:48.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,173 STREET,QUEENS,Closed
+71478452,2026-12-14T22:23:09.000,2026-12-14T22:28:00.000,DEP,Department of Environmental Protection,Water Maintenance,No Water,N/A,WEST 156 STREET,MANHATTAN,Closed
+71480717,2026-12-14T22:22:37.000,2026-12-14T23:19:52.000,NYPD,New York City Police Department,Noise - Commercial,Banging/Pounding,Store/Commercial,LENOX AVENUE,MANHATTAN,Closed
+71476178,2026-12-14T22:22:07.000,2026-12-14T23:25:59.000,NYPD,New York City Police Department,Illegal Parking,Commercial Overnight Parking,Street/Sidewalk,23 TERRACE,QUEENS,Closed
+71470330,2026-12-14T22:21:08.000,2026-12-14T23:12:43.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,QUEENS BOULEVARD,QUEENS,Closed
+71479012,2026-12-14T22:21:07.000,2026-12-15T00:19:15.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,MURRAY STREET,MANHATTAN,Closed
+71471736,2026-12-14T22:20:45.000,2026-12-14T23:35:05.000,NYPD,New York City Police Department,Illegal Parking,Posted Parking Sign Violation,Street/Sidewalk,VESTRY STREET,MANHATTAN,Closed
+71470340,2026-12-14T22:20:30.000,2026-12-14T23:00:04.000,NYPD,New York City Police Department,Blocked Driveway,Partial Access,Street/Sidewalk,33 STREET,QUEENS,Closed
+71474663,2026-12-14T22:20:13.000,2026-12-15T01:06:49.000,NYPD,New York City Police Department,Illegal Parking,Blocked Crosswalk,Street/Sidewalk,80 STREET,QUEENS,Closed
+71475595,2026-12-14T22:20:10.000,2026-12-14T22:53:14.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,BRUCKNER BOULEVARD,BRONX,Closed
+71474643,2026-12-14T22:19:57.000,2026-12-14T22:56:43.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,NOBLE AVENUE,BRONX,Closed
+71472882,2026-12-14T22:19:48.000,2026-12-14T22:36:37.000,NYPD,New York City Police Department,Noise - Vehicle,Car/Truck Music,Street/Sidewalk,STRAUSS STREET,BROOKLYN,Closed
+71477632,2026-12-14T22:19:47.000,2026-12-14T23:25:54.000,NYPD,New York City Police Department,Illegal Parking,Commercial Overnight Parking,Street/Sidewalk,23 TERRACE,QUEENS,Closed
+71479181,2026-12-14T22:18:48.000,2026-12-14T23:25:38.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,WEST END AVENUE,MANHATTAN,Closed
+71479027,2026-12-14T22:17:49.000,2026-12-15T01:15:28.000,NYPD,New York City Police Department,Blocked Driveway,Partial Access,Street/Sidewalk,86 AVENUE,QUEENS,Closed
+71477616,2026-12-14T22:16:50.000,2026-12-14T23:03:51.000,NYPD,New York City Police Department,Illegal Parking,Posted Parking Sign Violation,Street/Sidewalk,FLEET STREET,QUEENS,Closed
+71470037,2026-12-14T22:16:44.000,2026-12-15T00:50:14.000,NYPD,New York City Police Department,Abandoned Vehicle,With License Plate,Street/Sidewalk,HUMBOLDT STREET,BROOKLYN,Closed
+71476981,2026-12-14T22:16:31.000,2026-12-14T23:20:00.000,DEP,Department of Environmental Protection,Water Maintenance,Water in Basement,N/A,EAST 222 STREET,BRONX,Closed
+71471765,2026-12-14T22:16:08.000,2026-12-15T01:42:57.000,NYPD,New York City Police Department,Blocked Driveway,Partial Access,Street/Sidewalk,66 ROAD,QUEENS,Closed
+71471668,2026-12-14T22:14:47.000,2026-12-14T22:47:28.000,DHS,Department of Homeless Services,Homeless Person Assistance,Non-Chronic,Street/Sidewalk,MADISON AVENUE,MANHATTAN,Closed
+71477509,2026-12-14T22:14:40.000,2026-12-15T00:22:18.000,NYPD,New York City Police Department,Noise - Commercial,Loud Music/Party,Store/Commercial,WASHINGTON STREET,MANHATTAN,Closed
+71477659,2026-12-14T22:14:33.000,2026-12-15T01:52:32.000,NYPD,New York City Police Department,Noise - Residential,Loud Talking,Residential Building/House,EAST 20 STREET,MANHATTAN,Closed
+71478547,2026-12-14T22:13:43.000,2026-12-15T00:59:30.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,HOBART AVENUE,BRONX,Closed
+71471822,2026-12-14T22:13:30.000,2026-12-14T22:56:27.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,79 STREET,QUEENS,Closed
+71470246,2026-12-14T22:13:19.000,2026-12-15T00:23:22.000,NYPD,New York City Police Department,Blocked Driveway,Partial Access,Street/Sidewalk,BEACH 88 STREET,QUEENS,Closed
+71480269,2026-12-14T22:13:03.000,2026-12-15T00:03:43.000,NYPD,New York City Police Department,Noise - Vehicle,Car/Truck Horn,Street/Sidewalk,6 AVENUE,BROOKLYN,Closed
+71476229,2026-12-14T22:11:40.000,2026-12-14T22:33:20.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,WEST 87 STREET,MANHATTAN,Closed
+71480562,2026-12-14T22:11:21.000,2026-12-15T01:59:02.000,NYPD,New York City Police Department,Illegal Parking,Commercial Overnight Parking,Street/Sidewalk,79 STREET,QUEENS,Closed
+71475707,2026-12-14T22:10:19.000,2026-12-15T01:35:26.000,NYPD,New York City Police Department,Abandoned Vehicle,With License Plate,Street/Sidewalk,39 STREET,BROOKLYN,Closed
+71477246,2026-12-14T22:10:13.000,2026-12-14T22:49:45.000,NYPD,New York City Police Department,Illegal Parking,Unauthorized Bus Layover,Street/Sidewalk,FULTON STREET,BROOKLYN,Closed
+71471888,2026-12-14T22:10:05.000,2026-12-14T22:49:45.000,NYPD,New York City Police Department,Noise - Street/Sidewalk,Loud Music/Party,Street/Sidewalk,WEST 136 STREET,MANHATTAN,Closed
+71470175,2026-12-14T22:09:47.000,2026-12-15T01:10:04.000,DHS,Department of Homeless Services,Homeless Person Assistance,Non-Chronic,Street/Sidewalk,EAST 15 STREET,MANHATTAN,Closed
+71471729,2026-12-14T22:09:42.000,2026-12-14T22:36:46.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,HOLLAND AVENUE,BRONX,Closed
+71471866,2026-12-14T22:09:19.000,2026-12-14T22:33:32.000,NYPD,New York City Police Department,Illegal Parking,Commercial Overnight Parking,Street/Sidewalk,MANHATTAN STREET,STATEN ISLAND,Closed
+71477687,2026-12-14T22:07:41.000,2026-12-15T00:00:24.000,NYPD,New York City Police Department,Noise - Street/Sidewalk,Loud Music/Party,Street/Sidewalk,WEST 152 STREET,MANHATTAN,Closed
+71474216,2026-12-14T22:06:55.000,2026-12-14T22:20:44.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,LACONIA AVENUE,BRONX,Closed
+71480624,2026-12-14T22:06:50.000,2026-12-14T22:46:16.000,NYPD,New York City Police Department,Illegal Parking,Posted Parking Sign Violation,Street/Sidewalk,94 STREET,QUEENS,Closed
+71472852,2026-12-14T22:06:04.000,2026-12-14T23:04:04.000,NYPD,New York City Police Department,Noise - Street/Sidewalk,Loud Talking,Street/Sidewalk,MONTGOMERY STREET,BROOKLYN,Closed
+71469837,2026-12-14T22:05:44.000,2026-12-14T22:53:01.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,EDSON AVENUE,BRONX,Closed
+71472760,2026-12-14T22:05:35.000,2026-12-14T22:46:27.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,RESERVOIR OVAL,BRONX,Closed
+71476254,2026-12-14T22:05:26.000,2026-12-15T02:03:16.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,FORT WASHINGTON AVENUE,MANHATTAN,Closed
+71475761,2026-12-14T22:05:10.000,2026-12-14T23:03:57.000,NYPD,New York City Police Department,Noise - Residential,Loud Talking,Residential Building/House,MONTGOMERY STREET,BROOKLYN,Closed
+71471294,2026-12-14T22:04:54.000,2026-12-14T23:00:28.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,WALLACE AVENUE,BRONX,Closed
+71470388,2026-12-14T22:03:43.000,2026-12-15T00:56:25.000,NYPD,New York City Police Department,Noise - Street/Sidewalk,Loud Music/Party,Street/Sidewalk,CARL SCHURZ PARK,MANHATTAN,Closed
+71479016,2026-12-14T22:03:43.000,2026-12-15T00:09:47.000,NYPD,New York City Police Department,Noise - Residential,Loud Talking,Residential Building/House,BAYFIELD AVENUE,QUEENS,Closed
+71471872,2026-12-14T22:03:00.000,2026-12-15T01:27:01.000,NYPD,New York City Police Department,Noise - Street/Sidewalk,Loud Music/Party,Street/Sidewalk,WEST 49 STREET,MANHATTAN,Closed
+71477542,2026-12-14T22:02:55.000,2026-12-15T00:39:07.000,NYPD,New York City Police Department,Illegal Parking,Blocked Crosswalk,Street/Sidewalk,70 STREET,QUEENS,Closed
+71480125,2026-12-14T22:01:32.000,2026-12-14T22:56:27.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,EAST 9 STREET,BROOKLYN,Closed
+71469865,2026-12-14T22:01:26.000,2026-12-14T22:17:18.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,GRAND AVENUE,BRONX,Closed
+71474753,2026-12-14T22:00:41.000,2026-12-14T22:49:45.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,32 STREET,QUEENS,Closed
+71478581,2026-12-14T22:00:41.000,2026-12-15T01:45:59.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,WEST 197 STREET,BRONX,Closed
+71480549,2026-12-14T22:00:21.000,2026-12-14T22:36:46.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,105 AVENUE,QUEENS,Closed
+71479090,2026-12-14T22:00:08.000,2026-12-15T00:58:31.000,NYPD,New York City Police Department,Illegal Parking,Detached Trailer,Street/Sidewalk,MAURICE AVENUE,QUEENS,Closed
+71479026,2026-12-14T21:58:09.000,2026-12-15T01:03:03.000,NYPD,New York City Police Department,Blocked Driveway,Partial Access,Street/Sidewalk,80 STREET,QUEENS,Closed
+71471803,2026-12-14T21:57:57.000,2026-12-15T00:59:04.000,NYPD,New York City Police Department,Illegal Parking,Commercial Overnight Parking,Street/Sidewalk,MAURICE AVENUE,QUEENS,Closed
+71478932,2026-12-14T21:57:49.000,2026-12-15T01:41:01.000,DHS,Department of Homeless Services,Homeless Person Assistance,Non-Chronic,Residential Building/House,WATER STREET,MANHATTAN,Closed
+71480517,2026-12-14T21:57:04.000,2026-12-15T00:22:39.000,NYPD,New York City Police Department,Noise - Commercial,Loud Talking,Store/Commercial,WATTS STREET,MANHATTAN,Closed
+71479033,2026-12-14T21:57:01.000,2026-12-14T23:03:32.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,85 DRIVE,QUEENS,Closed
+71477188,2026-12-14T21:56:51.000,2026-12-14T22:42:50.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,EAST 28 STREET,BROOKLYN,Closed
+71471885,2026-12-14T21:55:10.000,2026-12-14T22:49:45.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,WEST 107 STREET,MANHATTAN,Closed
+71480667,2026-12-14T21:54:51.000,2026-12-14T22:17:12.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,71 STREET,QUEENS,Closed
+71475648,2026-12-14T21:54:13.000,2026-12-14T22:42:57.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,CRUGER AVENUE,BRONX,Closed
+71474379,2026-12-14T21:54:08.000,2026-12-15T02:02:56.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,FOUNTAIN AVENUE,BROOKLYN,Closed
+71470262,2026-12-14T21:53:54.000,2026-12-14T22:27:05.000,NYPD,New York City Police Department,Animal-Abuse,Neglected,Residential Building/House,147 PLACE,QUEENS,Closed
+71478552,2026-12-14T21:53:34.000,2026-12-15T01:52:27.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,GIFFORD AVENUE,BRONX,Closed
+71477628,2026-12-14T21:52:45.000,2026-12-14T22:39:47.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,27 STREET,QUEENS,Closed
+71480122,2026-12-14T21:52:37.000,2026-12-15T02:02:27.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,EAST 12 STREET,BROOKLYN,Closed
+71479104,2026-12-14T21:52:09.000,2026-12-14T22:13:20.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,BROADWAY,QUEENS,Closed
+71470362,2026-12-14T21:51:57.000,2026-12-15T01:03:03.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,FARRADAY STREET,STATEN ISLAND,Closed
+71480516,2026-12-14T21:51:55.000,2026-12-15T00:22:26.000,NYPD,New York City Police Department,Non-Emergency Police Matter,Other (complaint details),Street/Sidewalk,SULLIVAN STREET,MANHATTAN,Closed
+71471772,2026-12-14T21:51:26.000,2026-12-15T01:30:59.000,NYPD,New York City Police Department,Illegal Parking,Posted Parking Sign Violation,Street/Sidewalk,CALDWELL AVENUE,QUEENS,Closed
+71469862,2026-12-14T21:50:27.000,2026-12-14T21:58:47.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,MARION AVENUE,BRONX,Closed
+71469844,2026-12-14T21:50:19.000,2026-12-14T23:25:38.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,PARK AVENUE,BRONX,Closed
+71470030,2026-12-14T21:50:12.000,2026-12-14T22:30:06.000,NYPD,New York City Police Department,Noise - Commercial,Loud Music/Party,Store/Commercial,1 AVENUE,MANHATTAN,Closed
+71477503,2026-12-14T21:50:00.000,2026-12-14T22:09:23.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,CASTLE HILL AVENUE,BRONX,Closed
+71476206,2026-12-14T21:49:39.000,2026-12-14T22:13:19.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,TRYON AVENUE,STATEN ISLAND,Closed
+71470230,2026-12-14T21:48:25.000,2026-12-14T22:20:43.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,WEST 119 STREET,MANHATTAN,Closed
+71469811,2026-12-14T21:47:35.000,2026-12-15T00:46:18.000,NYPD,New York City Police Department,Illegal Parking,Double Parked Blocking Vehicle,Street/Sidewalk,WEST 164 STREET,BRONX,Closed
+71479006,2026-12-14T21:46:48.000,2026-12-14T22:05:13.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,HOLLAND AVENUE,BRONX,Closed
+71478563,2026-12-14T21:45:55.000,2026-12-14T22:13:20.000,NYPD,New York City Police Department,Illegal Parking,License Plate Obscured,Street/Sidewalk,EAST 224 STREET,BRONX,Closed
+71474652,2026-12-14T21:45:45.000,2026-12-15T00:23:41.000,NYPD,New York City Police Department,Noise - Residential,Loud Talking,Residential Building/House,WASHINGTON STREET,MANHATTAN,Closed
+71472654,2026-12-14T21:45:32.000,2026-12-14T22:50:00.000,DEP,Department of Environmental Protection,Sewer Maintenance,Backup,Sewer,WILDER AVENUE,BRONX,Closed
+71474778,2026-12-14T21:45:20.000,2026-12-14T22:02:09.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,OTIS AVENUE,STATEN ISLAND,Closed
+71474810,2026-12-14T21:45:13.000,2026-12-14T22:33:20.000,NYPD,New York City Police Department,Noise - Street/Sidewalk,Loud Music/Party,Street/Sidewalk,WEST 151 STREET,MANHATTAN,Closed
+71479120,2026-12-14T21:45:09.000,2026-12-14T22:42:48.000,NYPD,New York City Police Department,Illegal Parking,Commercial Overnight Parking,Street/Sidewalk,HORACE HARDING EXPRESSWAY,QUEENS,Closed
+71479034,2026-12-14T21:44:29.000,2026-12-14T22:06:19.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,117 STREET,QUEENS,Closed
+71470229,2026-12-14T21:44:11.000,2026-12-14T22:26:53.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,WEST 114 STREET,MANHATTAN,Closed
+71471127,2026-12-14T21:43:16.000,2026-12-14T22:05:07.000,DSNY,Department of Sanitation,Commercial Disposal Complaint,Waste Disposal,Sidewalk,RALPH AVENUE,BROOKLYN,Closed
+71471755,2026-12-14T21:43:03.000,2026-12-14T22:13:20.000,NYPD,New York City Police Department,Noise - Residential,Loud Television,Residential Building/House,118 STREET,QUEENS,Closed
+71474651,2026-12-14T21:43:03.000,2026-12-15T00:24:00.000,NYPD,New York City Police Department,Noise - Residential,Loud Talking,Residential Building/House,WATTS STREET,MANHATTAN,Closed
+71475632,2026-12-14T21:42:54.000,2026-12-14T21:47:45.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,MONROE AVENUE,BRONX,Closed
+71479110,2026-12-14T21:42:12.000,2026-12-14T22:33:35.000,NYPD,New York City Police Department,Abandoned Vehicle,With License Plate,Street/Sidewalk,61 AVENUE,QUEENS,Closed
+71480643,2026-12-14T21:41:12.000,2026-12-14T21:51:07.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,46 STREET,QUEENS,Closed
+71479159,2026-12-14T21:40:20.000,2026-12-14T22:26:58.000,NYPD,New York City Police Department,Illegal Parking,Blocked Crosswalk,Street/Sidewalk,CANNON BOULEVARD,STATEN ISLAND,Closed
+71480539,2026-12-14T21:40:09.000,2026-12-14T21:58:13.000,NYPD,New York City Police Department,Illegal Parking,Posted Parking Sign Violation,Street/Sidewalk,97 AVENUE,QUEENS,Closed
+71474801,2026-12-14T21:39:24.000,2026-12-14T22:30:06.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,EAST 119 STREET,MANHATTAN,Closed
+71480091,2026-12-14T21:39:17.000,2026-12-14T22:14:10.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,CRUGER AVENUE,BRONX,Closed
+71480287,2026-12-14T21:39:02.000,2026-12-15T00:39:56.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,WOODBINE STREET,BROOKLYN,Closed
+71480664,2026-12-14T21:38:15.000,2026-12-14T21:38:50.000,NYPD,New York City Police Department,Noise - Vehicle,Car/Truck Horn,Street/Sidewalk,81 STREET,QUEENS,Closed
+71474755,2026-12-14T21:37:49.000,2026-12-14T22:05:46.000,NYPD,New York City Police Department,Noise - Street/Sidewalk,Loud Music/Party,Street/Sidewalk,95 STREET,QUEENS,Closed
+71477666,2026-12-14T21:37:32.000,2026-12-15T01:09:53.000,NYPD,New York City Police Department,Noise - Street/Sidewalk,Loud Music/Party,Street/Sidewalk,WEST 46 STREET,MANHATTAN,Closed
+71476108,2026-12-14T21:37:05.000,2026-12-15T00:38:57.000,NYPD,New York City Police Department,Illegal Parking,Commercial Overnight Parking,Street/Sidewalk,LINDEN BOULEVARD,QUEENS,Closed
+71474667,2026-12-14T21:36:59.000,2026-12-14T21:41:43.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,75 STREET,QUEENS,Closed
+71474673,2026-12-14T21:36:58.000,2026-12-14T22:02:09.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,184 STREET,QUEENS,Closed
+71472725,2026-12-14T21:36:57.000,2026-12-14T22:30:06.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,DE REIMER AVENUE,BRONX,Closed
+71473311,2026-12-14T21:36:42.000,2026-12-14T22:33:20.000,NYPD,New York City Police Department,Noise - Street/Sidewalk,Loud Music/Party,Street/Sidewalk,BROADWAY,MANHATTAN,Closed
+71477205,2026-12-14T21:36:15.000,2026-12-14T23:09:13.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,AVENUE L,BROOKLYN,Closed
+71474214,2026-12-14T21:34:53.000,2026-12-14T22:14:03.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,CRUGER AVENUE,BRONX,Closed
+71474196,2026-12-14T21:34:34.000,2026-12-14T21:47:45.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,MONROE AVENUE,BRONX,Closed
+71479058,2026-12-14T21:34:06.000,2026-12-15T00:46:18.000,NYPD,New York City Police Department,Illegal Parking,Commercial Overnight Parking,Street/Sidewalk,NASHVILLE BOULEVARD,QUEENS,Closed
+71480109,2026-12-14T21:33:21.000,2026-12-14T22:30:05.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,DEVOE TERRACE,BRONX,Closed
+71477535,2026-12-14T21:33:05.000,2026-12-14T21:51:53.000,NYPD,New York City Police Department,Noise - Residential,Loud Television,Residential Building/House,173 STREET,QUEENS,Closed
+71479339,2026-12-14T21:32:42.000,2026-12-14T22:46:17.000,NYPD,New York City Police Department,Illegal Parking,Commercial Overnight Parking,Street/Sidewalk,SPRINGFIELD BOULEVARD,QUEENS,Closed
+71478541,2026-12-14T21:32:16.000,2026-12-15T00:46:16.000,NYPD,New York City Police Department,Illegal Parking,Double Parked Blocking Vehicle,Street/Sidewalk,SUMMIT AVENUE,BRONX,Closed
+71479057,2026-12-14T21:32:06.000,2026-12-15T01:16:17.000,NYPD,New York City Police Department,Illegal Parking,Commercial Overnight Parking,Street/Sidewalk,107 AVENUE,QUEENS,Closed
+71480082,2026-12-14T21:32:02.000,2026-12-14T22:42:49.000,NYPD,New York City Police Department,Illegal Parking,Double Parked Blocking Traffic,Street/Sidewalk,MICKLE AVENUE,BRONX,Closed
+71473164,2026-12-14T21:31:55.000,2026-12-14T21:45:53.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,171 STREET,QUEENS,Closed
+71477523,2026-12-14T21:31:48.000,2026-12-14T21:51:07.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,95 STREET,QUEENS,Closed
+71475986,2026-12-14T21:31:09.000,2026-12-15T00:54:57.000,DHS,Department of Homeless Services,Homeless Person Assistance,Chronic,Street/Sidewalk,2 AVENUE,MANHATTAN,Closed
+71472764,2026-12-14T21:30:09.000,2026-12-15T01:42:57.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,GRAND CONCOURSE,BRONX,Closed
+71473163,2026-12-14T21:30:08.000,2026-12-14T21:46:13.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,171 STREET,QUEENS,Closed
+71469855,2026-12-14T21:30:03.000,2026-12-15T01:49:01.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,SEDGWICK AVENUE,BRONX,Closed
+71478781,2026-12-14T21:30:03.000,2026-12-14T22:47:35.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,HOYT STREET,BROOKLYN,Closed
+71472700,2026-12-14T21:29:56.000,2026-12-14T22:39:47.000,NYPD,New York City Police Department,Illegal Parking,Double Parked Blocking Traffic,Street/Sidewalk,SHERIDAN AVENUE,BRONX,Closed
+71473286,2026-12-14T21:29:51.000,2026-12-14T22:30:05.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,WEST 20 STREET,MANHATTAN,Closed
+71480179,2026-12-14T21:29:13.000,2026-12-14T22:59:44.000,NYPD,New York City Police Department,Illegal Parking,License Plate Obscured,Street/Sidewalk,83 STREET,BROOKLYN,Closed
+71477101,2026-12-14T21:28:52.000,2026-12-14T22:20:44.000,NYPD,New York City Police Department,Illegal Parking,Commercial Overnight Parking,Street/Sidewalk,EAST 234 STREET,BRONX,Closed
+71472718,2026-12-14T21:28:47.000,2026-12-14T21:47:33.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,MONROE AVENUE,BRONX,Closed
+71474182,2026-12-14T21:27:39.000,2026-12-14T23:51:06.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,WEST 170 STREET,BRONX,Closed
+71469843,2026-12-14T21:27:23.000,2026-12-14T22:20:51.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,EAST 234 STREET,BRONX,Closed
+71474791,2026-12-14T21:26:10.000,2026-12-15T00:50:14.000,NYPD,New York City Police Department,Illegal Parking,Posted Parking Sign Violation,Street/Sidewalk,EAST END AVENUE,MANHATTAN,Closed
+71479029,2026-12-14T21:26:09.000,2026-12-14T21:41:43.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,75 STREET,QUEENS,Closed
+71480665,2026-12-14T21:26:08.000,2026-12-14T22:05:12.000,NYPD,New York City Police Department,Illegal Parking,Commercial Overnight Parking,Street/Sidewalk,30 AVENUE,QUEENS,Closed
+71479102,2026-12-14T21:25:34.000,2026-12-14T22:13:20.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,BROADWAY,QUEENS,Closed
+71472694,2026-12-14T21:25:07.000,2026-12-14T23:51:06.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,WEST 170 STREET,BRONX,Closed
+71469914,2026-12-14T21:24:56.000,2026-12-14T22:56:27.000,NYPD,New York City Police Department,Illegal Parking,License Plate Obscured,Street/Sidewalk,AVENUE C,BROOKLYN,Closed
+71474198,2026-12-14T21:24:16.000,2026-12-14T21:47:19.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,MONROE AVENUE,BRONX,Closed
+71474939,2026-12-14T21:24:10.000,2026-12-14T22:46:16.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,MEADOW ROAD,QUEENS,Closed
+71471754,2026-12-14T21:23:59.000,2026-12-14T22:02:10.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,115 STREET,QUEENS,Closed
+71476058,2026-12-14T21:23:12.000,2026-12-14T22:09:23.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,BEACH AVENUE,BRONX,Closed
+71474808,2026-12-14T21:23:09.000,2026-12-14T22:20:45.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,WEST 119 STREET,MANHATTAN,Closed
+71470248,2026-12-14T21:22:30.000,2026-12-14T21:44:44.000,NYPD,New York City Police Department,Illegal Parking,Double Parked Blocking Traffic,Street/Sidewalk,BEACH 91 STREET,QUEENS,Closed
+71475799,2026-12-14T21:22:25.000,2026-12-15T01:36:18.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,HALE AVENUE,BROOKLYN,Closed
+71480079,2026-12-14T21:22:11.000,2026-12-14T21:45:40.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,EAST 220 STREET,BRONX,Closed
+71471280,2026-12-14T21:21:55.000,2026-12-14T22:33:26.000,NYPD,New York City Police Department,Illegal Parking,Double Parked Blocking Traffic,Street/Sidewalk,MURDOCK AVENUE,BRONX,Closed
+71479010,2026-12-14T21:21:37.000,2026-12-15T00:46:17.000,NYPD,New York City Police Department,Illegal Parking,Posted Parking Sign Violation,Street/Sidewalk,PARSONS BOULEVARD,QUEENS,Closed
+71470254,2026-12-14T21:21:11.000,2026-12-14T21:25:52.000,NYPD,New York City Police Department,Blocked Driveway,Partial Access,Street/Sidewalk,108 STREET,QUEENS,Closed
+71480662,2026-12-14T21:20:30.000,2026-12-14T21:38:37.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,30 AVENUE,QUEENS,Closed
+71479059,2026-12-14T21:19:50.000,2026-12-14T23:09:06.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,89 AVENUE,QUEENS,Closed
+71472777,2026-12-14T21:19:32.000,2026-12-14T22:05:11.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,AVENUE P,BROOKLYN,Closed
+71474197,2026-12-14T21:19:12.000,2026-12-14T21:47:05.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,MONROE AVENUE,BRONX,Closed
+71477610,2026-12-14T21:18:05.000,2026-12-14T21:55:08.000,NYPD,New York City Police Department,Blocked Driveway,Partial Access,Street/Sidewalk,35 AVENUE,QUEENS,Closed
+71472699,2026-12-14T21:17:47.000,2026-12-15T01:10:58.000,NYPD,New York City Police Department,Illegal Parking,Double Parked Blocking Vehicle,Street/Sidewalk,SUMMIT AVENUE,BRONX,Closed
+71471389,2026-12-14T21:16:07.000,2026-12-14T22:46:15.000,NYPD,New York City Police Department,Illegal Parking,Overnight Commercial Storage,Street/Sidewalk,EAST 87 STREET,BROOKLYN,Closed
+71476056,2026-12-14T21:16:05.000,2026-12-14T21:47:37.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,EAST 161 STREET,BRONX,Closed
+71480507,2026-12-14T21:16:02.000,2026-12-14T22:17:11.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,PITT STREET,MANHATTAN,Closed
+71477557,2026-12-14T21:16:01.000,2026-12-14T23:05:09.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,93 ROAD,QUEENS,Closed
+71472804,2026-12-14T21:15:58.000,2026-12-14T21:55:08.000,NYPD,New York City Police Department,Blocked Driveway,Partial Access,Street/Sidewalk,AVENUE I,BROOKLYN,Closed
+71480666,2026-12-14T21:15:34.000,2026-12-14T21:55:08.000,NYPD,New York City Police Department,Illegal Parking,Commercial Overnight Parking,Street/Sidewalk,31 AVENUE,QUEENS,Closed
+71480099,2026-12-14T21:15:33.000,2026-12-15T01:45:59.000,NYPD,New York City Police Department,Noise - Residential,Loud Talking,Residential Building/House,UNIVERSITY AVENUE,BRONX,Closed
+71471724,2026-12-14T21:15:26.000,2026-12-14T22:31:22.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,PARK AVENUE,MANHATTAN,Closed
+71470391,2026-12-14T21:14:35.000,2026-12-14T22:13:58.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,EAST 67 STREET,MANHATTAN,Closed
+71477099,2026-12-14T21:14:34.000,2026-12-14T21:44:45.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,EAST 220 STREET,BRONX,Closed
+71474215,2026-12-14T21:14:29.000,2026-12-14T22:02:10.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,WALLACE AVENUE,BRONX,Closed
+71474381,2026-12-14T21:13:55.000,2026-12-15T00:47:13.000,NYPD,New York City Police Department,Illegal Parking,Overnight Commercial Storage,Street/Sidewalk,JAMAICA AVENUE,BROOKLYN,Closed
+71472905,2026-12-14T21:13:54.000,2026-12-15T00:46:47.000,NYPD,New York City Police Department,Illegal Parking,Detached Trailer,Street/Sidewalk,JAMAICA AVENUE,BROOKLYN,Closed
+71472901,2026-12-14T21:13:53.000,2026-12-15T00:46:33.000,NYPD,New York City Police Department,Illegal Parking,Overnight Commercial Storage,Street/Sidewalk,JAMAICA AVENUE,BROOKLYN,Closed
+71479004,2026-12-14T21:13:40.000,2026-12-14T21:41:42.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,CASTLE HILL AVENUE,BRONX,Closed
+71471665,2026-12-14T21:13:14.000,2026-12-15T00:03:44.000,DHS,Department of Homeless Services,Homeless Person Assistance,Non-Chronic,Residential Building/House,BAY STREET,STATEN ISLAND,Closed
+71474393,2026-12-14T21:12:52.000,2026-12-15T00:34:20.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,DEAN STREET,BROOKLYN,Closed
+71474301,2026-12-14T21:12:23.000,2026-12-14T21:38:37.000,NYPD,New York City Police Department,Noise - Commercial,Banging/Pounding,Store/Commercial,AVENUE H,BROOKLYN,Closed
+71469986,2026-12-14T21:12:20.000,2026-12-15T01:03:43.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,CRESCENT STREET,BROOKLYN,Closed
+71473279,2026-12-14T21:11:17.000,2026-12-14T21:47:46.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,HETT AVENUE,STATEN ISLAND,Closed
+71470372,2026-12-14T21:10:21.000,2026-12-14T22:13:19.000,NYPD,New York City Police Department,Noise - Street/Sidewalk,Loud Talking,Street/Sidewalk,EAST 27 STREET,MANHATTAN,Closed
+71476099,2026-12-14T21:10:05.000,2026-12-14T21:48:25.000,NYPD,New York City Police Department,Illegal Parking,Commercial Overnight Parking,Street/Sidewalk,78 STREET,QUEENS,Closed
+71480510,2026-12-14T21:09:22.000,2026-12-14T22:30:50.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,PARK AVENUE,MANHATTAN,Closed
+71471259,2026-12-14T21:09:13.000,2026-12-14T22:42:49.000,NYPD,New York City Police Department,Illegal Parking,Double Parked Blocking Traffic,Street/Sidewalk,SHERIDAN AVENUE,BRONX,Closed
+71474255,2026-12-14T21:08:08.000,2026-12-14T22:30:06.000,NYPD,New York City Police Department,Animal-Abuse,Other (complaint details),Subway Station,AVENUE S,BROOKLYN,Closed
+71480052,2026-12-14T21:08:07.000,2026-12-14T22:42:48.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,SHERIDAN AVENUE,BRONX,Closed
+71480683,2026-12-14T21:07:14.000,2026-12-14T21:32:35.000,NYPD,New York City Police Department,Abandoned Vehicle,With License Plate,Street/Sidewalk,MAPLETON AVENUE,STATEN ISLAND,Closed
+71471271,2026-12-14T21:06:58.000,2026-12-14T21:55:07.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,WEST TREMONT AVENUE,BRONX,Closed
+71471482,2026-12-14T21:06:19.000,2026-12-14T22:05:17.000,NYPD,New York City Police Department,Illegal Parking,Paper License Plates,Street/Sidewalk,EVERGREEN AVENUE,BROOKLYN,Closed
+71477622,2026-12-14T21:06:18.000,2026-12-14T21:44:44.000,NYPD,New York City Police Department,Illegal Parking,Blocked Crosswalk,Street/Sidewalk,27 AVENUE,QUEENS,Closed
+71480501,2026-12-14T21:04:24.000,2026-12-14T22:49:43.000,NYPD,New York City Police Department,Non-Emergency Police Matter,Trespassing,Residential Building/House,CENTRE MALL,BROOKLYN,Closed
+71471771,2026-12-14T21:04:16.000,2026-12-15T01:52:05.000,NYPD,New York City Police Department,Illegal Parking,Posted Parking Sign Violation,Street/Sidewalk,73 PLACE,QUEENS,Closed
+71470353,2026-12-14T21:04:13.000,2026-12-14T21:38:41.000,NYPD,New York City Police Department,Noise - Vehicle,Car/Truck Horn,Street/Sidewalk,81 STREET,QUEENS,Closed
+71477675,2026-12-14T21:02:47.000,2026-12-14T22:53:00.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,WEST 62 STREET,MANHATTAN,Closed
+71475662,2026-12-14T21:02:20.000,2026-12-14T21:55:08.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,BAINBRIDGE AVENUE,BRONX,Closed
+71474427,2026-12-14T21:02:09.000,2026-12-14T21:47:24.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,AVENUE D,MANHATTAN,Closed
+71471743,2026-12-14T21:01:03.000,2026-12-14T21:44:44.000,NYPD,New York City Police Department,Illegal Parking,Double Parked Blocking Traffic,Street/Sidewalk,BEACH 91 STREET,QUEENS,Closed
+71472726,2026-12-14T21:00:41.000,2026-12-14T21:58:14.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,WHITE PLAINS ROAD,BRONX,Closed
+71470422,2026-12-14T21:00:39.000,2026-12-15T00:59:29.000,NYPD,New York City Police Department,Noise - Residential,Loud Television,Residential Building/House,HILLSIDE AVENUE,MANHATTAN,Closed
+71480089,2026-12-14T21:00:27.000,2026-12-14T21:38:38.000,NYPD,New York City Police Department,Illegal Parking,Blocked Bike Lane,Street/Sidewalk,EASTCHESTER ROAD,BRONX,Closed
+71472693,2026-12-14T21:00:11.000,2026-12-15T00:22:16.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,EAST 165 STREET,BRONX,Closed
+71476203,2026-12-14T21:00:11.000,2026-12-14T21:23:55.000,NYPD,New York City Police Department,Noise - Vehicle,Engine Idling,Street/Sidewalk,HENRY PLACE,STATEN ISLAND,Closed
+71473256,2026-12-14T20:59:49.000,2026-12-14T21:01:29.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,ASTORIA BLVD SOUTH,QUEENS,Closed
+71472895,2026-12-14T20:59:31.000,2026-12-15T00:31:54.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,ESSEX STREET,BROOKLYN,Closed
+71473373,2026-12-14T20:59:20.000,2026-12-14T22:47:29.000,DHS,Department of Homeless Services,Encampment,N/A,Street/Sidewalk,WEST 38 STREET,MANHATTAN,Closed
+71475664,2026-12-14T20:58:57.000,2026-12-14T22:52:59.000,NYPD,New York City Police Department,Noise - Vehicle,Car/Truck Horn,Street/Sidewalk,JANE STREET,MANHATTAN,Closed
+71479194,2026-12-14T20:58:53.000,2026-12-14T22:53:36.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,WEST 135 STREET,MANHATTAN,Closed
+71469719,2026-12-14T20:58:30.000,2026-12-14T21:29:00.000,DEP,Department of Environmental Protection,Water Maintenance,Dirty Water,N/A,CLINTON STREET,MANHATTAN,Closed
+71472733,2026-12-14T20:57:52.000,2026-12-14T22:05:11.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,OLINVILLE AVENUE,BRONX,Closed
+71471804,2026-12-14T20:57:15.000,2026-12-14T21:10:56.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,50 AVENUE,QUEENS,Closed
+71470245,2026-12-14T20:57:07.000,2026-12-14T21:35:37.000,NYPD,New York City Police Department,Noise - Vehicle,Car/Truck Music,Street/Sidewalk,BEACH 105 STREET,QUEENS,Closed
+71477524,2026-12-14T20:56:38.000,2026-12-14T21:24:23.000,NYPD,New York City Police Department,Blocked Driveway,Partial Access,Street/Sidewalk,ATLANTIC AVENUE,QUEENS,Closed
+71469838,2026-12-14T20:56:16.000,2026-12-14T21:45:41.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,EAST 220 STREET,BRONX,Closed
+71473314,2026-12-14T20:56:15.000,2026-12-14T21:29:12.000,NYPD,New York City Police Department,Illegal Parking,Posted Parking Sign Violation,Street/Sidewalk,RIVERSIDE DRIVE,MANHATTAN,Closed
+71479007,2026-12-14T20:55:52.000,2026-12-14T21:25:05.000,NYPD,New York City Police Department,Animal-Abuse,No Shelter,Residential Building,10 STREET,QUEENS,Closed
+71477629,2026-12-14T20:55:05.000,2026-12-14T22:02:10.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,30 STREET,QUEENS,Closed
+71474179,2026-12-14T20:54:18.000,2026-12-15T00:13:14.000,NYPD,New York City Police Department,Drug Activity,Use Outside,Street/Sidewalk,COLLEGE AVENUE,BRONX,Closed
+71469834,2026-12-14T20:53:22.000,2026-12-14T21:25:14.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,VALENTINE AVENUE,BRONX,Closed
+71473147,2026-12-14T20:52:45.000,2026-12-14T21:44:44.000,NYPD,New York City Police Department,Illegal Parking,Double Parked Blocking Traffic,Street/Sidewalk,BEACH 91 STREET,QUEENS,Closed
+71476175,2026-12-14T20:52:43.000,2026-12-14T22:09:48.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,4 STREET,QUEENS,Closed
+71477823,2026-12-14T20:52:37.000,2026-12-14T21:05:08.000,DSNY,Department of Sanitation,Vendor Enforcement,Food Vendor,Street,168 PLACE,QUEENS,Closed
+71477141,2026-12-14T20:52:35.000,2026-12-15T01:55:49.000,NYPD,New York City Police Department,Illegal Parking,Parking Permit Improper Use,Street/Sidewalk,EAST 14 STREET,BROOKLYN,Closed
+71477690,2026-12-14T20:51:42.000,2026-12-14T21:20:12.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,WEST 147 STREET,MANHATTAN,Closed
+71470260,2026-12-14T20:51:39.000,2026-12-14T21:32:35.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,85 DRIVE,QUEENS,Closed
+71473123,2026-12-14T20:50:28.000,2026-12-14T23:15:57.000,NYPD,New York City Police Department,Animal-Abuse,Chained,Residential Building/House,NORTH PORTLAND AVENUE,BROOKLYN,Closed
+71473276,2026-12-14T20:50:23.000,2026-12-14T21:07:32.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,MALDEN PLACE,STATEN ISLAND,Closed
+71471414,2026-12-14T20:49:53.000,2026-12-15T01:30:59.000,NYPD,New York City Police Department,Noise - Residential,Loud Television,Residential Building/House,NEW YORK AVENUE,BROOKLYN,Closed
+71475709,2026-12-14T20:48:42.000,2026-12-14T22:59:45.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,EAST 4 STREET,BROOKLYN,Closed
+71469894,2026-12-14T20:48:30.000,2026-12-14T22:10:03.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,83 STREET,BROOKLYN,Closed
+71475611,2026-12-14T20:48:26.000,2026-12-14T23:19:45.000,NYPD,New York City Police Department,Animal-Abuse,Tortured,Residential Building/House,WALTON AVENUE,BRONX,Closed
+71475841,2026-12-14T20:47:15.000,2026-12-14T22:46:28.000,NYPD,New York City Police Department,Illegal Parking,Double Parked Blocking Traffic,Street/Sidewalk,MONROE PLACE,BROOKLYN,Closed
+71477684,2026-12-14T20:47:12.000,2026-12-14T21:14:07.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,8 AVENUE,MANHATTAN,Closed
+71480107,2026-12-14T20:47:02.000,2026-12-14T22:33:23.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,JEROME AVENUE,BRONX,Closed
+71469833,2026-12-14T20:46:34.000,2026-12-14T21:20:12.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,TOWNSEND AVENUE,BRONX,Closed
+71472758,2026-12-14T20:46:30.000,2026-12-15T01:35:26.000,NYPD,New York City Police Department,Illegal Parking,Blocked Crosswalk,Street/Sidewalk,HULL AVENUE,BRONX,Closed
+71473160,2026-12-14T20:46:26.000,2026-12-14T21:32:35.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,ELDERT LANE,QUEENS,Closed
+71474192,2026-12-14T20:46:05.000,2026-12-14T21:20:12.000,NYPD,New York City Police Department,Noise - Residential,Rooftop Activity,Residential Building/House,RICHMAN PLAZA,BRONX,Closed
+71474823,2026-12-14T20:45:55.000,2026-12-15T02:02:28.000,NYPD,New York City Police Department,Illegal Parking,Blocked Bike Lane,Street/Sidewalk,WEST 186 STREET,MANHATTAN,Closed
+71470461,2026-12-14T20:45:51.000,2026-12-14T22:17:20.000,DHS,Department of Homeless Services,Encampment,N/A,Street/Sidewalk,EAST 15 STREET,MANHATTAN,Closed
+71471384,2026-12-14T20:45:37.000,2026-12-15T01:32:13.000,NYPD,New York City Police Department,Illegal Parking,Posted Parking Sign Violation,Street/Sidewalk,83 STREET,BROOKLYN,Closed
+71480713,2026-12-14T20:45:16.000,2026-12-14T21:29:20.000,NYPD,New York City Police Department,Noise - Street/Sidewalk,Loud Music/Party,Street/Sidewalk,WEST 152 STREET,MANHATTAN,Closed
+71480249,2026-12-14T20:45:11.000,2026-12-15T01:11:32.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,PINE STREET,BROOKLYN,Closed
+71470227,2026-12-14T20:45:05.000,2026-12-14T23:08:37.000,NYPD,New York City Police Department,Illegal Parking,Posted Parking Sign Violation,Street/Sidewalk,NORTH PORTLAND AVENUE,BROOKLYN,Closed
+71478753,2026-12-14T20:45:00.000,2026-12-15T00:16:14.000,NYPD,New York City Police Department,Noise - Vehicle,Car/Truck Horn,Street/Sidewalk,UNION STREET,BROOKLYN,Closed
+71474384,2026-12-14T20:44:55.000,2026-12-15T00:22:17.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,STANLEY AVENUE,BROOKLYN,Closed
+71474386,2026-12-14T20:44:42.000,2026-12-14T21:06:59.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,UNION STREET,BROOKLYN,Closed
+71476209,2026-12-14T20:44:35.000,2026-12-14T21:16:57.000,NYPD,New York City Police Department,Noise - Street/Sidewalk,Loud Talking,Street/Sidewalk,EAST 23 STREET,MANHATTAN,Closed
+71469989,2026-12-14T20:44:29.000,2026-12-15T01:11:44.000,NYPD,New York City Police Department,Illegal Parking,Posted Parking Sign Violation,Street/Sidewalk,PINE STREET,BROOKLYN,Closed
+71478624,2026-12-14T20:43:28.000,2026-12-14T22:10:19.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,83 STREET,BROOKLYN,Closed
+71471382,2026-12-14T20:42:55.000,2026-12-14T21:24:20.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,72 STREET,BROOKLYN,Closed
+71469791,2026-12-14T20:42:32.000,2026-12-14T23:35:37.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,WEST FARMS ROAD,BRONX,Closed
+71480650,2026-12-14T20:42:15.000,2026-12-14T20:53:07.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,ASTORIA BLVD SOUTH,QUEENS,Closed
+71471757,2026-12-14T20:42:03.000,2026-12-14T21:07:31.000,NYPD,New York City Police Department,Illegal Parking,Double Parked Blocking Traffic,Street/Sidewalk,GROSVENOR ROAD,QUEENS,Closed
+71478479,2026-12-14T20:41:08.000,2026-12-14T20:50:00.000,DEP,Department of Environmental Protection,Sewer Maintenance,Flooding on Street,Street,WEST 66 STREET,MANHATTAN,Closed
+71480238,2026-12-14T20:40:45.000,2026-12-15T01:42:57.000,NYPD,New York City Police Department,Illegal Parking,Blocked Crosswalk,Street/Sidewalk,RIDGEWOOD AVENUE,BROOKLYN,Closed
+71471126,2026-12-14T20:40:44.000,2026-12-14T23:17:38.000,DPR,Department of Parks and Recreation,Violation of Park Rules,Obstructing Public Use,Park,7 AVENUE,BROOKLYN,Closed
+71469806,2026-12-14T20:40:22.000,2026-12-15T00:09:48.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,TELLER AVENUE,BRONX,Closed
+71470329,2026-12-14T20:39:51.000,2026-12-14T22:23:52.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,215 PLACE,QUEENS,Closed
+71476120,2026-12-14T20:38:55.000,2026-12-15T01:22:25.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,164 STREET,QUEENS,Closed
+71476211,2026-12-14T20:38:45.000,2026-12-14T21:20:12.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,WEST 30 STREET,MANHATTAN,Closed
+71470255,2026-12-14T20:38:34.000,2026-12-14T20:57:52.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,89 AVENUE,QUEENS,Closed
+71471240,2026-12-14T20:38:31.000,2026-12-14T23:08:10.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,BOONE AVENUE,BRONX,Closed
+71480093,2026-12-14T20:37:55.000,2026-12-14T21:29:12.000,NYPD,New York City Police Department,Blocked Driveway,Partial Access,Street/Sidewalk,TAYLOR AVENUE,BRONX,Closed
+71480548,2026-12-14T20:36:43.000,2026-12-14T22:14:09.000,NYPD,New York City Police Department,Blocked Driveway,Partial Access,Street/Sidewalk,97 AVENUE,QUEENS,Closed
+71475618,2026-12-14T20:34:08.000,2026-12-15T00:35:13.000,NYPD,New York City Police Department,Illegal Parking,Double Parked Blocking Traffic,Street/Sidewalk,NELSON AVENUE,BRONX,Closed
+71475644,2026-12-14T20:33:27.000,2026-12-14T21:45:30.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,EAST 220 STREET,BRONX,Closed
+71474208,2026-12-14T20:33:04.000,2026-12-14T21:25:19.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,EAST 239 STREET,BRONX,Closed
+71470332,2026-12-14T20:32:44.000,2026-12-14T22:20:45.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,71 AVENUE,QUEENS,Closed
+71471363,2026-12-14T20:32:11.000,2026-12-15T01:23:04.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,42 STREET,BROOKLYN,Closed
+71469949,2026-12-14T20:32:02.000,2026-12-14T21:16:57.000,NYPD,New York City Police Department,Noise - Street/Sidewalk,Loud Music/Party,Street/Sidewalk,EAST 22 STREET,BROOKLYN,Closed
+71478752,2026-12-14T20:31:36.000,2026-12-15T00:56:25.000,NYPD,New York City Police Department,Panhandling,N/A,Residential Building/House,DEAN STREET,BROOKLYN,Closed
+71476238,2026-12-14T20:31:06.000,2026-12-14T21:20:21.000,NYPD,New York City Police Department,Noise - Residential,Loud Television,Residential Building/House,WEST 136 STREET,MANHATTAN,Closed
+71471283,2026-12-14T20:30:53.000,2026-12-14T22:59:45.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,EAST 189 STREET,BRONX,Closed
+71471284,2026-12-14T20:30:45.000,2026-12-14T22:59:45.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,EAST 189 STREET,BRONX,Closed
+71470232,2026-12-14T20:30:44.000,2026-12-14T21:38:37.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,SAINT ANNS AVENUE,BRONX,Closed
+71473152,2026-12-14T20:30:40.000,2026-12-14T21:20:11.000,NYPD,New York City Police Department,Blocked Driveway,Partial Access,Street/Sidewalk,108 STREET,QUEENS,Closed
+71477603,2026-12-14T20:29:57.000,2026-12-14T21:14:07.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,57 AVENUE,QUEENS,Closed
+71471522,2026-12-14T20:29:42.000,2026-12-15T02:02:28.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,MESEROLE AVENUE,BROOKLYN,Closed
+71477438,2026-12-14T20:29:22.000,2026-12-15T00:42:55.000,DHS,Department of Homeless Services,Homeless Person Assistance,Chronic,Residential Building/House,CENTRAL PARK WEST,MANHATTAN,Closed
+71475734,2026-12-14T20:29:02.000,2026-12-14T22:56:27.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,81 STREET,BROOKLYN,Closed
+71469912,2026-12-14T20:28:40.000,2026-12-14T20:44:57.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,KINGS HIGHWAY,BROOKLYN,Closed
+71477654,2026-12-14T20:27:37.000,2026-12-15T00:25:06.000,NYPD,New York City Police Department,Illegal Parking,Posted Parking Sign Violation,Street/Sidewalk,PLATINUM AVENUE,STATEN ISLAND,Closed
+71480651,2026-12-14T20:27:09.000,2026-12-14T20:27:57.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,ASTORIA BLVD SOUTH,QUEENS,Closed
+71477302,2026-12-14T20:26:56.000,2026-12-14T21:14:06.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,CAMBRIDGE PLACE,BROOKLYN,Closed
+71479055,2026-12-14T20:26:54.000,2026-12-14T21:20:26.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,66 STREET,QUEENS,Closed
+71475657,2026-12-14T20:25:18.000,2026-12-15T01:52:14.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,WEBB AVENUE,BRONX,Closed
+71480105,2026-12-14T20:24:32.000,2026-12-15T01:30:17.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,HENRY HUDSON PARKWAY,BRONX,Closed
+71478662,2026-12-14T20:24:08.000,2026-12-14T21:41:43.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,40 STREET,BROOKLYN,Closed
+71474677,2026-12-14T20:24:04.000,2026-12-15T01:35:25.000,NYPD,New York City Police Department,Blocked Driveway,Partial Access,Street/Sidewalk,74 STREET,QUEENS,Closed
+71480308,2026-12-14T20:23:52.000,2026-12-14T21:16:56.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,COMMERCIAL STREET,BROOKLYN,Closed
+71479082,2026-12-14T20:22:15.000,2026-12-14T20:51:51.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,50 AVENUE,QUEENS,Closed
+71475828,2026-12-14T20:21:02.000,2026-12-14T21:01:05.000,NYPD,New York City Police Department,Noise - Street/Sidewalk,Loud Music/Party,Street/Sidewalk,MELROSE STREET,BROOKLYN,Closed
+71472930,2026-12-14T20:21:00.000,2026-12-14T21:14:08.000,NYPD,New York City Police Department,Noise - Vehicle,Car/Truck Horn,Street/Sidewalk,STANHOPE STREET,BROOKLYN,Closed
+71474312,2026-12-14T20:20:40.000,2026-12-14T22:05:12.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,EAST 102 STREET,BROOKLYN,Closed
+71474306,2026-12-14T20:20:29.000,2026-12-14T21:01:18.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,95 STREET,BROOKLYN,Closed
+71474218,2026-12-14T20:20:17.000,2026-12-14T21:14:08.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,PAULDING AVENUE,BRONX,Closed
+71475673,2026-12-14T20:20:10.000,2026-12-14T21:23:54.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,EAST 17 STREET,BROOKLYN,Closed
+71474181,2026-12-14T20:20:08.000,2026-12-15T00:22:17.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,EAST 165 STREET,BRONX,Closed
+71478669,2026-12-14T20:19:41.000,2026-12-14T21:51:06.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,EAST 34 STREET,BROOKLYN,Closed
+71470376,2026-12-14T20:19:35.000,2026-12-14T20:35:36.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,EAST 49 STREET,MANHATTAN,Closed
+71474278,2026-12-14T20:19:22.000,2026-12-14T22:59:44.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,BAY 22 STREET,BROOKLYN,Closed
+71475831,2026-12-14T20:18:21.000,2026-12-14T21:14:11.000,NYPD,New York City Police Department,Noise - Vehicle,Car/Truck Horn,Street/Sidewalk,STANHOPE STREET,BROOKLYN,Closed
+71472831,2026-12-14T20:18:13.000,2026-12-14T21:07:31.000,NYPD,New York City Police Department,Illegal Parking,Posted Parking Sign Violation,Street/Sidewalk,BROOME STREET,MANHATTAN,Closed
+71480284,2026-12-14T20:18:01.000,2026-12-14T21:14:08.000,NYPD,New York City Police Department,Noise - Vehicle,Car/Truck Horn,Street/Sidewalk,STANHOPE STREET,BROOKLYN,Closed
+71476121,2026-12-14T20:17:35.000,2026-12-14T20:25:26.000,NYPD,New York City Police Department,Noise - Residential,Loud Talking,Residential Building/House,46 STREET,QUEENS,Closed
+71478580,2026-12-14T20:17:28.000,2026-12-15T01:55:49.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,KINGSBRIDGE TERRACE,BRONX,Closed
+71472821,2026-12-14T20:17:18.000,2026-12-14T21:29:12.000,NYPD,New York City Police Department,Blocked Driveway,Partial Access,Street/Sidewalk,AVENUE D,BROOKLYN,Closed
+71471292,2026-12-14T20:16:56.000,2026-12-14T20:41:55.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,FIELDING STREET,BRONX,Closed
+71470297,2026-12-14T20:16:37.000,2026-12-14T21:16:56.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,59 PLACE,QUEENS,Closed
+71473133,2026-12-14T20:15:47.000,2026-12-14T21:59:08.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,WASHINGTON AVENUE,BRONX,Closed
+71475647,2026-12-14T20:14:53.000,2026-12-14T20:54:52.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,RADCLIFF AVENUE,BRONX,Closed
+71473211,2026-12-14T20:14:40.000,2026-12-14T20:19:03.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,50 AVENUE,QUEENS,Closed
+71480590,2026-12-14T20:13:55.000,2026-12-14T20:44:57.000,NYPD,New York City Police Department,Illegal Parking,Blocked Crosswalk,Street/Sidewalk,60 STREET,QUEENS,Closed
+71479117,2026-12-14T20:13:26.000,2026-12-14T20:47:59.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,BURNS STREET,QUEENS,Closed
+71477253,2026-12-14T20:12:34.000,2026-12-15T00:29:57.000,NYPD,New York City Police Department,Blocked Driveway,Partial Access,Street/Sidewalk,SCHROEDERS AVENUE,BROOKLYN,Closed
+71474426,2026-12-14T20:12:19.000,2026-12-14T22:13:19.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,CLASSON AVENUE,BROOKLYN,Closed
+71480004,2026-12-14T20:12:06.000,2026-12-14T20:41:00.000,DEP,Department of Environmental Protection,Sewer Maintenance,Backup,Sewer,WALTHAM STREET,QUEENS,Closed
+71469952,2026-12-14T20:11:40.000,2026-12-14T21:51:36.000,NYPD,New York City Police Department,Noise - Street/Sidewalk,Loud Music/Party,Street/Sidewalk,EASTERN PARKWAY,BROOKLYN,Closed
+71474776,2026-12-14T20:11:28.000,2026-12-14T20:29:21.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,OTIS AVENUE,STATEN ISLAND,Closed
+71478673,2026-12-14T20:11:13.000,2026-12-15T01:09:54.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,70 STREET,BROOKLYN,Closed
+71470373,2026-12-14T20:11:07.000,2026-12-14T21:07:52.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,PARK AVENUE SOUTH,MANHATTAN,Closed
+71476284,2026-12-14T20:10:57.000,2026-12-14T22:29:25.000,DHS,Department of Homeless Services,Encampment,N/A,Street/Sidewalk,WEST 30 STREET,MANHATTAN,Closed
+71475733,2026-12-14T20:10:47.000,2026-12-15T01:06:49.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,10 AVENUE,BROOKLYN,Closed
+71469994,2026-12-14T20:09:41.000,2026-12-14T20:32:50.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,UNION STREET,BROOKLYN,Closed
+71471449,2026-12-14T20:09:29.000,2026-12-15T00:29:56.000,NYPD,New York City Police Department,Blocked Driveway,Partial Access,Street/Sidewalk,SCHROEDERS AVENUE,BROOKLYN,Closed
+71474422,2026-12-14T20:09:05.000,2026-12-14T20:41:55.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,CLERMONT AVENUE,BROOKLYN,Closed
+71478618,2026-12-14T20:08:56.000,2026-12-14T20:28:41.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,GRAVESEND NECK ROAD,BROOKLYN,Closed
+71477653,2026-12-14T20:07:51.000,2026-12-15T01:02:57.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,FARRADAY STREET,STATEN ISLAND,Closed
+71474641,2026-12-14T20:07:26.000,2026-12-14T22:29:48.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,MADISON AVENUE,MANHATTAN,Closed
+71474311,2026-12-14T20:07:26.000,2026-12-15T01:06:53.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,10 AVENUE,BROOKLYN,Closed
+71470345,2026-12-14T20:07:18.000,2026-12-14T20:09:27.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,ASTORIA BLVD SOUTH,QUEENS,Closed
+71474697,2026-12-14T20:07:11.000,2026-12-15T01:49:04.000,NYPD,New York City Police Department,Blocked Driveway,Partial Access,Street/Sidewalk,171 STREET,QUEENS,Closed
+71479089,2026-12-14T20:06:53.000,2026-12-14T22:05:13.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,50 AVENUE,QUEENS,Closed
+71471444,2026-12-14T20:06:37.000,2026-12-15T00:30:31.000,NYPD,New York City Police Department,Abandoned Vehicle,With License Plate,Street/Sidewalk,VANDALIA AVENUE,BROOKLYN,Closed
+71479179,2026-12-14T20:05:52.000,2026-12-14T22:49:45.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,WEST 62 STREET,MANHATTAN,Closed
+71474299,2026-12-14T20:05:25.000,2026-12-14T21:20:13.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,NEWKIRK AVENUE,BROOKLYN,Closed
+71473151,2026-12-14T20:05:15.000,2026-12-14T20:22:26.000,NYPD,New York City Police Department,Blocked Driveway,Partial Access,Street/Sidewalk,108 STREET,QUEENS,Closed
+71479048,2026-12-14T20:05:08.000,2026-12-15T00:46:18.000,NYPD,New York City Police Department,Blocked Driveway,Partial Access,Street/Sidewalk,68 STREET,QUEENS,Closed
+71477247,2026-12-14T20:04:31.000,2026-12-15T00:30:16.000,NYPD,New York City Police Department,Abandoned Vehicle,With License Plate,Street/Sidewalk,VANDALIA AVENUE,BROOKLYN,Closed
+71480634,2026-12-14T20:04:15.000,2026-12-14T20:29:11.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,67 ROAD,QUEENS,Closed
+71476277,2026-12-14T20:04:03.000,2026-12-14T22:14:18.000,DHS,Department of Homeless Services,Encampment,N/A,Street/Sidewalk,EAST 14 STREET,MANHATTAN,Closed
+71474735,2026-12-14T20:02:29.000,2026-12-14T20:25:26.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,BOOTH STREET,QUEENS,Closed
+71469939,2026-12-14T20:02:11.000,2026-12-14T20:32:22.000,NYPD,New York City Police Department,Noise - Commercial,Loud Music/Party,Store/Commercial,DELANCEY STREET,MANHATTAN,Closed
+71476213,2026-12-14T20:01:41.000,2026-12-15T01:31:26.000,NYPD,New York City Police Department,Illegal Parking,Parking Permit Improper Use,Street/Sidewalk,WEST 49 STREET,MANHATTAN,Closed
+71479050,2026-12-14T20:01:13.000,2026-12-14T21:38:41.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,MYRTLE AVENUE,QUEENS,Closed
+71474684,2026-12-14T20:00:30.000,2026-12-14T21:32:35.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,67 PLACE,QUEENS,Closed
+71471293,2026-12-14T20:00:16.000,2026-12-14T20:25:26.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,WALLACE AVENUE,BRONX,Closed
+71480629,2026-12-14T20:00:03.000,2026-12-14T22:26:52.000,NYPD,New York City Police Department,Illegal Parking,Parking Permit Improper Use,Street/Sidewalk,110 STREET,QUEENS,Closed
+71471450,2026-12-14T19:59:45.000,2026-12-15T01:30:18.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,LOGAN STREET,BROOKLYN,Closed
+71471254,2026-12-14T19:59:42.000,2026-12-15T00:09:48.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,TELLER AVENUE,BRONX,Closed
+71480693,2026-12-14T19:59:28.000,2026-12-14T21:04:31.000,NYPD,New York City Police Department,Noise - Commercial,Loud Music/Party,Store/Commercial,PARK AVENUE SOUTH,MANHATTAN,Closed
+71480049,2026-12-14T19:56:37.000,2026-12-14T22:49:43.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,GERARD AVENUE,BRONX,Closed
+71478643,2026-12-14T19:56:06.000,2026-12-14T20:44:56.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,KINGS HIGHWAY,BROOKLYN,Closed
+71477251,2026-12-14T19:55:23.000,2026-12-15T00:29:34.000,NYPD,New York City Police Department,Abandoned Vehicle,With License Plate,Street/Sidewalk,GATEWAY DRIVE,BROOKLYN,Closed
+71474719,2026-12-14T19:54:26.000,2026-12-14T21:04:30.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,41 AVENUE,QUEENS,Closed
+71477525,2026-12-14T19:54:10.000,2026-12-14T20:12:27.000,NYPD,New York City Police Department,Blocked Driveway,Partial Access,Street/Sidewalk,123 STREET,QUEENS,Closed
+71477643,2026-12-14T19:53:56.000,2026-12-14T20:19:16.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,37 AVENUE,QUEENS,Closed
+71472810,2026-12-14T19:53:29.000,2026-12-14T20:16:40.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,AVENUE M,BROOKLYN,Closed
+71471670,2026-12-14T19:53:23.000,2026-12-15T00:48:57.000,DHS,Department of Homeless Services,Homeless Person Assistance,Non-Chronic,Street/Sidewalk,EAST 15 STREET,MANHATTAN,Closed
+71475791,2026-12-14T19:53:23.000,2026-12-15T00:29:34.000,NYPD,New York City Police Department,Abandoned Vehicle,With License Plate,Street/Sidewalk,ASHFORD STREET,BROOKLYN,Closed
+71474751,2026-12-14T19:52:17.000,2026-12-14T19:59:01.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,ASTORIA BLVD SOUTH,QUEENS,Closed
+71480097,2026-12-14T19:51:54.000,2026-12-14T20:12:27.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,POPLAR STREET,BRONX,Closed
+71474201,2026-12-14T19:50:55.000,2026-12-14T20:47:59.000,NYPD,New York City Police Department,Non-Emergency Police Matter,Trespassing,Residential Building/House,ANTHONY AVENUE,BRONX,Closed
+71470174,2026-12-14T19:50:23.000,2026-12-15T00:27:45.000,DHS,Department of Homeless Services,Homeless Person Assistance,Non-Chronic,Street/Sidewalk,WEST 22 STREET,MANHATTAN,Closed
+71477439,2026-12-14T19:50:22.000,2026-12-15T00:42:56.000,DHS,Department of Homeless Services,Homeless Person Assistance,Chronic,Residential Building/House,EAST 17 STREET,MANHATTAN,Closed
+71477258,2026-12-14T19:50:09.000,2026-12-15T01:49:02.000,NYPD,New York City Police Department,Illegal Parking,Commercial Overnight Parking,Street/Sidewalk,LINWOOD STREET,BROOKLYN,Closed
+71471749,2026-12-14T19:49:54.000,2026-12-14T20:28:42.000,NYPD,New York City Police Department,Abandoned Vehicle,With License Plate,Street/Sidewalk,104 STREET,QUEENS,Closed
+71474758,2026-12-14T19:48:56.000,2026-12-14T20:15:52.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,111 STREET,QUEENS,Closed
+71469916,2026-12-14T19:47:48.000,2026-12-15T01:30:17.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,39 STREET,BROOKLYN,Closed
+71480659,2026-12-14T19:47:25.000,2026-12-14T20:25:40.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,94 STREET,QUEENS,Closed
+71471440,2026-12-14T19:46:29.000,2026-12-15T00:29:33.000,NYPD,New York City Police Department,Abandoned Vehicle,With License Plate,Street/Sidewalk,VANDALIA AVENUE,BROOKLYN,Closed
+71477536,2026-12-14T19:46:12.000,2026-12-14T19:59:01.000,NYPD,New York City Police Department,Illegal Parking,Double Parked Blocking Traffic,Street/Sidewalk,88 AVENUE,QUEENS,Closed
+71480757,2026-12-14T19:45:53.000,2026-12-14T22:23:22.000,DHS,Department of Homeless Services,Encampment,N/A,Residential Building/House,LEVERICH STREET,QUEENS,Closed
+71480550,2026-12-14T19:45:50.000,2026-12-14T19:59:02.000,NYPD,New York City Police Department,Illegal Parking,Double Parked Blocking Traffic,Street/Sidewalk,88 AVENUE,QUEENS,Closed
+71480565,2026-12-14T19:45:43.000,2026-12-14T21:14:06.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,64 PLACE,QUEENS,Closed
+71480171,2026-12-14T19:45:37.000,2026-12-14T21:41:43.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,40 STREET,BROOKLYN,Closed
+71480266,2026-12-14T19:45:35.000,2026-12-14T22:36:37.000,NYPD,New York City Police Department,Non-Emergency Police Matter,Other (complaint details),Store/Commercial,SACKETT STREET,BROOKLYN,Closed
+71477550,2026-12-14T19:45:32.000,2026-12-15T01:49:01.000,NYPD,New York City Police Department,Illegal Parking,Posted Parking Sign Violation,Street/Sidewalk,78 STREET,QUEENS,Closed
+71480080,2026-12-14T19:45:30.000,2026-12-14T21:16:56.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,EDENWALD AVENUE,BRONX,Closed
+71471299,2026-12-14T19:45:19.000,2026-12-14T20:22:17.000,NYPD,New York City Police Department,Illegal Parking,Commercial Overnight Parking,Street/Sidewalk,MOTT STREET,MANHATTAN,Closed
+71474373,2026-12-14T19:44:44.000,2026-12-15T00:29:33.000,NYPD,New York City Police Department,Abandoned Vehicle,With License Plate,Street/Sidewalk,VANDALIA AVENUE,BROOKLYN,Closed
+71476135,2026-12-14T19:44:32.000,2026-12-14T19:56:00.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,50 AVENUE,QUEENS,Closed
+71471358,2026-12-14T19:43:44.000,2026-12-14T21:41:42.000,NYPD,New York City Police Department,Illegal Parking,License Plate Obscured,Street/Sidewalk,40 STREET,BROOKLYN,Closed
+71478736,2026-12-14T19:43:43.000,2026-12-15T01:45:59.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,LINWOOD STREET,BROOKLYN,Closed
+71471314,2026-12-14T19:43:37.000,2026-12-14T19:55:59.000,NYPD,New York City Police Department,Noise - Vehicle,Car/Truck Horn,Street/Sidewalk,JANE STREET,MANHATTAN,Closed
+71471180,2026-12-14T19:42:48.000,2026-12-14T20:28:00.000,DEP,Department of Environmental Protection,Water Maintenance,Fire Hydrant Leaking,Sidewalk,184 STREET,QUEENS,Closed
+71479049,2026-12-14T19:42:41.000,2026-12-14T21:23:55.000,NYPD,New York City Police Department,Blocked Driveway,Partial Access,Street/Sidewalk,67 STREET,QUEENS,Closed
+71480282,2026-12-14T19:42:34.000,2026-12-14T19:59:02.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,STOCKHOLM STREET,BROOKLYN,Closed
+71478546,2026-12-14T19:42:32.000,2026-12-15T00:13:13.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,VINCENT AVENUE,BRONX,Closed
+71479139,2026-12-14T19:42:10.000,2026-12-14T19:49:54.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,ASTORIA BLVD SOUTH,QUEENS,Closed
+71471286,2026-12-14T19:42:09.000,2026-12-14T20:19:03.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,MARMION AVENUE,BRONX,Closed
+71474636,2026-12-14T19:42:06.000,2026-12-14T20:02:30.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,DUMONT AVENUE,BROOKLYN,Closed
+71474374,2026-12-14T19:41:28.000,2026-12-15T00:29:33.000,NYPD,New York City Police Department,Abandoned Vehicle,With License Plate,Street/Sidewalk,VANDALIA AVENUE,BROOKLYN,Closed
+71477517,2026-12-14T19:41:02.000,2026-12-15T01:09:58.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,SEAGIRT BOULEVARD,QUEENS,Closed
+71478654,2026-12-14T19:40:49.000,2026-12-14T21:41:42.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,40 STREET,BROOKLYN,Closed
+71470466,2026-12-14T19:40:17.000,2026-12-14T22:41:27.000,DHS,Department of Homeless Services,Encampment,N/A,Residential Building/House,SMITH STREET,BROOKLYN,Closed
+71473261,2026-12-14T19:39:58.000,2026-12-14T20:16:02.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,35 STREET,QUEENS,Closed
+71480711,2026-12-14T19:39:38.000,2026-12-14T20:28:41.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,8 AVENUE,MANHATTAN,Closed
+71470252,2026-12-14T19:38:01.000,2026-12-14T20:06:26.000,NYPD,New York City Police Department,Noise - Street/Sidewalk,Loud Talking,Street/Sidewalk,118 STREET,QUEENS,Closed
+71469984,2026-12-14T19:37:29.000,2026-12-15T00:29:32.000,NYPD,New York City Police Department,Abandoned Vehicle,With License Plate,Street/Sidewalk,VANDALIA AVENUE,BROOKLYN,Closed
+71479100,2026-12-14T19:37:14.000,2026-12-14T21:52:05.000,NYPD,New York City Police Department,Noise - Street/Sidewalk,Loud Talking,Street/Sidewalk,53 AVENUE,QUEENS,Closed
+71470269,2026-12-14T19:36:59.000,2026-12-14T21:23:54.000,NYPD,New York City Police Department,Blocked Driveway,Partial Access,Street/Sidewalk,67 STREET,QUEENS,Closed
+71471862,2026-12-14T19:35:43.000,2026-12-15T00:16:45.000,NYPD,New York City Police Department,Illegal Parking,Double Parked Blocking Traffic,Street/Sidewalk,ELMWOOD PARK DRIVE,STATEN ISLAND,Closed
+71477193,2026-12-14T19:35:30.000,2026-12-14T20:41:56.000,NYPD,New York City Police Department,Illegal Parking,Commercial Overnight Parking,Street/Sidewalk,EAST 40 STREET,BROOKLYN,Closed
+71469993,2026-12-14T19:34:45.000,2026-12-14T20:00:44.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,UNION STREET,BROOKLYN,Closed
+71478551,2026-12-14T19:34:37.000,2026-12-15T01:24:00.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,HOBART AVENUE,BRONX,Closed
+71470226,2026-12-14T19:34:10.000,2026-12-14T23:05:00.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,MONUMENT WALK,BROOKLYN,Closed
+71480671,2026-12-14T19:33:35.000,2026-12-15T01:39:27.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,ST MARK PLACE,STATEN ISLAND,Closed
+71473226,2026-12-14T19:32:59.000,2026-12-14T21:07:31.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,43 AVENUE,QUEENS,Closed
+71474749,2026-12-14T19:32:13.000,2026-12-14T19:37:06.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,ASTORIA BLVD SOUTH,QUEENS,Closed
+71479005,2026-12-14T19:31:46.000,2026-12-14T20:12:27.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,SAMPSON AVENUE,BRONX,Closed
+71471849,2026-12-14T19:30:51.000,2026-12-14T19:37:05.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,102 STREET,QUEENS,Closed
+71469983,2026-12-14T19:29:46.000,2026-12-15T00:29:32.000,NYPD,New York City Police Department,Abandoned Vehicle,With License Plate,Street/Sidewalk,VANDALIA AVENUE,BROOKLYN,Closed
+71477162,2026-12-14T19:29:28.000,2026-12-14T22:33:19.000,NYPD,New York City Police Department,Blocked Driveway,Partial Access,Street/Sidewalk,NEW UTRECHT AVENUE,BROOKLYN,Closed
+71474803,2026-12-14T19:29:06.000,2026-12-14T22:10:03.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,EAST 118 STREET,MANHATTAN,Closed
+71471748,2026-12-14T19:28:00.000,2026-12-14T20:47:59.000,NYPD,New York City Police Department,Abandoned Vehicle,With License Plate,Street/Sidewalk,88 ROAD,QUEENS,Closed
+71472940,2026-12-14T19:26:54.000,2026-12-14T19:43:51.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,CLERMONT AVENUE,BROOKLYN,Closed
+71474210,2026-12-14T19:26:13.000,2026-12-14T19:59:00.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,WEBSTER AVENUE,BRONX,Closed
+71469861,2026-12-14T19:25:08.000,2026-12-14T22:13:20.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,LORING PLACE,BRONX,Closed
+71476182,2026-12-14T19:24:53.000,2026-12-14T19:29:49.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,ASTORIA BLVD SOUTH,QUEENS,Closed
+71474396,2026-12-14T19:24:08.000,2026-12-14T22:36:39.000,NYPD,New York City Police Department,Drinking,In Public,Store/Commercial,SACKETT STREET,BROOKLYN,Closed
+71476225,2026-12-14T19:24:07.000,2026-12-14T22:19:13.000,NYPD,New York City Police Department,Illegal Parking,Posted Parking Sign Violation,Street/Sidewalk,EAST 108 STREET,MANHATTAN,Closed
+71479053,2026-12-14T19:23:50.000,2026-12-14T19:59:01.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,59 AVENUE,QUEENS,Closed
+71473277,2026-12-14T19:22:50.000,2026-12-14T19:46:52.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,MALONE AVENUE,STATEN ISLAND,Closed
+71478733,2026-12-14T19:22:47.000,2026-12-15T00:29:32.000,NYPD,New York City Police Department,Illegal Parking,Double Parked Blocking Traffic,Street/Sidewalk,NICHOLS AVENUE,BROOKLYN,Closed
+71476051,2026-12-14T19:22:45.000,2026-12-14T22:28:27.000,NYPD,New York City Police Department,Noise - Residential,Loud Television,Residential Building/House,MADISON AVENUE,MANHATTAN,Closed
+71471312,2026-12-14T19:22:32.000,2026-12-14T22:26:51.000,NYPD,New York City Police Department,Illegal Parking,Double Parked Blocking Traffic,Street/Sidewalk,FATHER ZEISER PLACE,BRONX,Closed
+71480606,2026-12-14T19:22:23.000,2026-12-14T19:34:04.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,50 AVENUE,QUEENS,Closed
+71471373,2026-12-14T19:22:18.000,2026-12-14T20:22:18.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,EAST 96 STREET,BROOKLYN,Closed
+71469858,2026-12-14T19:22:18.000,2026-12-15T01:30:29.000,NYPD,New York City Police Department,Illegal Parking,Blocked Crosswalk,Street/Sidewalk,EAST 211 STREET,BRONX,Closed
+71476146,2026-12-14T19:21:48.000,2026-12-14T21:04:30.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,45 AVENUE,QUEENS,Closed
+71480556,2026-12-14T19:21:37.000,2026-12-15T01:28:01.000,NYPD,New York City Police Department,Abandoned Vehicle,With License Plate,Street/Sidewalk,79 STREET,QUEENS,Closed
+71480439,2026-12-14T19:20:49.000,2026-12-15T00:54:57.000,DHS,Department of Homeless Services,Homeless Person Assistance,Chronic,Street/Sidewalk,1 AVENUE,MANHATTAN,Closed
+71471487,2026-12-14T19:20:44.000,2026-12-14T19:49:54.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,KNICKERBOCKER AVENUE,BROOKLYN,Closed
+71469830,2026-12-14T19:20:27.000,2026-12-14T20:44:56.000,NYPD,New York City Police Department,Non-Emergency Police Matter,Trespassing,Residential Building/House,GRAND CONCOURSE,BRONX,Closed
+71480750,2026-12-14T19:20:12.000,2026-12-14T22:44:28.000,DHS,Department of Homeless Services,Encampment,N/A,Street/Sidewalk,WEST 22 STREET,MANHATTAN,Closed
+71477096,2026-12-14T19:18:14.000,2026-12-14T19:46:52.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,DEREIMER AVENUE,BRONX,Closed
+71477673,2026-12-14T19:17:58.000,2026-12-14T19:30:30.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,EAST 67 STREET,MANHATTAN,Closed
+71472917,2026-12-14T19:17:45.000,2026-12-14T19:43:51.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,NOSTRAND AVENUE,BROOKLYN,Closed
+71471814,2026-12-14T19:17:32.000,2026-12-14T20:28:42.000,NYPD,New York City Police Department,Abandoned Vehicle,With License Plate,Street/Sidewalk,25 AVENUE,QUEENS,Closed
+71469759,2026-12-14T19:17:01.000,2026-12-14T21:10:00.000,DEP,Department of Environmental Protection,Sewer Maintenance,Backup,Sewer,LOGAN AVENUE,BRONX,Closed
+71470555,2026-12-14T19:16:57.000,2026-12-14T19:35:08.000,DSNY,Department of Sanitation,Vendor Enforcement,Food Vendor,Street,33 STREET,QUEENS,Closed
+71474378,2026-12-14T19:15:56.000,2026-12-15T00:22:18.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,LINDEN BOULEVARD,BROOKLYN,Closed
+71469721,2026-12-14T19:15:23.000,2026-12-14T19:21:00.000,DEP,Department of Environmental Protection,Sewer Maintenance,Odor,Sewer,BAYCHESTER AVENUE,BRONX,Closed
+71480840,2026-12-14T19:14:15.000,2026-12-14T19:35:08.000,DSNY,Department of Sanitation,Vendor Enforcement,Food Vendor,Street,63 DRIVE,QUEENS,Closed
+71474273,2026-12-14T19:13:18.000,2026-12-14T22:49:43.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,19 LANE,BROOKLYN,Closed
+71474761,2026-12-14T19:12:56.000,2026-12-14T19:40:49.000,NYPD,New York City Police Department,Illegal Parking,Double Parked Blocking Traffic,Street/Sidewalk,JUNCTION BOULEVARD,QUEENS,Closed
+71470032,2026-12-14T19:12:41.000,2026-12-14T20:41:55.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,EAST 11 STREET,MANHATTAN,Closed
+71478616,2026-12-14T19:12:35.000,2026-12-14T22:09:32.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,EAST 29 STREET,BROOKLYN,Closed
+71474750,2026-12-14T19:12:17.000,2026-12-14T19:19:48.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,ASTORIA BLVD SOUTH,QUEENS,Closed
+71476159,2026-12-14T19:11:45.000,2026-12-14T21:45:03.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,74 STREET,QUEENS,Closed
+71477596,2026-12-14T19:11:25.000,2026-12-14T20:22:19.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,KISSENA BOULEVARD,QUEENS,Closed
+71478628,2026-12-14T19:10:55.000,2026-12-14T22:14:01.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,STILLWELL AVENUE,BROOKLYN,Closed
+71471402,2026-12-14T19:10:32.000,2026-12-14T21:10:54.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,ARGYLE ROAD,BROOKLYN,Closed
+71477548,2026-12-14T19:10:32.000,2026-12-14T19:34:04.000,NYPD,New York City Police Department,Illegal Parking,Posted Parking Sign Violation,Street/Sidewalk,80 AVENUE,QUEENS,Closed
+71478674,2026-12-14T19:10:31.000,2026-12-14T22:59:45.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,6 AVENUE,BROOKLYN,Closed
+71477206,2026-12-14T19:10:30.000,2026-12-15T01:34:15.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,EAST 95 STREET,BROOKLYN,Closed
+71480619,2026-12-14T19:10:18.000,2026-12-14T21:14:09.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,29 AVENUE,QUEENS,Closed
+71474202,2026-12-14T19:09:40.000,2026-12-14T20:12:52.000,NYPD,New York City Police Department,Illegal Parking,Double Parked Blocking Vehicle,Street/Sidewalk,DAVIDSON AVENUE,BRONX,Closed
+71471730,2026-12-14T19:09:38.000,2026-12-14T20:19:04.000,NYPD,New York City Police Department,Noise - Residential,Loud Talking,Residential Building/House,BROADWAY,QUEENS,Closed
+71473275,2026-12-14T19:09:23.000,2026-12-14T19:37:48.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,MILL ROAD,STATEN ISLAND,Closed
+71474928,2026-12-14T19:09:20.000,2026-12-14T19:35:08.000,DSNY,Department of Sanitation,Vendor Enforcement,Food Vendor,Street,WEST END AVENUE,MANHATTAN,Closed
+71474809,2026-12-14T19:08:54.000,2026-12-14T21:29:35.000,NYPD,New York City Police Department,Noise - Street/Sidewalk,Loud Talking,Street/Sidewalk,WEST 152 STREET,MANHATTAN,Closed
+71479163,2026-12-14T19:08:34.000,2026-12-14T19:55:59.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,CLEVELAND AVENUE,STATEN ISLAND,Closed
+71475795,2026-12-14T19:08:26.000,2026-12-15T00:26:31.000,NYPD,New York City Police Department,Abandoned Vehicle,With License Plate,Street/Sidewalk,VANDALIA AVENUE,BROOKLYN,Closed
+71477131,2026-12-14T19:07:54.000,2026-12-14T22:42:49.000,NYPD,New York City Police Department,Illegal Parking,License Plate Obscured,Street/Sidewalk,SHELL ROAD,BROOKLYN,Closed
+71480630,2026-12-14T19:07:24.000,2026-12-14T19:56:00.000,NYPD,New York City Police Department,Noise - Residential,Loud Talking,Residential Building/House,67 AVENUE,QUEENS,Closed
+71469877,2026-12-14T19:06:44.000,2026-12-14T22:09:22.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,EAST 29 STREET,BROOKLYN,Closed
+71470321,2026-12-14T19:06:38.000,2026-12-14T19:34:03.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,200 STREET,QUEENS,Closed
+71477522,2026-12-14T19:06:36.000,2026-12-14T20:06:26.000,NYPD,New York City Police Department,Noise - Street/Sidewalk,Loud Talking,Street/Sidewalk,118 STREET,QUEENS,Closed
+71477139,2026-12-14T19:06:32.000,2026-12-14T22:42:49.000,NYPD,New York City Police Department,Illegal Parking,Commercial Overnight Parking,Street/Sidewalk,SHELL ROAD,BROOKLYN,Closed
+71474759,2026-12-14T19:06:27.000,2026-12-14T19:15:48.000,NYPD,New York City Police Department,Noise - Vehicle,Car/Truck Horn,Street/Sidewalk,80 STREET,QUEENS,Closed
+71477103,2026-12-14T19:06:22.000,2026-12-14T19:40:49.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,PAULDING AVENUE,BRONX,Closed
+71469981,2026-12-14T19:05:55.000,2026-12-15T00:26:12.000,NYPD,New York City Police Department,Abandoned Vehicle,With License Plate,Street/Sidewalk,ELTON STREET,BROOKLYN,Closed
+71472607,2026-12-14T19:03:54.000,2026-12-14T20:27:00.000,DEP,Department of Environmental Protection,Water Maintenance,No Water,N/A,WEST 168 STREET,MANHATTAN,Closed
+71478783,2026-12-14T19:03:43.000,2026-12-14T19:49:54.000,NYPD,New York City Police Department,Illegal Parking,Posted Parking Sign Violation,Street/Sidewalk,MYRTLE AVENUE,BROOKLYN,Closed
+71476176,2026-12-14T19:03:31.000,2026-12-14T19:59:02.000,NYPD,New York City Police Department,Noise - Commercial,Loud Music/Party,Store/Commercial,40 AVENUE,QUEENS,Closed
+71477646,2026-12-14T19:03:22.000,2026-12-14T19:15:46.000,NYPD,New York City Police Department,Noise - Vehicle,Car/Truck Horn,Street/Sidewalk,80 STREET,QUEENS,Closed
+71473367,2026-12-14T19:02:34.000,2026-12-14T22:14:18.000,DHS,Department of Homeless Services,Encampment,N/A,Street/Sidewalk,EAST 13 STREET,MANHATTAN,Closed
+71478723,2026-12-14T19:02:26.000,2026-12-15T00:25:57.000,NYPD,New York City Police Department,Abandoned Vehicle,With License Plate,Street/Sidewalk,ESSEX STREET,BROOKLYN,Closed
+71478785,2026-12-14T19:02:07.000,2026-12-14T22:53:12.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,GOLD STREET,BROOKLYN,Closed
+71470273,2026-12-14T19:02:04.000,2026-12-14T21:35:37.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,71 STREET,QUEENS,Closed
+71470311,2026-12-14T19:01:54.000,2026-12-14T21:00:52.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,LITHONIA AVENUE,QUEENS,Closed
+71470331,2026-12-14T19:01:32.000,2026-12-14T19:30:32.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,WETHEROLE STREET,QUEENS,Closed
+71474733,2026-12-14T19:01:29.000,2026-12-14T19:12:29.000,NYPD,New York City Police Department,Non-Emergency Police Matter,Other (complaint details),Park/Playground,PLAZA 67,QUEENS,Closed
+71479212,2026-12-14T19:01:15.000,2026-12-14T19:02:06.000,DPR,Department of Parks and Recreation,Maintenance or Facility,Unsecured Facility,Park,WEST 151 STREET,MANHATTAN,Closed
+71471266,2026-12-14T19:01:05.000,2026-12-14T20:02:20.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,WESTCHESTER AVENUE,BRONX,Closed
+71477838,2026-12-14T19:00:37.000,2026-12-14T22:05:11.000,NYPD,New York City Police Department,Abandoned Vehicle,With License Plate,Street/Sidewalk,244 STREET,QUEENS,Closed
+71475624,2026-12-14T18:59:57.000,2026-12-14T20:03:22.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,WESTCHESTER AVENUE,BRONX,Closed
+71471918,2026-12-14T18:59:44.000,2026-12-14T19:02:25.000,DPR,Department of Parks and Recreation,Maintenance or Facility,Unsecured Facility,Park,AMSTERDAM AVENUE,MANHATTAN,Closed
+71477264,2026-12-14T18:59:39.000,2026-12-14T19:26:48.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,UNION STREET,BROOKLYN,Closed
+71475794,2026-12-14T18:59:31.000,2026-12-15T00:25:40.000,NYPD,New York City Police Department,Abandoned Vehicle,With License Plate,Street/Sidewalk,SCHROEDERS AVENUE,BROOKLYN,Closed
+71480103,2026-12-14T18:59:30.000,2026-12-15T01:59:26.000,NYPD,New York City Police Department,Illegal Parking,Double Parked Blocking Traffic,Street/Sidewalk,WEST 230 STREET,BRONX,Closed
+71477821,2026-12-14T18:59:29.000,2026-12-14T19:05:16.000,DSNY,Department of Sanitation,Vendor Enforcement,Food Vendor,Street,ARCHER AVENUE,QUEENS,Closed
+71472919,2026-12-14T18:58:34.000,2026-12-14T20:22:08.000,NYPD,New York City Police Department,Illegal Parking,Posted Parking Sign Violation,Street/Sidewalk,MONROE STREET,BROOKLYN,Closed
+71470443,2026-12-14T18:58:25.000,2026-12-14T22:17:20.000,DHS,Department of Homeless Services,Encampment,N/A,Street/Sidewalk,BROADWAY,MANHATTAN,Closed
+71470323,2026-12-14T18:58:22.000,2026-12-14T19:29:49.000,NYPD,New York City Police Department,Illegal Parking,Posted Parking Sign Violation,Street/Sidewalk,SPRINGFIELD BOULEVARD,QUEENS,Closed
+71470233,2026-12-14T18:58:16.000,2026-12-14T19:23:22.000,NYPD,New York City Police Department,Drug Activity,Use Indoor,Hallway,EAST 174 STREET,BRONX,Closed
+71471917,2026-12-14T18:58:11.000,2026-12-14T19:02:42.000,DPR,Department of Parks and Recreation,Maintenance or Facility,Unsecured Facility,Park,WEST 123 STREET,MANHATTAN,Closed
+71476226,2026-12-14T18:57:48.000,2026-12-15T00:19:15.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,WEST 107 STREET,MANHATTAN,Closed
+71480087,2026-12-14T18:57:43.000,2026-12-14T19:30:32.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,EAST 179 STREET,BRONX,Closed
+71478726,2026-12-14T18:57:39.000,2026-12-15T00:25:26.000,NYPD,New York City Police Department,Abandoned Vehicle,With License Plate,Street/Sidewalk,VANDALIA AVENUE,BROOKLYN,Closed
+71470347,2026-12-14T18:57:10.000,2026-12-14T19:01:14.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,ASTORIA BLVD SOUTH,QUEENS,Closed
+71470437,2026-12-14T18:56:36.000,2026-12-14T19:03:07.000,DPR,Department of Parks and Recreation,Maintenance or Facility,Unsecured Facility,Park,WEST 129 STREET,MANHATTAN,Closed
+71469893,2026-12-14T18:56:28.000,2026-12-14T20:15:52.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,83 STREET,BROOKLYN,Closed
+71478710,2026-12-14T18:55:37.000,2026-12-14T20:02:04.000,NYPD,New York City Police Department,Noise - Vehicle,Engine Idling,Street/Sidewalk,MCDONALD AVENUE,BROOKLYN,Closed
+71472890,2026-12-14T18:55:29.000,2026-12-15T00:25:08.000,NYPD,New York City Police Department,Abandoned Vehicle,With License Plate,Street/Sidewalk,SCHROEDERS AVENUE,BROOKLYN,Closed
+71470293,2026-12-14T18:55:27.000,2026-12-14T21:20:52.000,NYPD,New York City Police Department,Illegal Parking,Blocked Crosswalk,Street/Sidewalk,39 STREET,QUEENS,Closed
+71479085,2026-12-14T18:54:47.000,2026-12-14T19:12:01.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,50 AVENUE,QUEENS,Closed
+71480172,2026-12-14T18:54:28.000,2026-12-14T20:03:09.000,NYPD,New York City Police Department,Noise - Residential,Loud Talking,Residential Building/House,LINDEN BOULEVARD,BROOKLYN,Closed
+71480241,2026-12-14T18:54:28.000,2026-12-15T00:25:10.000,NYPD,New York City Police Department,Abandoned Vehicle,With License Plate,Street/Sidewalk,SCHROEDERS AVENUE,BROOKLYN,Closed
+71478614,2026-12-14T18:54:25.000,2026-12-14T21:41:43.000,NYPD,New York City Police Department,Blocked Driveway,Partial Access,Street/Sidewalk,EAST 2 STREET,BROOKLYN,Closed
+71474835,2026-12-14T18:54:05.000,2026-12-14T19:04:04.000,DPR,Department of Parks and Recreation,Maintenance or Facility,Unsecured Facility,Park,ST NICHOLAS AVENUE,MANHATTAN,Closed
+71476087,2026-12-14T18:53:38.000,2026-12-15T01:23:52.000,NYPD,New York City Police Department,Illegal Parking,Paper License Plates,Street/Sidewalk,69 LANE,QUEENS,Closed
+71473292,2026-12-14T18:53:33.000,2026-12-14T19:56:00.000,NYPD,New York City Police Department,Traffic,Congestion/Gridlock,Street/Sidewalk,EAST 35 STREET,MANHATTAN,Closed
+71473284,2026-12-14T18:53:03.000,2026-12-14T20:54:25.000,NYPD,New York City Police Department,Noise - Residential,Loud Talking,Residential Building/House,EAST 20 STREET,MANHATTAN,Closed
+71472941,2026-12-14T18:53:03.000,2026-12-14T19:43:51.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,CLERMONT AVENUE,BROOKLYN,Closed
+71479075,2026-12-14T18:52:17.000,2026-12-14T20:02:03.000,NYPD,New York City Police Department,Blocked Driveway,Partial Access,Street/Sidewalk,37 AVENUE,QUEENS,Closed
+71472961,2026-12-14T18:52:11.000,2026-12-14T20:07:39.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,MESEROLE AVENUE,BROOKLYN,Closed
+71471916,2026-12-14T18:52:03.000,2026-12-14T19:04:23.000,DPR,Department of Parks and Recreation,Maintenance or Facility,Unsecured Facility,Park,MORNINGSIDE PARK,MANHATTAN,Closed
+71471491,2026-12-14T18:52:02.000,2026-12-14T19:40:49.000,NYPD,New York City Police Department,Illegal Parking,Blocked Crosswalk,Street/Sidewalk,JAY STREET,BROOKLYN,Closed
+71470341,2026-12-14T18:51:50.000,2026-12-14T19:49:53.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,10 STREET,QUEENS,Closed
+71478725,2026-12-14T18:51:46.000,2026-12-15T00:25:06.000,NYPD,New York City Police Department,Abandoned Vehicle,With License Plate,Street/Sidewalk,SCHROEDERS AVENUE,BROOKLYN,Closed
+71471850,2026-12-14T18:51:25.000,2026-12-14T19:34:04.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,108 STREET,QUEENS,Closed
+71472014,2026-12-14T18:50:31.000,2026-12-14T19:05:11.000,DSNY,Department of Sanitation,Vendor Enforcement,Food Vendor,Street,ARCHER AVENUE,QUEENS,Closed
+71472889,2026-12-14T18:50:30.000,2026-12-15T00:24:47.000,NYPD,New York City Police Department,Abandoned Vehicle,With License Plate,Street/Sidewalk,SCHROEDERS AVENUE,BROOKLYN,Closed
+71470436,2026-12-14T18:50:25.000,2026-12-14T19:04:44.000,DPR,Department of Parks and Recreation,Maintenance or Facility,Unsecured Facility,Park,HAMILTON PLACE,MANHATTAN,Closed
+71475855,2026-12-14T18:50:12.000,2026-12-15T01:03:29.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,BOERUM STREET,BROOKLYN,Closed
+71471346,2026-12-14T18:50:08.000,2026-12-14T21:47:47.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,62 STREET,BROOKLYN,Closed
+71478788,2026-12-14T18:50:02.000,2026-12-14T19:46:53.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,CUMBERLAND STREET,BROOKLYN,Closed
+71477161,2026-12-14T18:49:53.000,2026-12-14T20:09:27.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,WEST 9 STREET,BROOKLYN,Closed
+71478558,2026-12-14T18:49:34.000,2026-12-14T19:29:49.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,ANTHONY AVENUE,BRONX,Closed
+71476059,2026-12-14T18:49:02.000,2026-12-14T19:30:57.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,12 STREET,QUEENS,Closed
+71474246,2026-12-14T18:48:49.000,2026-12-14T22:26:51.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,EAST 29 STREET,BROOKLYN,Closed
+71474375,2026-12-14T18:48:44.000,2026-12-15T00:25:06.000,NYPD,New York City Police Department,Abandoned Vehicle,With License Plate,Street/Sidewalk,SCHROEDERS AVENUE,BROOKLYN,Closed
+71477505,2026-12-14T18:48:05.000,2026-12-14T19:43:51.000,NYPD,New York City Police Department,Noise - Vehicle,Car/Truck Music,Street/Sidewalk,10 STREET,QUEENS,Closed
+71470435,2026-12-14T18:47:57.000,2026-12-14T19:05:03.000,DPR,Department of Parks and Recreation,Maintenance or Facility,Unsecured Facility,Park,AMSTERDAM AVENUE,MANHATTAN,Closed
+71477723,2026-12-14T18:47:44.000,2026-12-14T22:20:21.000,DHS,Department of Homeless Services,Encampment,N/A,Park/Playground,BROADWAY,BROOKLYN,Closed
+71474783,2026-12-14T18:47:20.000,2026-12-14T19:56:00.000,NYPD,New York City Police Department,Noise - Vehicle,Car/Truck Horn,Street/Sidewalk,EAST 35 STREET,MANHATTAN,Closed
+71477541,2026-12-14T18:47:17.000,2026-12-15T01:23:26.000,NYPD,New York City Police Department,Illegal Parking,Paper License Plates,Street/Sidewalk,69 LANE,QUEENS,Closed
+71480108,2026-12-14T18:47:10.000,2026-12-14T22:02:09.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,MARION AVENUE,BRONX,Closed
+71474854,2026-12-14T18:47:07.000,2026-12-14T22:14:19.000,DHS,Department of Homeless Services,Encampment,N/A,Street/Sidewalk,UNION HALL STREET,QUEENS,Closed
+71475793,2026-12-14T18:46:35.000,2026-12-15T00:23:59.000,NYPD,New York City Police Department,Abandoned Vehicle,With License Plate,Street/Sidewalk,JEROME STREET,BROOKLYN,Closed
+71470234,2026-12-14T18:46:32.000,2026-12-14T19:49:54.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,HAVEMEYER AVENUE,BRONX,Closed
+71473356,2026-12-14T18:46:05.000,2026-12-14T19:05:34.000,DPR,Department of Parks and Recreation,Maintenance or Facility,Unsecured Facility,Park,AMSTERDAM AVENUE,MANHATTAN,Closed
+71479188,2026-12-14T18:44:38.000,2026-12-14T19:12:03.000,NYPD,New York City Police Department,Illegal Parking,Posted Parking Sign Violation,Street/Sidewalk,LENOX AVENUE,MANHATTAN,Closed
+71471902,2026-12-14T18:44:13.000,2026-12-15T00:59:28.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,WEST 180 STREET,MANHATTAN,Closed
+71478722,2026-12-14T18:43:54.000,2026-12-15T00:23:58.000,NYPD,New York City Police Department,Abandoned Vehicle,With License Plate,Street/Sidewalk,JEROME STREET,BROOKLYN,Closed
+71480248,2026-12-14T18:43:53.000,2026-12-15T00:56:27.000,NYPD,New York City Police Department,Illegal Parking,Double Parked Blocking Traffic,Street/Sidewalk,NICHOLS AVENUE,BROOKLYN,Closed
+71471751,2026-12-14T18:43:50.000,2026-12-14T19:59:00.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,103 AVENUE,QUEENS,Closed
+71471925,2026-12-14T18:43:48.000,2026-12-14T22:14:18.000,DHS,Department of Homeless Services,Encampment,N/A,Street/Sidewalk,UNION HALL STREET,QUEENS,Closed
+71469928,2026-12-14T18:43:16.000,2026-12-15T00:56:31.000,NYPD,New York City Police Department,Illegal Parking,Parking Permit Improper Use,Street/Sidewalk,70 STREET,BROOKLYN,Closed
+71469924,2026-12-14T18:43:06.000,2026-12-14T19:16:14.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,BROOKLYN AVENUE,BROOKLYN,Closed
+71473139,2026-12-14T18:42:12.000,2026-12-14T19:30:53.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,12 STREET,QUEENS,Closed
+71474423,2026-12-14T18:41:37.000,2026-12-14T20:12:27.000,NYPD,New York City Police Department,Illegal Parking,Posted Parking Sign Violation,Street/Sidewalk,GRAND AVENUE,BROOKLYN,Closed
+71471507,2026-12-14T18:41:06.000,2026-12-14T20:47:58.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,EAST 11 STREET,MANHATTAN,Closed
+71474646,2026-12-14T18:39:47.000,2026-12-14T19:08:07.000,NYPD,New York City Police Department,Illegal Parking,Double Parked Blocking Vehicle,Street/Sidewalk,BRONX RIVER AVENUE,BRONX,Closed
+71475790,2026-12-14T18:39:28.000,2026-12-15T00:23:40.000,NYPD,New York City Police Department,Abandoned Vehicle,With License Plate,Street/Sidewalk,SCHROEDERS AVENUE,BROOKLYN,Closed
+71470552,2026-12-14T18:39:24.000,2026-12-14T19:05:12.000,DSNY,Department of Sanitation,Vendor Enforcement,Non-Food Vendor,Street,BROADWAY,MANHATTAN,Closed
+71477608,2026-12-14T18:37:39.000,2026-12-14T20:19:04.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,VIETOR AVENUE,QUEENS,Closed
+71474266,2026-12-14T18:34:27.000,2026-12-14T21:38:37.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,85 STREET,BROOKLYN,Closed
+71480265,2026-12-14T18:33:59.000,2026-12-14T23:17:03.000,NYPD,New York City Police Department,Illegal Parking,Blocked Bike Lane,Street/Sidewalk,FIFTH AVENUE,BROOKLYN,Closed
+71472914,2026-12-14T18:33:52.000,2026-12-14T22:36:37.000,NYPD,New York City Police Department,Non-Emergency Police Matter,Other (complaint details),Store/Commercial,SACKETT STREET,BROOKLYN,Closed
+71475710,2026-12-14T18:33:47.000,2026-12-14T19:30:43.000,NYPD,New York City Police Department,Traffic,Congestion/Gridlock,Street/Sidewalk,13 AVENUE,BROOKLYN,Closed
+71480178,2026-12-14T18:33:41.000,2026-12-14T19:29:50.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,EAST 38 STREET,BROOKLYN,Closed
+71471442,2026-12-14T18:33:36.000,2026-12-15T00:22:46.000,NYPD,New York City Police Department,Abandoned Vehicle,With License Plate,Street/Sidewalk,LOCKE STREET,BROOKLYN,Closed
+71474230,2026-12-14T18:33:05.000,2026-12-14T22:13:20.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,LORING PLACE,BRONX,Closed
+71477273,2026-12-14T18:32:46.000,2026-12-14T22:38:35.000,NYPD,New York City Police Department,Illegal Parking,Blocked Bike Lane,Street/Sidewalk,THIRD AVENUE,BROOKLYN,Closed
+71473143,2026-12-14T18:32:45.000,2026-12-14T20:09:27.000,NYPD,New York City Police Department,Noise - Vehicle,Car/Truck Music,Street/Sidewalk,BEACH 105 STREET,QUEENS,Closed
+71477272,2026-12-14T18:32:42.000,2026-12-14T22:39:26.000,NYPD,New York City Police Department,Illegal Parking,Blocked Bike Lane,Street/Sidewalk,THIRD AVENUE,BROOKLYN,Closed
+71478615,2026-12-14T18:32:36.000,2026-12-14T19:49:57.000,NYPD,New York City Police Department,Blocked Driveway,Partial Access,Street/Sidewalk,VILLAGE ROAD NORTH,BROOKLYN,Closed
+71471464,2026-12-14T18:32:25.000,2026-12-14T22:37:33.000,NYPD,New York City Police Department,Illegal Parking,Blocked Bike Lane,Street/Sidewalk,THIRD AVENUE,BROOKLYN,Closed
+71472883,2026-12-14T18:32:11.000,2026-12-14T21:58:15.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,SUMPTER STREET,BROOKLYN,Closed
+71472911,2026-12-14T18:32:09.000,2026-12-14T22:39:06.000,NYPD,New York City Police Department,Illegal Parking,Blocked Bike Lane,Street/Sidewalk,3 AVENUE,BROOKLYN,Closed
+71480074,2026-12-14T18:31:26.000,2026-12-14T18:41:56.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,UNDERCLIFF AVENUE,BRONX,Closed
+71478663,2026-12-14T18:31:04.000,2026-12-14T19:49:54.000,NYPD,New York City Police Department,Illegal Parking,Unauthorized Bus Layover,Street/Sidewalk,60 STREET,BROOKLYN,Closed
+71472902,2026-12-14T18:30:25.000,2026-12-15T00:22:33.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,LOCKE STREET,BROOKLYN,Closed
+71480166,2026-12-14T18:30:00.000,2026-12-14T19:30:31.000,NYPD,New York City Police Department,Noise - Street/Sidewalk,Loud Music/Party,Street/Sidewalk,13 AVENUE,BROOKLYN,Closed
+71469737,2026-12-14T18:29:48.000,2026-12-14T19:35:00.000,DEP,Department of Environmental Protection,Sewer Maintenance,Flooding on Street,Street,LIGHT STREET,BRONX,Closed
+71474416,2026-12-14T18:29:42.000,2026-12-14T18:45:21.000,NYPD,New York City Police Department,Noise - Street/Sidewalk,Loud Music/Party,Street/Sidewalk,LAWRENCE STREET,BROOKLYN,Closed
+71471290,2026-12-14T18:29:42.000,2026-12-14T19:19:50.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,BARKER AVENUE,BRONX,Closed
+71474644,2026-12-14T18:29:33.000,2026-12-14T18:54:57.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,HOLLAND AVENUE,BRONX,Closed
+71474769,2026-12-14T18:29:15.000,2026-12-15T01:02:58.000,NYPD,New York City Police Department,Illegal Parking,Commercial Overnight Parking,Street/Sidewalk,GRANDVIEW AVENUE,STATEN ISLAND,Closed
+71469854,2026-12-14T18:28:03.000,2026-12-14T19:46:53.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,SEDGWICK AVENUE,BRONX,Closed
+71477178,2026-12-14T18:27:19.000,2026-12-14T19:30:01.000,NYPD,New York City Police Department,Traffic,Congestion/Gridlock,Street/Sidewalk,13 AVENUE,BROOKLYN,Closed
+71478806,2026-12-14T18:27:16.000,2026-12-14T18:45:20.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,MESEROLE AVENUE,BROOKLYN,Closed
+71470442,2026-12-14T18:25:56.000,2026-12-14T22:50:30.000,DHS,Department of Homeless Services,Encampment,N/A,Street/Sidewalk,RIVERSIDE DRIVE,MANHATTAN,Closed
+71471752,2026-12-14T18:25:49.000,2026-12-14T19:15:49.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,JAMAICA AVENUE,QUEENS,Closed
+71480267,2026-12-14T18:25:37.000,2026-12-14T22:36:37.000,NYPD,New York City Police Department,Drinking,In Public,Store/Commercial,SACKETT STREET,BROOKLYN,Closed
+71478450,2026-12-14T18:24:46.000,2026-12-14T18:30:00.000,DEP,Department of Environmental Protection,Water Maintenance,Water Main Break,Street,WEST 168 STREET,MANHATTAN,Closed
+71475650,2026-12-14T18:24:18.000,2026-12-14T19:08:05.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,LACONIA AVENUE,BRONX,Closed
+71480165,2026-12-14T18:24:12.000,2026-12-14T19:29:49.000,NYPD,New York City Police Department,Noise - Street/Sidewalk,Loud Music/Party,Street/Sidewalk,13 AVENUE,BROOKLYN,Closed
+71476195,2026-12-14T18:23:58.000,2026-12-14T21:55:10.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,CAROLINE STREET,STATEN ISLAND,Closed
+71471667,2026-12-14T18:23:33.000,2026-12-14T19:55:50.000,DHS,Department of Homeless Services,Homeless Person Assistance,Non-Chronic,Street/Sidewalk,6 AVENUE,MANHATTAN,Closed
+71477614,2026-12-14T18:23:05.000,2026-12-14T19:15:55.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,65 AVENUE,QUEENS,Closed
+71477257,2026-12-14T18:22:43.000,2026-12-15T00:22:18.000,NYPD,New York City Police Department,Illegal Parking,Posted Parking Sign Violation,Street/Sidewalk,LOCKE STREET,BROOKLYN,Closed
+71471744,2026-12-14T18:22:28.000,2026-12-14T23:12:42.000,NYPD,New York City Police Department,Animal-Abuse,Neglected,Residential Building/House,SEAGIRT AVENUE,QUEENS,Closed
+71475668,2026-12-14T18:21:48.000,2026-12-14T23:15:57.000,NYPD,New York City Police Department,Blocked Driveway,Partial Access,Street/Sidewalk,WEST 12 STREET,BROOKLYN,Closed
+71480537,2026-12-14T18:21:38.000,2026-12-14T18:54:57.000,NYPD,New York City Police Department,Blocked Driveway,Partial Access,Street/Sidewalk,86 AVENUE,QUEENS,Closed
+71478560,2026-12-14T18:21:06.000,2026-12-14T20:28:42.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,HENNESSY PLACE,BRONX,Closed
+71477639,2026-12-14T18:19:19.000,2026-12-14T19:29:49.000,NYPD,New York City Police Department,Illegal Parking,Parking Permit Improper Use,Street/Sidewalk,103 STREET,QUEENS,Closed
+71476060,2026-12-14T18:14:44.000,2026-12-15T00:23:06.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,WALL STREET,MANHATTAN,Closed
+71472776,2026-12-14T18:14:08.000,2026-12-15T00:53:24.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,OCEAN AVENUE,BROOKLYN,Closed
+71471264,2026-12-14T18:14:06.000,2026-12-14T18:18:44.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,WESTCHESTER AVENUE,BRONX,Closed
+71471339,2026-12-14T18:13:55.000,2026-12-14T20:15:52.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,83 STREET,BROOKLYN,Closed
+71477082,2026-12-14T18:13:06.000,2026-12-14T18:18:44.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,WESTCHESTER AVENUE,BRONX,Closed
+71479167,2026-12-14T18:12:28.000,2026-12-14T20:48:22.000,NYPD,New York City Police Department,Urinating in Public,N/A,Street/Sidewalk,UNION SQUARE EAST,MANHATTAN,Closed
+71474746,2026-12-14T18:12:13.000,2026-12-14T18:16:28.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,ASTORIA BLVD SOUTH,QUEENS,Closed
+71471325,2026-12-14T18:11:36.000,2026-12-14T20:06:26.000,NYPD,New York City Police Department,Noise - Vehicle,Engine Idling,Street/Sidewalk,AVENUE Y,BROOKLYN,Closed
+71477555,2026-12-14T18:10:33.000,2026-12-14T23:12:56.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,262 STREET,QUEENS,Closed
+71479009,2026-12-14T18:09:48.000,2026-12-14T19:15:49.000,NYPD,New York City Police Department,Noise - Residential,Loud Talking,Residential Building/House,35 AVENUE,QUEENS,Closed
+71472853,2026-12-14T18:09:44.000,2026-12-15T00:43:00.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,EMPIRE BOULEVARD,BROOKLYN,Closed
+71472791,2026-12-14T18:08:55.000,2026-12-14T20:16:02.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,83 STREET,BROOKLYN,Closed
+71470236,2026-12-14T18:08:52.000,2026-12-14T19:15:48.000,NYPD,New York City Police Department,Noise - Residential,Loud Talking,Residential Building/House,35 AVENUE,QUEENS,Closed
+71472809,2026-12-14T18:08:29.000,2026-12-14T23:16:37.000,NYPD,New York City Police Department,Blocked Driveway,Partial Access,Street/Sidewalk,EAST EIGHTH STREET,BROOKLYN,Closed
+71480140,2026-12-14T18:07:54.000,2026-12-14T20:38:53.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,WEST 10 STREET,BROOKLYN,Closed
+71477577,2026-12-14T18:06:04.000,2026-12-14T19:52:58.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,64 STREET,QUEENS,Closed
+71470042,2026-12-14T18:06:03.000,2026-12-14T18:42:19.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,JAVA STREET,BROOKLYN,Closed
+71478646,2026-12-14T18:06:01.000,2026-12-14T18:29:28.000,NYPD,New York City Police Department,Illegal Parking,Posted Parking Sign Violation,Street/Sidewalk,ALBANY AVENUE,BROOKLYN,Closed
+71476133,2026-12-14T18:04:42.000,2026-12-14T18:32:29.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,50 AVENUE,QUEENS,Closed
+71480200,2026-12-14T18:04:11.000,2026-12-14T21:10:54.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,ARGYLE ROAD,BROOKLYN,Closed
+71480513,2026-12-14T18:02:59.000,2026-12-14T19:01:36.000,NYPD,New York City Police Department,Animal-Abuse,Tortured,Residential Building/House,EAST 146 STREET,BRONX,Closed
+71477189,2026-12-14T18:02:20.000,2026-12-14T19:04:55.000,NYPD,New York City Police Department,Illegal Parking,Double Parked Blocking Vehicle,Street/Sidewalk,BEVERLY ROAD,BROOKLYN,Closed
+71478946,2026-12-14T18:02:19.000,2026-12-14T19:55:50.000,DHS,Department of Homeless Services,Homeless Person Assistance,Non-Chronic,Street/Sidewalk,EAST 15 STREET,MANHATTAN,Closed
+71474743,2026-12-14T18:02:11.000,2026-12-14T18:05:42.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,ASTORIA BLVD SOUTH,QUEENS,Closed
+71479335,2026-12-14T18:01:31.000,2026-12-14T22:20:43.000,NYPD,New York City Police Department,Illegal Parking,Blocked Crosswalk,Street/Sidewalk,MAYDA ROAD,QUEENS,Closed
+71472753,2026-12-14T18:01:19.000,2026-12-14T18:18:45.000,NYPD,New York City Police Department,Illegal Parking,Posted Parking Sign Violation,Street/Sidewalk,SIREN SLOPE,BRONX,Closed
+71479338,2026-12-14T18:00:27.000,2026-12-14T22:36:40.000,NYPD,New York City Police Department,Illegal Parking,Commercial Overnight Parking,Street/Sidewalk,230 PLACE,QUEENS,Closed
+71477119,2026-12-14T18:00:23.000,2026-12-14T18:18:44.000,NYPD,New York City Police Department,Illegal Parking,Posted Parking Sign Violation,Street/Sidewalk,SIREN SLOPE,BRONX,Closed
+71478587,2026-12-14T18:00:21.000,2026-12-14T18:18:44.000,NYPD,New York City Police Department,Illegal Parking,Posted Parking Sign Violation,Street/Sidewalk,SIREN SLOPE,BRONX,Closed
+71471410,2026-12-14T18:00:15.000,2026-12-14T21:23:54.000,NYPD,New York City Police Department,Noise - Vehicle,Car/Truck Music,Street/Sidewalk,UTICA AVENUE,BROOKLYN,Closed
+71474642,2026-12-14T18:00:04.000,2026-12-14T20:03:23.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,WEST 90 STREET,MANHATTAN,Closed
+71477115,2026-12-14T18:00:03.000,2026-12-14T18:18:44.000,NYPD,New York City Police Department,Illegal Parking,Posted Parking Sign Violation,Street/Sidewalk,SIREN SLOPE,BRONX,Closed
+71480005,2026-12-14T17:59:42.000,2026-12-14T19:00:00.000,DEP,Department of Environmental Protection,Sewer Maintenance,Backup,Sewer,WEST 143 STREET,MANHATTAN,Closed
+71478584,2026-12-14T17:59:02.000,2026-12-14T18:18:47.000,NYPD,New York City Police Department,Illegal Parking,Posted Parking Sign Violation,Street/Sidewalk,BAILEY AVENUE,BRONX,Closed
+71477118,2026-12-14T17:58:57.000,2026-12-14T18:22:28.000,NYPD,New York City Police Department,Illegal Parking,Posted Parking Sign Violation,Street/Sidewalk,BAILEY AVENUE,BRONX,Closed
+71474648,2026-12-14T17:58:56.000,2026-12-14T19:37:30.000,NYPD,New York City Police Department,Illegal Parking,Posted Parking Sign Violation,Street/Sidewalk,10 STREET,QUEENS,Closed
+71477120,2026-12-14T17:58:53.000,2026-12-14T18:22:28.000,NYPD,New York City Police Department,Illegal Parking,Posted Parking Sign Violation,Street/Sidewalk,BAILEY AVENUE,BRONX,Closed
+71472754,2026-12-14T17:58:34.000,2026-12-14T18:22:28.000,NYPD,New York City Police Department,Illegal Parking,Posted Parking Sign Violation,Street/Sidewalk,BAILEY AVENUE,BRONX,Closed
+71472766,2026-12-14T17:58:26.000,2026-12-14T18:38:55.000,NYPD,New York City Police Department,Noise - Commercial,Loud Music/Party,Store/Commercial,EAST 11 STREET,MANHATTAN,Closed
+71470405,2026-12-14T17:58:15.000,2026-12-14T19:23:24.000,NYPD,New York City Police Department,Noise - Street/Sidewalk,Loud Music/Party,Street/Sidewalk,BROADWAY,MANHATTAN,Closed
+71478796,2026-12-14T17:58:15.000,2026-12-15T01:55:49.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,KENT AVENUE,BROOKLYN,Closed
+71477176,2026-12-14T17:58:04.000,2026-12-15T00:59:27.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,BEVERLY ROAD,BROOKLYN,Closed
+71470003,2026-12-14T17:57:59.000,2026-12-15T00:03:43.000,NYPD,New York City Police Department,Noise - Street/Sidewalk,Loud Music/Party,Street/Sidewalk,6 STREET,BROOKLYN,Closed
+71470301,2026-12-14T17:57:14.000,2026-12-14T17:59:02.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,50 AVENUE,QUEENS,Closed
+71470009,2026-12-14T17:57:09.000,2026-12-14T17:58:31.000,NYPD,New York City Police Department,Noise - Street/Sidewalk,Loud Music/Party,Street/Sidewalk,EVERGREEN AVENUE,BROOKLYN,Closed
+71474223,2026-12-14T17:57:06.000,2026-12-14T18:19:27.000,NYPD,New York City Police Department,Illegal Parking,Blocked Bike Lane,Street/Sidewalk,BAILEY AVENUE,BRONX,Closed
+71477578,2026-12-14T17:56:26.000,2026-12-14T19:49:54.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,65 STREET,QUEENS,Closed
+71480632,2026-12-14T17:56:19.000,2026-12-14T19:01:52.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,YELLOWSTONE BOULEVARD,QUEENS,Closed
+71471412,2026-12-14T17:56:09.000,2026-12-14T19:11:58.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,NEW YORK AVENUE,BROOKLYN,Closed
+71477240,2026-12-14T17:56:08.000,2026-12-14T19:43:51.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,49 STREET,BROOKLYN,Closed
+71477001,2026-12-14T17:55:28.000,2026-12-14T23:25:00.000,DEP,Department of Environmental Protection,Water Maintenance,Dirty Water,N/A,WEST 168 STREET,MANHATTAN,Closed
+71473378,2026-12-14T17:55:03.000,2026-12-14T22:14:18.000,DHS,Department of Homeless Services,Encampment,N/A,Store/Commercial,61 STREET,BROOKLYN,Closed
+71477156,2026-12-14T17:54:17.000,2026-12-14T20:15:52.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,83 STREET,BROOKLYN,Closed
+71469849,2026-12-14T17:53:45.000,2026-12-14T19:04:59.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,LACONIA AVENUE,BRONX,Closed
+71480050,2026-12-14T17:51:51.000,2026-12-15T00:09:48.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,TELLER AVENUE,BRONX,Closed
+71478656,2026-12-14T17:51:46.000,2026-12-14T19:59:02.000,NYPD,New York City Police Department,Illegal Parking,Posted Parking Sign Violation,Street/Sidewalk,14 AVENUE,BROOKLYN,Closed
+71471477,2026-12-14T17:51:35.000,2026-12-14T18:17:04.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,MACON STREET,BROOKLYN,Closed
+71477640,2026-12-14T17:51:28.000,2026-12-14T19:19:48.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,97 STREET,QUEENS,Closed
+71476247,2026-12-14T17:50:43.000,2026-12-14T21:16:57.000,NYPD,New York City Police Department,Noise - Commercial,Loud Music/Party,Store/Commercial,ST NICHOLAS AVENUE,MANHATTAN,Closed
+71470315,2026-12-14T17:50:29.000,2026-12-14T20:06:26.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,LAYTON STREET,QUEENS,Closed
+71479148,2026-12-14T17:49:38.000,2026-12-14T17:56:12.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,ASTORIA BLVD SOUTH,QUEENS,Closed
+71469820,2026-12-14T17:49:27.000,2026-12-14T18:15:38.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,HOBART AVENUE,BRONX,Closed
+71478749,2026-12-14T17:49:10.000,2026-12-15T00:03:43.000,NYPD,New York City Police Department,Noise - Street/Sidewalk,Loud Music/Party,Street/Sidewalk,6 STREET,BROOKLYN,Closed
+71477540,2026-12-14T17:49:09.000,2026-12-14T21:00:52.000,NYPD,New York City Police Department,Illegal Parking,Paper License Plates,Street/Sidewalk,WYCKOFF AVENUE,QUEENS,Closed
+71476092,2026-12-14T17:48:26.000,2026-12-14T18:48:35.000,NYPD,New York City Police Department,Non-Emergency Police Matter,Other (complaint details),Street/Sidewalk,68 PLACE,QUEENS,Closed
+71480067,2026-12-14T17:47:52.000,2026-12-14T18:15:37.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,HOBART AVENUE,BRONX,Closed
+71471893,2026-12-14T17:47:36.000,2026-12-14T18:12:10.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,AMSTERDAM AVENUE,MANHATTAN,Closed
+71478532,2026-12-14T17:47:31.000,2026-12-14T20:44:57.000,NYPD,New York City Police Department,Traffic,Congestion/Gridlock,Street/Sidewalk,BRUCKNER EXPRESSWAY,BRONX,Closed
+71469805,2026-12-14T17:47:12.000,2026-12-15T00:36:02.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,JEROME AVENUE,BRONX,Closed
+71476130,2026-12-14T17:47:07.000,2026-12-14T17:50:59.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,50 AVENUE,QUEENS,Closed
+71474872,2026-12-14T17:47:01.000,2026-12-14T22:17:20.000,DHS,Department of Homeless Services,Encampment,N/A,Residential Building/House,WEST 22 STREET,MANHATTAN,Closed
+71474662,2026-12-14T17:46:40.000,2026-12-14T17:56:06.000,NYPD,New York City Police Department,Illegal Parking,Blocked Crosswalk,Street/Sidewalk,85 STREET,QUEENS,Closed
+71474703,2026-12-14T17:45:43.000,2026-12-14T20:19:04.000,NYPD,New York City Police Department,Blocked Driveway,Partial Access,Street/Sidewalk,50 STREET,QUEENS,Closed
+71473188,2026-12-14T17:45:15.000,2026-12-14T18:31:49.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,127 STREET,QUEENS,Closed
+71474275,2026-12-14T17:43:54.000,2026-12-14T20:22:17.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,67 STREET,BROOKLYN,Closed
+71477113,2026-12-14T17:43:42.000,2026-12-14T19:52:58.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,UNIVERSITY AVENUE,BRONX,Closed
+71475742,2026-12-14T17:43:03.000,2026-12-14T20:32:22.000,NYPD,New York City Police Department,Noise - Commercial,Loud Music/Party,Store/Commercial,DELANCEY STREET,MANHATTAN,Closed
+71475829,2026-12-14T17:41:29.000,2026-12-14T18:29:28.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,ELDERT STREET,BROOKLYN,Closed
+71474407,2026-12-14T17:40:51.000,2026-12-14T18:15:37.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,SUYDAM STREET,BROOKLYN,Closed
+71471467,2026-12-14T17:40:34.000,2026-12-15T00:03:43.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,14 STREET,BROOKLYN,Closed
+71471456,2026-12-14T17:39:45.000,2026-12-14T18:22:46.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,UNION STREET,BROOKLYN,Closed
+71471438,2026-12-14T17:38:44.000,2026-12-14T20:57:51.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,HOWARD AVENUE,BROOKLYN,Closed
+71476193,2026-12-14T17:38:31.000,2026-12-14T19:16:42.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,JUNCTION BOULEVARD,QUEENS,Closed
+71477669,2026-12-14T17:38:27.000,2026-12-14T18:17:10.000,NYPD,New York City Police Department,Illegal Parking,Posted Parking Sign Violation,Street/Sidewalk,3 AVENUE,MANHATTAN,Closed
+71477068,2026-12-14T17:38:25.000,2026-12-14T22:46:17.000,NYPD,New York City Police Department,Noise - Street/Sidewalk,Loud Talking,Street/Sidewalk,EAST 173 STREET,BRONX,Closed
+71470384,2026-12-14T17:37:48.000,2026-12-15T01:42:58.000,NYPD,New York City Police Department,Noise - Residential,Loud Television,Residential Building/House,WEST 47 STREET,MANHATTAN,Closed
+71474745,2026-12-14T17:37:18.000,2026-12-14T17:38:09.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,ASTORIA BLVD SOUTH,QUEENS,Closed
+71477657,2026-12-14T17:37:02.000,2026-12-14T17:59:24.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,COMMODORE DRIVE,STATEN ISLAND,Closed
+71472016,2026-12-14T17:36:54.000,2026-12-14T18:05:08.000,DSNY,Department of Sanitation,Vendor Enforcement,Food Vendor,Street,AVENUE OF THE AMERICAS,MANHATTAN,Closed
+71471322,2026-12-14T17:36:27.000,2026-12-14T20:47:58.000,NYPD,New York City Police Department,Blocked Driveway,Partial Access,Street/Sidewalk,SOUTH GATE COURT,BROOKLYN,Closed
+71474240,2026-12-14T17:35:10.000,2026-12-14T22:46:42.000,NYPD,New York City Police Department,Illegal Parking,Posted Parking Sign Violation,Street/Sidewalk,AVENUE Z,BROOKLYN,Closed
+71479031,2026-12-14T17:34:45.000,2026-12-14T18:09:11.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,101 STREET,QUEENS,Closed
+71475675,2026-12-14T17:34:13.000,2026-12-14T19:49:53.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,EAST 12 STREET,BROOKLYN,Closed
+71477122,2026-12-14T17:34:07.000,2026-12-14T18:26:27.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,ADRIAN AVENUE,MANHATTAN,Closed
+71472886,2026-12-14T17:33:40.000,2026-12-14T18:02:40.000,NYPD,New York City Police Department,Illegal Parking,Parking Permit Improper Use,Street/Sidewalk,LINWOOD STREET,BROOKLYN,Closed
+71471840,2026-12-14T17:33:23.000,2026-12-14T17:58:31.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,21 STREET,QUEENS,Closed
+71478647,2026-12-14T17:33:04.000,2026-12-14T17:50:45.000,NYPD,New York City Police Department,Illegal Parking,Commercial Overnight Parking,Street/Sidewalk,EAST 37 STREET,BROOKLYN,Closed
+71477078,2026-12-14T17:31:23.000,2026-12-14T17:58:35.000,NYPD,New York City Police Department,Blocked Driveway,Partial Access,Street/Sidewalk,DORIS STREET,BRONX,Closed
+71469813,2026-12-14T17:30:56.000,2026-12-14T18:08:46.000,NYPD,New York City Police Department,Illegal Parking,Blocked Crosswalk,Street/Sidewalk,MULFORD AVENUE,BRONX,Closed
+71470000,2026-12-14T17:30:01.000,2026-12-14T17:54:26.000,NYPD,New York City Police Department,Noise - Park,Loud Talking,Park/Playground,BROOKLYN AVENUE,BROOKLYN,Closed
+71475637,2026-12-14T17:28:53.000,2026-12-14T18:38:52.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,VALENTINE AVENUE,BRONX,Closed
+71477837,2026-12-14T17:28:18.000,2026-12-14T22:13:46.000,NYPD,New York City Police Department,Abandoned Vehicle,With License Plate,Street/Sidewalk,142 AVENUE,QUEENS,Closed
+71479165,2026-12-14T17:28:18.000,2026-12-14T17:44:24.000,NYPD,New York City Police Department,Non-Emergency Police Matter,Other (complaint details),Street/Sidewalk,WHEELING AVENUE,STATEN ISLAND,Closed
+71469835,2026-12-14T17:28:04.000,2026-12-14T18:54:57.000,NYPD,New York City Police Department,Abandoned Vehicle,With License Plate,Street/Sidewalk,NEEDHAM AVENUE,BRONX,Closed
+71471504,2026-12-14T17:27:56.000,2026-12-14T22:13:19.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,SOUTH PORTLAND AVENUE,BROOKLYN,Closed
+71479337,2026-12-14T17:27:44.000,2026-12-14T23:08:12.000,NYPD,New York City Police Department,Abandoned Vehicle,With License Plate,Street/Sidewalk,EDGEWOOD AVENUE,QUEENS,Closed
+71473259,2026-12-14T17:27:11.000,2026-12-14T17:30:27.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,ASTORIA BLVD SOUTH,QUEENS,Closed
+71479083,2026-12-14T17:27:00.000,2026-12-14T20:09:27.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,54 STREET,QUEENS,Closed
+71470392,2026-12-14T17:26:11.000,2026-12-14T18:18:46.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,3 AVENUE,MANHATTAN,Closed
+71479017,2026-12-14T17:26:10.000,2026-12-14T20:19:12.000,NYPD,New York City Police Department,Illegal Parking,Posted Parking Sign Violation,Street/Sidewalk,BEACH 129 STREET,QUEENS,Closed
+71471886,2026-12-14T17:25:16.000,2026-12-14T17:50:26.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,WEST 126 STREET,MANHATTAN,Closed
+71477495,2026-12-14T17:25:03.000,2026-12-14T17:44:27.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,YORK STREET,BROOKLYN,Closed
+71478653,2026-12-14T17:24:47.000,2026-12-14T23:04:01.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,EAST 3 STREET,BROOKLYN,Closed
+71473298,2026-12-14T17:24:27.000,2026-12-14T19:05:37.000,NYPD,New York City Police Department,Illegal Parking,Double Parked Blocking Traffic,Street/Sidewalk,5 AVENUE,MANHATTAN,Closed
+71478449,2026-12-14T17:23:59.000,2026-12-14T17:32:00.000,DEP,Department of Environmental Protection,Water Maintenance,Water in Basement,N/A,WEST 168 STREET,MANHATTAN,Closed
+71477073,2026-12-14T17:23:43.000,2026-12-14T17:51:29.000,NYPD,New York City Police Department,Blocked Driveway,Partial Access,Street/Sidewalk,COLLEGE AVENUE,BRONX,Closed
+71476075,2026-12-14T17:22:30.000,2026-12-14T18:26:40.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,103 AVENUE,QUEENS,Closed
+71472856,2026-12-14T17:21:12.000,2026-12-14T19:12:43.000,NYPD,New York City Police Department,Illegal Parking,Double Parked Blocking Traffic,Street/Sidewalk,BROOKLYN AVENUE,BROOKLYN,Closed
+71478613,2026-12-14T17:21:12.000,2026-12-14T20:35:35.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,EAST 3 STREET,BROOKLYN,Closed
+71472950,2026-12-14T17:20:47.000,2026-12-15T01:19:20.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,METROPOLITAN AVENUE,BROOKLYN,Closed
+71477667,2026-12-14T17:20:17.000,2026-12-14T17:54:03.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,WEST 44 STREET,MANHATTAN,Closed
+71470291,2026-12-14T17:19:52.000,2026-12-15T01:30:18.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,174 STREET,QUEENS,Closed
+71480660,2026-12-14T17:19:30.000,2026-12-14T17:55:22.000,NYPD,New York City Police Department,Blocked Driveway,Partial Access,Street/Sidewalk,81 STREET,QUEENS,Closed
+71472772,2026-12-14T17:19:30.000,2026-12-14T22:56:27.000,NYPD,New York City Police Department,Illegal Parking,Double Parked Blocking Traffic,Street/Sidewalk,SHELL ROAD,BROOKLYN,Closed
+71471282,2026-12-14T17:19:24.000,2026-12-14T18:11:09.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,VIREO AVENUE,BRONX,Closed
+71480060,2026-12-14T17:19:12.000,2026-12-14T17:37:13.000,NYPD,New York City Police Department,Blocked Driveway,Partial Access,Street/Sidewalk,KEARNEY AVENUE,BRONX,Closed
+71473305,2026-12-14T17:19:10.000,2026-12-14T17:47:25.000,NYPD,New York City Police Department,Illegal Parking,Blocked Crosswalk,Street/Sidewalk,WEST 125 STREET,MANHATTAN,Closed
+71476983,2026-12-14T17:19:10.000,2026-12-14T19:00:00.000,DEP,Department of Environmental Protection,Water Maintenance,Water Main Break,Street,WEST 158 STREET,MANHATTAN,Closed
+71477584,2026-12-14T17:18:59.000,2026-12-14T18:51:55.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,69 STREET,QUEENS,Closed
+71471490,2026-12-14T17:18:56.000,2026-12-14T17:58:31.000,NYPD,New York City Police Department,Illegal Parking,Commercial Overnight Parking,Street/Sidewalk,GROVE STREET,BROOKLYN,Closed
+71478589,2026-12-14T17:18:29.000,2026-12-14T22:23:51.000,NYPD,New York City Police Department,Illegal Parking,Blocked Bike Lane,Street/Sidewalk,MARINE CPL RAMONA M VALDEZ WAY,BRONX,Closed
+71472924,2026-12-14T17:17:48.000,2026-12-14T17:41:13.000,NYPD,New York City Police Department,Noise - Street/Sidewalk,Loud Music/Party,Street/Sidewalk,EVERGREEN AVENUE,BROOKLYN,Closed
+71478556,2026-12-14T17:17:38.000,2026-12-14T18:15:38.000,NYPD,New York City Police Department,Illegal Parking,Blocked Bike Lane,Street/Sidewalk,GRAND CONCOURSE,BRONX,Closed
+71480657,2026-12-14T17:17:28.000,2026-12-14T18:08:46.000,NYPD,New York City Police Department,Abandoned Vehicle,With License Plate,Street/Sidewalk,24 AVENUE,QUEENS,Closed
+71471878,2026-12-14T17:17:27.000,2026-12-14T18:15:21.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,EAST 68 STREET,MANHATTAN,Closed
+71480622,2026-12-14T17:17:26.000,2026-12-14T19:52:58.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,52 AVENUE,QUEENS,Closed
+71477668,2026-12-14T17:17:25.000,2026-12-14T18:26:32.000,NYPD,New York City Police Department,Noise - Vehicle,Car/Truck Horn,Street/Sidewalk,EAST 76 STREET,MANHATTAN,Closed
+71480288,2026-12-14T17:17:25.000,2026-12-14T17:58:31.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,GROVE STREET,BROOKLYN,Closed
+71472717,2026-12-14T17:17:20.000,2026-12-14T18:15:38.000,NYPD,New York City Police Department,Illegal Parking,Blocked Bike Lane,Street/Sidewalk,GRAND CONCOURSE,BRONX,Closed
+71473255,2026-12-14T17:17:13.000,2026-12-14T17:24:25.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,ASTORIA BLVD SOUTH,QUEENS,Closed
+71475629,2026-12-14T17:17:04.000,2026-12-14T18:15:38.000,NYPD,New York City Police Department,Illegal Parking,Blocked Bike Lane,Street/Sidewalk,GRAND CONCOURSE,BRONX,Closed
+71480071,2026-12-14T17:16:40.000,2026-12-14T18:19:08.000,NYPD,New York City Police Department,Illegal Parking,Blocked Bike Lane,Street/Sidewalk,EAST 188 STREET,BRONX,Closed
+71476137,2026-12-14T17:16:35.000,2026-12-14T22:02:10.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,BORDEN AVENUE,QUEENS,Closed
+71479233,2026-12-14T17:16:16.000,2026-12-14T22:14:27.000,DHS,Department of Homeless Services,Encampment,N/A,Street/Sidewalk,EAST 14 STREET,MANHATTAN,Closed
+71478555,2026-12-14T17:16:11.000,2026-12-14T18:15:38.000,NYPD,New York City Police Department,Illegal Parking,Blocked Bike Lane,Street/Sidewalk,GRAND CONCOURSE,BRONX,Closed
+71480069,2026-12-14T17:15:50.000,2026-12-14T18:15:38.000,NYPD,New York City Police Department,Illegal Parking,Blocked Bike Lane,Street/Sidewalk,GRAND CONCOURSE,BRONX,Closed
+71474225,2026-12-14T17:15:16.000,2026-12-15T01:19:21.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,RIVERDALE AVENUE,BRONX,Closed
+71471260,2026-12-14T17:14:57.000,2026-12-14T17:30:27.000,NYPD,New York City Police Department,Illegal Parking,License Plate Obscured,Street/Sidewalk,LAWTON AVENUE,BRONX,Closed
+71480104,2026-12-14T17:14:41.000,2026-12-14T18:12:22.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,WEST 197 STREET,BRONX,Closed
+71480661,2026-12-14T17:14:33.000,2026-12-14T19:16:47.000,NYPD,New York City Police Department,Blocked Driveway,Partial Access,Street/Sidewalk,JUNCTION BOULEVARD,QUEENS,Closed
+71475697,2026-12-14T17:14:22.000,2026-12-14T20:06:25.000,NYPD,New York City Police Department,Illegal Parking,Posted Parking Sign Violation,Street/Sidewalk,BENSON AVENUE,BROOKLYN,Closed
+71475636,2026-12-14T17:14:00.000,2026-12-14T18:29:27.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,GRAND CONCOURSE,BRONX,Closed
+71476069,2026-12-14T17:13:51.000,2026-12-14T20:35:53.000,NYPD,New York City Police Department,Abandoned Vehicle,With License Plate,Street/Sidewalk,97 STREET,QUEENS,Closed
+71474856,2026-12-14T17:13:48.000,2026-12-14T22:44:27.000,DHS,Department of Homeless Services,Encampment,N/A,Street/Sidewalk,AVENUE H,BROOKLYN,Closed
+71472937,2026-12-14T17:13:33.000,2026-12-14T19:12:32.000,NYPD,New York City Police Department,Illegal Parking,Posted Parking Sign Violation,Street/Sidewalk,ADAMS STREET,BROOKLYN,Closed
+71470268,2026-12-14T17:13:32.000,2026-12-14T21:07:31.000,NYPD,New York City Police Department,Blocked Driveway,Partial Access,Street/Sidewalk,62 STREET,QUEENS,Closed
+71475782,2026-12-14T17:13:00.000,2026-12-14T17:51:04.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,FULTON STREET,BROOKLYN,Closed
+71480247,2026-12-14T17:12:17.000,2026-12-15T00:22:26.000,NYPD,New York City Police Department,Illegal Parking,Double Parked Blocking Traffic,Street/Sidewalk,LINCOLN AVENUE,BROOKLYN,Closed
+71475639,2026-12-14T17:12:15.000,2026-12-14T17:37:45.000,NYPD,New York City Police Department,Noise - Residential,Rooftop Activity,Residential Building/House,EAST 231 STREET,BRONX,Closed
+71480212,2026-12-14T17:12:06.000,2026-12-14T18:12:32.000,NYPD,New York City Police Department,Illegal Parking,Double Parked Blocking Vehicle,Street/Sidewalk,MONTGOMERY STREET,BROOKLYN,Closed
+71471826,2026-12-14T17:11:04.000,2026-12-14T19:23:24.000,NYPD,New York City Police Department,Abandoned Vehicle,With License Plate,Street/Sidewalk,112 STREET,QUEENS,Closed
+71478995,2026-12-14T17:11:01.000,2026-12-14T19:12:18.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,WEST 23 STREET,BROOKLYN,Closed
+71475630,2026-12-14T17:10:45.000,2026-12-14T18:11:48.000,NYPD,New York City Police Department,Illegal Parking,Blocked Bike Lane,Street/Sidewalk,GRAND CONCOURSE,BRONX,Closed
+71480070,2026-12-14T17:10:07.000,2026-12-14T20:15:52.000,NYPD,New York City Police Department,Illegal Parking,Blocked Bike Lane,Street/Sidewalk,GD CONCOURSE NORTHBOUND ROADBED,BRONX,Closed
+71480582,2026-12-14T17:10:02.000,2026-12-14T18:17:07.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,112 STREET,QUEENS,Closed
+71473270,2026-12-14T17:10:02.000,2026-12-14T17:30:52.000,NYPD,New York City Police Department,Traffic,Congestion/Gridlock,Street/Sidewalk,VICTORY BOULEVARD,STATEN ISLAND,Closed
+71477112,2026-12-14T17:09:40.000,2026-12-15T01:32:11.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,BROADWAY,BRONX,Closed
+71477087,2026-12-14T17:09:24.000,2026-12-14T20:15:52.000,NYPD,New York City Police Department,Illegal Parking,Blocked Bike Lane,Street/Sidewalk,GD CONCOURSE NORTHBOUND ROADBED,BRONX,Closed
+71473237,2026-12-14T17:09:07.000,2026-12-14T17:24:25.000,NYPD,New York City Police Department,Illegal Parking,Blocked Crosswalk,Street/Sidewalk,67 ROAD,QUEENS,Closed
+71471466,2026-12-14T17:09:05.000,2026-12-14T22:36:38.000,NYPD,New York City Police Department,Drinking,In Public,Store/Commercial,SACKETT STREET,BROOKLYN,Closed
+71469938,2026-12-14T17:08:31.000,2026-12-14T17:24:26.000,NYPD,New York City Police Department,Non-Emergency Police Matter,Other (complaint details),Street/Sidewalk,DELANCEY STREET,MANHATTAN,Closed
+71480726,2026-12-14T17:08:28.000,2026-12-14T17:41:09.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,WEST 181 STREET,MANHATTAN,Closed
+71471270,2026-12-14T17:08:27.000,2026-12-14T17:37:13.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,DAVIDSON AVENUE,BRONX,Closed
+71474377,2026-12-14T17:08:01.000,2026-12-15T00:43:16.000,NYPD,New York City Police Department,Illegal Parking,Blocked Bike Lane,Street/Sidewalk,ATLANTIC AVENUE,BROOKLYN,Closed
+71474200,2026-12-14T17:07:31.000,2026-12-14T19:08:19.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,MONROE AVENUE,BRONX,Closed
+71469840,2026-12-14T17:07:27.000,2026-12-14T18:19:18.000,NYPD,New York City Police Department,Illegal Parking,Posted Parking Sign Violation,Street/Sidewalk,KINGSLAND AVENUE,BRONX,Closed
+71476289,2026-12-14T17:07:10.000,2026-12-14T22:20:21.000,DHS,Department of Homeless Services,Encampment,N/A,Store/Commercial,BROADWAY,MANHATTAN,Closed
+71470342,2026-12-14T17:07:08.000,2026-12-14T17:14:01.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,ASTORIA BLVD SOUTH,QUEENS,Closed
+71480085,2026-12-14T17:07:07.000,2026-12-14T18:48:55.000,NYPD,New York City Police Department,Non-Emergency Police Matter,Other (complaint details),Residential Building/House,WEBSTER AVENUE,BRONX,Closed
+71477678,2026-12-14T17:06:17.000,2026-12-14T22:46:16.000,NYPD,New York City Police Department,Illegal Parking,Posted Parking Sign Violation,Street/Sidewalk,COLUMBUS AVENUE,MANHATTAN,Closed
+71480182,2026-12-14T17:05:52.000,2026-12-15T00:56:27.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,73 STREET,BROOKLYN,Closed
+71480546,2026-12-14T17:05:22.000,2026-12-14T17:51:25.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,95 AVENUE,QUEENS,Closed
+71474811,2026-12-14T17:05:10.000,2026-12-14T17:37:12.000,NYPD,New York City Police Department,Noise - Residential,Loud Talking,Residential Building/House,WEST 141 STREET,MANHATTAN,Closed
+71476243,2026-12-14T17:04:52.000,2026-12-14T22:54:04.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,WEST 138 STREET,MANHATTAN,Closed
+71471777,2026-12-14T17:04:47.000,2026-12-14T18:15:41.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,80 AVENUE,QUEENS,Closed
+71471272,2026-12-14T17:03:19.000,2026-12-14T18:26:16.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,MONROE AVENUE,BRONX,Closed
+71478731,2026-12-14T17:02:53.000,2026-12-14T17:58:32.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,AMBER STREET,BROOKLYN,Closed
+71480066,2026-12-14T17:02:25.000,2026-12-14T17:14:01.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,MAYFLOWER AVENUE,BRONX,Closed
+71473126,2026-12-14T17:01:56.000,2026-12-14T17:21:03.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,MADISON STREET,MANHATTAN,Closed
+71472698,2026-12-14T17:01:36.000,2026-12-14T17:31:53.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,SHAKESPEARE AVENUE,BRONX,Closed
+71471340,2026-12-14T17:01:34.000,2026-12-14T20:28:42.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,20 AVENUE,BROOKLYN,Closed
+71470448,2026-12-14T17:01:25.000,2026-12-14T22:23:24.000,DHS,Department of Homeless Services,Encampment,N/A,Street/Sidewalk,35 AVENUE,QUEENS,Closed
+71471718,2026-12-14T17:01:05.000,2026-12-14T17:33:45.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,LORING AVENUE,BROOKLYN,Closed
+71478734,2026-12-14T17:00:53.000,2026-12-15T00:22:17.000,NYPD,New York City Police Department,Illegal Parking,Double Parked Blocking Traffic,Street/Sidewalk,LINCOLN AVENUE,BROOKLYN,Closed
+71477502,2026-12-14T17:00:20.000,2026-12-14T17:37:12.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,HAVEMEYER AVENUE,BRONX,Closed
+71469836,2026-12-14T17:00:09.000,2026-12-14T18:51:57.000,NYPD,New York City Police Department,Abandoned Vehicle,With License Plate,Street/Sidewalk,NEEDHAM AVENUE,BRONX,Closed
+71473273,2026-12-14T16:59:38.000,2026-12-14T17:53:08.000,NYPD,New York City Police Department,Illegal Parking,Posted Parking Sign Violation,Street/Sidewalk,MARSH AVENUE,STATEN ISLAND,Closed
+71474840,2026-12-14T16:59:35.000,2026-12-14T22:35:26.000,DHS,Department of Homeless Services,Encampment,N/A,Other,JOHNSON AVENUE,BRONX,Closed
+71471773,2026-12-14T16:59:31.000,2026-12-14T20:25:26.000,NYPD,New York City Police Department,Illegal Parking,Posted Parking Sign Violation,Street/Sidewalk,HART STREET,QUEENS,Closed
+71476279,2026-12-14T16:59:03.000,2026-12-14T22:14:18.000,DHS,Department of Homeless Services,Encampment,N/A,Street/Sidewalk,HORATIO STREET,MANHATTAN,Closed
+71470289,2026-12-14T16:58:33.000,2026-12-15T01:35:25.000,NYPD,New York City Police Department,Blocked Driveway,Partial Access,Street/Sidewalk,67 AVENUE,QUEENS,Closed
+71472720,2026-12-14T16:58:16.000,2026-12-14T19:08:20.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,MONROE AVENUE,BRONX,Closed
+71478793,2026-12-14T16:57:39.000,2026-12-14T20:38:54.000,NYPD,New York City Police Department,Noise - Commercial,Banging/Pounding,Store/Commercial,EAST 7 STREET,MANHATTAN,Closed
+71477634,2026-12-14T16:57:35.000,2026-12-14T17:01:34.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,ASTORIA BLVD SOUTH,QUEENS,Closed
+71475719,2026-12-14T16:56:37.000,2026-12-14T17:30:26.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,FOSTER AVENUE,BROOKLYN,Closed
+71474336,2026-12-14T16:56:24.000,2026-12-14T19:15:53.000,NYPD,New York City Police Department,Illegal Parking,Blocked Bike Lane,Street/Sidewalk,BROOKLYN AVENUE,BROOKLYN,Closed
+71471845,2026-12-14T16:56:22.000,2026-12-14T17:47:25.000,NYPD,New York City Police Department,Abandoned Vehicle,With License Plate,Street/Sidewalk,92 STREET,QUEENS,Closed
+71472719,2026-12-14T16:56:16.000,2026-12-14T19:19:48.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,RYER AVENUE,BRONX,Closed
+71479047,2026-12-14T16:56:16.000,2026-12-14T17:37:12.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,GREENE AVENUE,QUEENS,Closed
+71474293,2026-12-14T16:56:04.000,2026-12-14T22:43:14.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,EAST 5 STREET,BROOKLYN,Closed
+71480759,2026-12-14T16:54:44.000,2026-12-14T22:11:16.000,DHS,Department of Homeless Services,Encampment,N/A,Residential Building/House,1 AVENUE,MANHATTAN,Closed
+71475633,2026-12-14T16:54:34.000,2026-12-14T19:08:26.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,MONROE AVENUE,BRONX,Closed
+71479242,2026-12-14T16:54:13.000,2026-12-14T22:14:17.000,DHS,Department of Homeless Services,Encampment,N/A,Residential Building/House,1 AVENUE,MANHATTAN,Closed
+71472795,2026-12-14T16:54:07.000,2026-12-14T18:41:56.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,BAY 20 STREET,BROOKLYN,Closed
+71476270,2026-12-14T16:53:51.000,2026-12-14T22:17:20.000,DHS,Department of Homeless Services,Encampment,N/A,Other,10 AVENUE,MANHATTAN,Closed
+71477090,2026-12-14T16:53:49.000,2026-12-14T19:08:01.000,NYPD,New York City Police Department,Illegal Parking,Posted Parking Sign Violation,Street/Sidewalk,EASTBURN AVENUE,BRONX,Closed
+71474408,2026-12-14T16:53:44.000,2026-12-14T18:02:41.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,STOCKHOLM STREET,BROOKLYN,Closed
+71474813,2026-12-14T16:53:32.000,2026-12-14T18:51:56.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,BROADWAY,MANHATTAN,Closed
+71474869,2026-12-14T16:53:29.000,2026-12-14T22:14:18.000,DHS,Department of Homeless Services,Encampment,N/A,Residential Building/House,1 AVENUE,MANHATTAN,Closed
+71476154,2026-12-14T16:53:17.000,2026-12-14T17:37:41.000,NYPD,New York City Police Department,Noise - Residential,Loud Talking,Residential Building/House,81 STREET,QUEENS,Closed
+71477741,2026-12-14T16:52:55.000,2026-12-14T22:23:22.000,DHS,Department of Homeless Services,Encampment,N/A,Store/Commercial,1 AVENUE,MANHATTAN,Closed
+71477661,2026-12-14T16:52:28.000,2026-12-14T17:30:45.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,WEST 42 STREET,MANHATTAN,Closed
+71480297,2026-12-14T16:52:22.000,2026-12-14T20:03:40.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,CLASSON AVENUE,BROOKLYN,Closed
+71477597,2026-12-14T16:52:21.000,2026-12-14T17:50:20.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,MAIN STREET,QUEENS,Closed
+71473379,2026-12-14T16:52:11.000,2026-12-14T22:11:17.000,DHS,Department of Homeless Services,Encampment,N/A,Residential Building/House,1 AVENUE,MANHATTAN,Closed
+71470371,2026-12-14T16:52:10.000,2026-12-14T17:54:26.000,NYPD,New York City Police Department,Illegal Parking,Detached Trailer,Street/Sidewalk,TYRELLAN AVENUE,STATEN ISLAND,Closed
+71476199,2026-12-14T16:51:56.000,2026-12-14T17:17:20.000,NYPD,New York City Police Department,Illegal Parking,License Plate Obscured,Street/Sidewalk,SOUTH RAILROAD AVENUE,STATEN ISLAND,Closed
+71473128,2026-12-14T16:51:45.000,2026-12-14T17:14:48.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,FIRST AVENUE,MANHATTAN,Closed
+71474314,2026-12-14T16:51:38.000,2026-12-14T17:24:25.000,NYPD,New York City Police Department,Noise - Commercial,Loud Music/Party,Store/Commercial,DELANCEY STREET,MANHATTAN,Closed
+71476299,2026-12-14T16:51:37.000,2026-12-14T22:14:18.000,DHS,Department of Homeless Services,Encampment,N/A,Residential Building/House,1 AVENUE,MANHATTAN,Closed
+71476198,2026-12-14T16:51:32.000,2026-12-14T17:54:31.000,NYPD,New York City Police Department,Illegal Parking,Posted Parking Sign Violation,Street/Sidewalk,MARSH AVENUE,STATEN ISLAND,Closed
+71479011,2026-12-14T16:51:27.000,2026-12-14T17:10:45.000,NYPD,New York City Police Department,Illegal Parking,Blocked Crosswalk,Street/Sidewalk,PECK SLIP,MANHATTAN,Closed
+71478561,2026-12-14T16:50:30.000,2026-12-14T19:08:17.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,MONROE AVENUE,BRONX,Closed
+71480086,2026-12-14T16:49:36.000,2026-12-14T18:12:36.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,EAST 178 STREET,BRONX,Closed
+71478735,2026-12-14T16:48:10.000,2026-12-14T17:54:26.000,NYPD,New York City Police Department,Illegal Parking,Commercial Overnight Parking,Street/Sidewalk,FLATLAND AVENUE,BROOKLYN,Closed
+71474797,2026-12-14T16:48:06.000,2026-12-14T22:26:51.000,NYPD,New York City Police Department,Illegal Parking,Double Parked Blocking Vehicle,Street/Sidewalk,EAST 97 STREET,MANHATTAN,Closed
+71480655,2026-12-14T16:47:46.000,2026-12-14T17:27:26.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,28 AVENUE,QUEENS,Closed
+71477573,2026-12-14T16:47:30.000,2026-12-14T20:02:48.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,HILLSIDE AVENUE,QUEENS,Closed
+71475679,2026-12-14T16:47:27.000,2026-12-14T21:07:32.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,MCDONALD AVENUE,BROOKLYN,Closed
+71479000,2026-12-14T16:47:17.000,2026-12-14T18:11:48.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,EAST 143 STREET,BRONX,Closed
+71471875,2026-12-14T16:47:13.000,2026-12-14T17:54:38.000,NYPD,New York City Police Department,Illegal Parking,Posted Parking Sign Violation,Street/Sidewalk,COLUMBUS CIRCLE,MANHATTAN,Closed
+71474249,2026-12-14T16:47:13.000,2026-12-14T20:25:27.000,NYPD,New York City Police Department,Illegal Parking,Posted Parking Sign Violation,Street/Sidewalk,EAST 14 STREET,BROOKLYN,Closed
+71470292,2026-12-14T16:47:06.000,2026-12-15T01:42:57.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,174 STREET,QUEENS,Closed
+71479087,2026-12-14T16:46:16.000,2026-12-14T20:22:17.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,48 STREET,QUEENS,Closed
+71474680,2026-12-14T16:45:13.000,2026-12-14T18:05:42.000,NYPD,New York City Police Department,Illegal Parking,Commercial Overnight Parking,Street/Sidewalk,PENELOPE AVENUE,QUEENS,Closed
+71471296,2026-12-14T16:44:45.000,2026-12-14T17:06:38.000,NYPD,New York City Police Department,Noise - Street/Sidewalk,Loud Talking,Street/Sidewalk,CANAL STREET,MANHATTAN,Closed
+71470036,2026-12-14T16:44:36.000,2026-12-14T18:38:52.000,NYPD,New York City Police Department,Illegal Parking,Blocked Crosswalk,Street/Sidewalk,BAYARD STREET,BROOKLYN,Closed
+71477140,2026-12-14T16:44:26.000,2026-12-14T21:46:48.000,NYPD,New York City Police Department,Illegal Parking,Blocked Crosswalk,Street/Sidewalk,MCDONALD AVENUE,BROOKLYN,Closed
+71474253,2026-12-14T16:43:13.000,2026-12-14T21:07:31.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,MCDONALD AVENUE,BROOKLYN,Closed
+71471797,2026-12-14T16:42:47.000,2026-12-14T17:59:40.000,NYPD,New York City Police Department,Illegal Parking,Blocked Crosswalk,Street/Sidewalk,SKILLMAN AVENUE,QUEENS,Closed
+71479189,2026-12-14T16:42:17.000,2026-12-14T19:11:59.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,8 AVENUE,MANHATTAN,Closed
+71480599,2026-12-14T16:41:58.000,2026-12-14T17:05:47.000,NYPD,New York City Police Department,Illegal Parking,Posted Parking Sign Violation,Street/Sidewalk,50 AVENUE,QUEENS,Closed
+71471906,2026-12-14T16:41:29.000,2026-12-14T17:56:01.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,WEST 206 STREET,MANHATTAN,Closed
+71469848,2026-12-14T16:41:29.000,2026-12-14T18:48:34.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,BOLTON STREET,BRONX,Closed
+71474297,2026-12-14T16:41:25.000,2026-12-14T17:17:21.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,BROOKLYN AVENUE,BROOKLYN,Closed
+71478636,2026-12-14T16:40:50.000,2026-12-14T17:14:18.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,67 STREET,BROOKLYN,Closed
+71472621,2026-12-14T16:40:48.000,2026-12-14T23:30:00.000,DEP,Department of Environmental Protection,Water Maintenance,Fire Hydrant Leaking,Sidewalk,3 AVENUE,MANHATTAN,Closed
+71476153,2026-12-14T16:40:44.000,2026-12-14T17:50:25.000,NYPD,New York City Police Department,Abandoned Vehicle,With License Plate,Street/Sidewalk,57 AVENUE,QUEENS,Closed
+71476067,2026-12-14T16:40:22.000,2026-12-14T20:19:04.000,NYPD,New York City Police Department,Illegal Parking,Posted Parking Sign Violation,Street/Sidewalk,BEACH 129 STREET,QUEENS,Closed
+71474744,2026-12-14T16:39:45.000,2026-12-14T16:41:49.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,ASTORIA BLVD SOUTH,QUEENS,Closed
+71471722,2026-12-14T16:39:23.000,2026-12-14T17:21:22.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,MADISON STREET,MANHATTAN,Closed
+71470299,2026-12-14T16:39:19.000,2026-12-14T16:55:30.000,NYPD,New York City Police Department,Illegal Parking,Posted Parking Sign Violation,Street/Sidewalk,VERNON BOULEVARD,QUEENS,Closed
+71478655,2026-12-14T16:39:16.000,2026-12-14T17:21:25.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,51 STREET,BROOKLYN,Closed
+71474400,2026-12-14T16:38:51.000,2026-12-14T17:50:26.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,KOSCIUSKO STREET,BROOKLYN,Closed
+71475824,2026-12-14T16:38:44.000,2026-12-14T17:17:20.000,NYPD,New York City Police Department,Illegal Parking,License Plate Obscured,Street/Sidewalk,SUYDAM STREET,BROOKLYN,Closed
+71480613,2026-12-14T16:38:26.000,2026-12-14T20:22:18.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,KISSENA BOULEVARD,QUEENS,Closed
+71471790,2026-12-14T16:38:17.000,2026-12-14T17:09:08.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,103 STREET,QUEENS,Closed
+71473320,2026-12-14T16:38:14.000,2026-12-14T18:15:04.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,WEST 130 STREET,MANHATTAN,Closed
+71480544,2026-12-14T16:38:10.000,2026-12-14T16:51:54.000,NYPD,New York City Police Department,Noise - Street/Sidewalk,Loud Music/Party,Street/Sidewalk,UNION HALL STREET,QUEENS,Closed
+71476129,2026-12-14T16:38:07.000,2026-12-14T17:05:26.000,NYPD,New York City Police Department,Illegal Parking,Posted Parking Sign Violation,Street/Sidewalk,50 AVENUE,QUEENS,Closed
+71480642,2026-12-14T16:37:50.000,2026-12-14T17:07:56.000,NYPD,New York City Police Department,Blocked Driveway,Partial Access,Street/Sidewalk,26 ROAD,QUEENS,Closed
