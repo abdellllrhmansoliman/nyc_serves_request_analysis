@@ -502,8 +502,8 @@ unique_key,created_date,closed_date,agency,agency_name,complaint_type,descriptor
 71485156,2026-12-15T23:44:00.000,,DOT,Department of Transportation,Traffic Signal Condition,Controller,,,BROOKLYN,BROOKLYN,Open
 71487198,2026-12-15T23:43:50.000,2026-12-16T00:00:09.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,ERSKINE PLACE,BRONX,BRONX,Closed
 71489058,2026-12-15T23:43:49.000,,NYPD,New York City Police Department,Blocked Driveway,Partial Access,Street/Sidewalk,97 AVENUE,QUEENS,OZONE PARK,In Progress
-71483399,2026-12-15T23:43:47.000,2026-12-16T00:03:35.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,HEALY AVENUE,QUEENS,FAR ROCKAWAY,Closed
 71484298,2026-12-15T23:43:47.000,,DEP,Department of Environmental Protection,Sewer Maintenance,Backup,Sewer,FAIRVIEW AVENUE,QUEENS,RIDGEWOOD,In Progress
+71483399,2026-12-15T23:43:47.000,2026-12-16T00:03:35.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,HEALY AVENUE,QUEENS,FAR ROCKAWAY,Closed
 71484701,2026-12-15T23:43:00.000,,DOT,Department of Transportation,Street Light Condition,Street Light Out,,,STATEN ISLAND,STATEN ISLAND,Open
 71484455,2026-12-15T23:42:47.000,,NYPD,New York City Police Department,Abandoned Vehicle,With License Plate,Street/Sidewalk,RALPH AVENUE,BROOKLYN,BROOKLYN,In Progress
 71490579,2026-12-15T23:42:39.000,,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,47 STREET,QUEENS,WOODSIDE,In Progress
@@ -511,8 +511,8 @@ unique_key,created_date,closed_date,agency,agency_name,complaint_type,descriptor
 71487173,2026-12-15T23:42:13.000,,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,MCGRAW AVENUE,BRONX,BRONX,In Progress
 71487476,2026-12-15T23:42:12.000,,TLC,Taxi and Limousine Commission,Lost Property,Bag/Wallet,Taxi,WEST 4 STREET,MANHATTAN,NEW YORK,In Progress
 71489064,2026-12-15T23:42:08.000,2026-12-15T23:53:27.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,LEFFERTS BOULEVARD,QUEENS,SOUTH RICHMOND HILL,Closed
-71487269,2026-12-15T23:41:44.000,,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,83 STREET,BROOKLYN,BROOKLYN,In Progress
 71488723,2026-12-15T23:41:44.000,2026-12-16T01:44:23.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,3 AVENUE,BROOKLYN,BROOKLYN,Closed
+71487269,2026-12-15T23:41:44.000,,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,83 STREET,BROOKLYN,BROOKLYN,In Progress
 71490321,2026-12-15T23:41:43.000,,DOHMH,Department of Health and Mental Hygiene,Smoking or Vaping,Allowed in Smoke Free Area,Residential Building,CRUGER AVENUE,BRONX,BRONX,In Progress
 71482443,2026-12-15T23:41:29.000,,HPD,Department of Housing Preservation and Development,Heat/Hot Water,Entire Building,Building-Wide,WEST 130 STREET,MANHATTAN,NEW YORK,In Progress
 71484249,2026-12-15T23:41:08.000,,DEP,Department of Environmental Protection,Air Quality,Vehicle Idling Odor,Street/Sidewalk,3 AVENUE,MANHATTAN,,In Progress
@@ -565,9 +565,9 @@ unique_key,created_date,closed_date,agency,agency_name,complaint_type,descriptor
 71488655,2026-12-15T23:34:38.000,,NYPD,New York City Police Department,Illegal Parking,Posted Parking Sign Violation,Street/Sidewalk,COYLE STREET,BROOKLYN,BROOKLYN,In Progress
 71481025,2026-12-15T23:34:20.000,,HPD,Department of Housing Preservation and Development,Heat/Hot Water,Entire Building,Apartment,WOODWARD AVENUE,QUEENS,RIDGEWOOD,In Progress
 71489751,2026-12-15T23:34:19.000,,HPD,Department of Housing Preservation and Development,Water Leak,Slow Leak,Apartment,WOODWARD AVENUE,QUEENS,RIDGEWOOD,In Progress
+71485637,2026-12-15T23:34:18.000,,HPD,Department of Housing Preservation and Development,Paint/Plaster,Wall,Apartment,WOODWARD AVENUE,QUEENS,RIDGEWOOD,In Progress
 71481365,2026-12-15T23:34:18.000,,HPD,Department of Housing Preservation and Development,Paint/Plaster,Wall,Apartment,WOODWARD AVENUE,QUEENS,RIDGEWOOD,In Progress
 71487079,2026-12-15T23:34:18.000,,DEP,Department of Environmental Protection,Lead,Lead Kit,Residential Building,EAST 13 STREET,MANHATTAN,NEW YORK,In Progress
-71485637,2026-12-15T23:34:18.000,,HPD,Department of Housing Preservation and Development,Paint/Plaster,Wall,Apartment,WOODWARD AVENUE,QUEENS,RIDGEWOOD,In Progress
 71487168,2026-12-15T23:34:17.000,2026-12-15T23:57:06.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,COURTLANDT AVENUE,BRONX,BRONX,Closed
 71484334,2026-12-15T23:33:54.000,2026-12-16T00:36:24.000,NYPD,New York City Police Department,Noise - Street/Sidewalk,Loud Music/Party,Street/Sidewalk,EAST 171 STREET,BRONX,,Closed
 71488743,2026-12-15T23:33:52.000,,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,OCEAN AVENUE,BROOKLYN,BROOKLYN,In Progress
@@ -649,8 +649,8 @@ unique_key,created_date,closed_date,agency,agency_name,complaint_type,descriptor
 71492036,2026-12-15T23:20:08.000,,NYPD,New York City Police Department,Illegal Parking,Detached Trailer,Street/Sidewalk,HILLSIDE AVENUE,QUEENS,HOLLIS,In Progress
 71489653,2026-12-15T23:19:45.000,,HPD,Department of Housing Preservation and Development,General,Cooking Gas,Apartment,TUSKEGEE AIRMAN WAY,QUEENS,JAMAICA,In Progress
 71481079,2026-12-15T23:19:43.000,,HPD,Department of Housing Preservation and Development,Heat/Hot Water,Entire Building,Building-Wide,AUSTIN STREET,QUEENS,REGO PARK,In Progress
-71488563,2026-12-15T23:19:34.000,,DEP,Department of Environmental Protection,Noise,Construction,Building/Construction Site,27 AVENUE,QUEENS,ASTORIA,In Progress
 71486389,2026-12-15T23:19:34.000,,NYPD,New York City Police Department,Noise - Commercial,Loud Music/Party,Club/Bar/Restaurant,AMSTERDAM AVENUE,MANHATTAN,NEW YORK,In Progress
+71488563,2026-12-15T23:19:34.000,,DEP,Department of Environmental Protection,Noise,Construction,Building/Construction Site,27 AVENUE,QUEENS,ASTORIA,In Progress
 71488584,2026-12-15T23:19:13.000,2026-12-15T23:49:16.000,NYPD,New York City Police Department,Illegal Parking,Double Parked Blocking Vehicle,Street/Sidewalk,GARRISON AVENUE,BRONX,BRONX,Closed
 71483456,2026-12-15T23:19:10.000,,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,58 ROAD,QUEENS,FLUSHING,In Progress
 71487437,2026-12-15T23:19:10.000,2026-12-15T23:30:47.000,NYPD,New York City Police Department,Noise - Commercial,Loud Music/Party,Club/Bar/Restaurant,2 AVENUE,MANHATTAN,NEW YORK,Closed
@@ -942,8 +942,8 @@ unique_key,created_date,closed_date,agency,agency_name,complaint_type,descriptor
 71487617,2026-12-15T22:35:09.000,2026-12-16T01:16:26.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,DEKALB AVENUE,BROOKLYN,BROOKLYN,Closed
 71488505,2026-12-15T22:35:08.000,,DEP,Department of Environmental Protection,Air Quality,Vehicle Idling Odor,Street/Sidewalk,8 AVENUE,MANHATTAN,NEW YORK,In Progress
 71484250,2026-12-15T22:35:07.000,,DEP,Department of Environmental Protection,Air Quality,Vehicle Idling Odor,Street/Sidewalk,8 AVENUE,MANHATTAN,NEW YORK,In Progress
-71487085,2026-12-15T22:35:05.000,,DEP,Department of Environmental Protection,Air Quality,Vehicle Idling Odor,Street/Sidewalk,8 AVENUE,MANHATTAN,NEW YORK,In Progress
 71491371,2026-12-15T22:35:05.000,,HPD,Department of Housing Preservation and Development,Paint/Plaster,Ceiling,Apartment,5 AVENUE,MANHATTAN,NEW YORK,In Progress
+71487085,2026-12-15T22:35:05.000,,DEP,Department of Environmental Protection,Air Quality,Vehicle Idling Odor,Street/Sidewalk,8 AVENUE,MANHATTAN,NEW YORK,In Progress
 71487083,2026-12-15T22:35:04.000,,DEP,Department of Environmental Protection,Air Quality,Vehicle Idling Odor,Street/Sidewalk,8 AVENUE,MANHATTAN,NEW YORK,In Progress
 71485510,2026-12-15T22:35:04.000,,HPD,Department of Housing Preservation and Development,Water Leak,Heavy Flow,Apartment,5 AVENUE,MANHATTAN,NEW YORK,In Progress
 71492135,2026-12-15T22:34:48.000,2026-12-15T23:06:05.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,OLYMPIA BOULEVARD,STATEN ISLAND,STATEN ISLAND,Closed
@@ -1177,9 +1177,9 @@ unique_key,created_date,closed_date,agency,agency_name,complaint_type,descriptor
 71488785,2026-12-15T22:03:05.000,2026-12-16T01:00:29.000,NYPD,New York City Police Department,Noise - House of Worship,Banging/Pounding,House of Worship,NEW LOTS AVENUE,BROOKLYN,BROOKLYN,Closed
 71483573,2026-12-15T22:03:03.000,2026-12-15T23:34:01.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,WEST 180 STREET,MANHATTAN,NEW YORK,Closed
 71490496,2026-12-15T22:03:00.000,,DPR,Department of Parks and Recreation,Damaged Tree,Branch or Limb Has Fallen Down,Street,75 STREET,QUEENS,RIDGEWOOD,In Progress
-71488288,2026-12-15T22:02:55.000,,HPD,Department of Housing Preservation and Development,Electric,Lighting,Apartment,EAST 138 STREET,BRONX,BRONX,In Progress
 71482590,2026-12-15T22:02:55.000,,HPD,Department of Housing Preservation and Development,Electric,Power Outage,Apartment,EAST 138 STREET,BRONX,BRONX,In Progress
 71484997,2026-12-15T22:02:55.000,2026-12-15T22:25:09.000,NYPD,New York City Police Department,Blocked Driveway,Partial Access,Street/Sidewalk,WEST 142 STREET,MANHATTAN,NEW YORK,Closed
+71488288,2026-12-15T22:02:55.000,,HPD,Department of Housing Preservation and Development,Electric,Lighting,Apartment,EAST 138 STREET,BRONX,BRONX,In Progress
 71489679,2026-12-15T22:02:54.000,,HPD,Department of Housing Preservation and Development,Electric,Wiring,Apartment,EAST 138 STREET,BRONX,BRONX,In Progress
 71486765,2026-12-15T22:02:54.000,,HPD,Department of Housing Preservation and Development,General,Ventilation System,Apartment,EAST 138 STREET,BRONX,BRONX,In Progress
 71483990,2026-12-15T22:02:53.000,,HPD,Department of Housing Preservation and Development,Electric,Power Outage,Apartment,EAST 138 STREET,BRONX,BRONX,In Progress
@@ -1240,8 +1240,8 @@ unique_key,created_date,closed_date,agency,agency_name,complaint_type,descriptor
 71491434,2026-12-15T21:55:51.000,2026-12-15T21:58:00.000,DEP,Department of Environmental Protection,Water Maintenance,No Water,N/A,VARIAN AVENUE,BRONX,BRONX,Closed
 71488124,2026-12-15T21:55:49.000,,HPD,Department of Housing Preservation and Development,Heat/Hot Water,Entire Building,Building-Wide,THIERIOT AVENUE,BRONX,BRONX,In Progress
 71492117,2026-12-15T21:55:49.000,2026-12-15T22:03:36.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,35 AVENUE,QUEENS,CORONA,Closed
-71487292,2026-12-15T21:55:35.000,2026-12-15T22:31:56.000,NYPD,New York City Police Department,Non-Emergency Police Matter,Other (complaint details),Street/Sidewalk,MCDONALD AVENUE,BROOKLYN,BROOKLYN,Closed
 71490573,2026-12-15T21:55:35.000,2026-12-15T22:32:12.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,162 STREET,QUEENS,FRESH MEADOWS,Closed
+71487292,2026-12-15T21:55:35.000,2026-12-15T22:31:56.000,NYPD,New York City Police Department,Non-Emergency Police Matter,Other (complaint details),Street/Sidewalk,MCDONALD AVENUE,BROOKLYN,BROOKLYN,Closed
 71488597,2026-12-15T21:55:20.000,2026-12-15T23:12:54.000,NYPD,New York City Police Department,Noise - Street/Sidewalk,Loud Talking,Street/Sidewalk,NELSON AVENUE,BRONX,BRONX,Closed
 71491500,2026-12-15T21:55:16.000,,DOT,Department of Transportation,Highway Condition,Pothole - Highway,Highway,,MANHATTAN,,In Progress
 71484534,2026-12-15T21:55:01.000,2026-12-15T22:39:11.000,NYPD,New York City Police Department,Illegal Parking,Posted Parking Sign Violation,Street/Sidewalk,MOTHER GASTON BOULEVARD,BROOKLYN,BROOKLYN,Closed
@@ -1397,8 +1397,8 @@ unique_key,created_date,closed_date,agency,agency_name,complaint_type,descriptor
 71488705,2026-12-15T21:33:22.000,2026-12-15T22:28:33.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,EAST NINTH STREET,BROOKLYN,BROOKLYN,Closed
 71488878,2026-12-15T21:32:54.000,,TLC,Taxi and Limousine Commission,Lost Property,Bag/Wallet,Taxi,WEST END AVENUE,MANHATTAN,NEW YORK,In Progress
 71489536,2026-12-15T21:32:37.000,,HPD,Department of Housing Preservation and Development,Heat/Hot Water,Entire Building,Building-Wide,WEST 19 STREET,BROOKLYN,BROOKLYN,In Progress
-71481539,2026-12-15T21:32:30.000,2026-12-15T23:12:59.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,RIVERDALE AVENUE,BRONX,BRONX,Closed
 71481041,2026-12-15T21:32:30.000,,HPD,Department of Housing Preservation and Development,Heat/Hot Water,Apartment Only,Apartment,SAINT MARKS AVENUE,BROOKLYN,BROOKLYN,In Progress
+71481539,2026-12-15T21:32:30.000,2026-12-15T23:12:59.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,RIVERDALE AVENUE,BRONX,BRONX,Closed
 71490063,2026-12-15T21:32:30.000,2026-12-15T23:24:33.000,NYPD,New York City Police Department,Abandoned Vehicle,With License Plate,Street/Sidewalk,MAITLAND AVENUE,BRONX,BRONX,Closed
 71490373,2026-12-15T21:32:26.000,,DCWP,Department of Consumer and Worker Protection,Consumer Complaint,"Bodega, Deli, or Convenience Store",,GOLD STREET,BROOKLYN,BROOKLYN,In Progress
 71482457,2026-12-15T21:32:16.000,,HPD,Department of Housing Preservation and Development,Heat/Hot Water,Entire Building,Building-Wide,OCEAN PARKWAY,BROOKLYN,BROOKLYN,In Progress
@@ -1583,8 +1583,8 @@ unique_key,created_date,closed_date,agency,agency_name,complaint_type,descriptor
 71484141,2026-12-15T21:06:07.000,,HPD,Department of Housing Preservation and Development,Plumbing,Toilet,Apartment,FULTON AVENUE,BRONX,BRONX,In Progress
 71488407,2026-12-15T21:06:07.000,,HPD,Department of Housing Preservation and Development,Plumbing,Toilet,Apartment,FULTON AVENUE,BRONX,BRONX,In Progress
 71488577,2026-12-15T21:06:04.000,,DEP,Department of Environmental Protection,Noise,Alarm,Street/Sidewalk,WEST 52 STREET,MANHATTAN,NEW YORK,In Progress
-71481575,2026-12-15T21:06:03.000,,NYPD,New York City Police Department,Illegal Parking,Commercial Overnight Parking,Street/Sidewalk,79 STREET,BROOKLYN,BROOKLYN,In Progress
 71482460,2026-12-15T21:06:03.000,,HPD,Department of Housing Preservation and Development,Heat/Hot Water,Entire Building,Building-Wide,COURT STREET,BROOKLYN,BROOKLYN,In Progress
+71481575,2026-12-15T21:06:03.000,,NYPD,New York City Police Department,Illegal Parking,Commercial Overnight Parking,Street/Sidewalk,79 STREET,BROOKLYN,BROOKLYN,In Progress
 71487268,2026-12-15T21:05:50.000,,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,BAY PARKWAY,BROOKLYN,BROOKLYN,In Progress
 71484372,2026-12-15T21:05:46.000,2026-12-15T23:49:42.000,NYPD,New York City Police Department,Illegal Parking,Double Parked Blocking Traffic,Street/Sidewalk,HENWOOD PLACE,BRONX,BRONX,Closed
 71482000,2026-12-15T21:05:29.000,2026-12-15T22:17:06.000,NYPD,New York City Police Department,Illegal Parking,Commercial Overnight Parking,Street/Sidewalk,57 ROAD,QUEENS,MASPETH,Closed
@@ -2412,12 +2412,12 @@ unique_key,created_date,closed_date,agency,agency_name,complaint_type,descriptor
 71488560,2026-12-15T19:09:49.000,,DEP,Department of Environmental Protection,Noise,Construction,Building/Construction Site,HALSEY STREET,BROOKLYN,BROOKLYN,In Progress
 71481674,2026-12-15T19:09:47.000,,DOHMH,Department of Health and Mental Hygiene,Construction Lead Dust,In Common Areas,3+ Family Apartment Building,7 AVENUE,BROOKLYN,BROOKLYN,In Progress
 71484143,2026-12-15T19:09:40.000,,HPD,Department of Housing Preservation and Development,Plumbing,Radiator,Apartment,WADSWORTH AVENUE,MANHATTAN,NEW YORK,In Progress
-71491133,2026-12-15T19:09:39.000,,HPD,Department of Housing Preservation and Development,Electric,Outlet/Switch,Apartment,WADSWORTH AVENUE,MANHATTAN,NEW YORK,In Progress
 71489742,2026-12-15T19:09:39.000,,HPD,Department of Housing Preservation and Development,Water Leak,Slow Leak,Apartment,WADSWORTH AVENUE,MANHATTAN,NEW YORK,In Progress
+71491133,2026-12-15T19:09:39.000,,HPD,Department of Housing Preservation and Development,Electric,Outlet/Switch,Apartment,WADSWORTH AVENUE,MANHATTAN,NEW YORK,In Progress
 71481108,2026-12-15T19:09:38.000,,HPD,Department of Housing Preservation and Development,Flooring/Stairs,Floor,Apartment,WADSWORTH AVENUE,MANHATTAN,NEW YORK,In Progress
 71486011,2026-12-15T19:09:38.000,2026-12-15T19:31:06.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,UNION STREET,BROOKLYN,BROOKLYN,Closed
-71488476,2026-12-15T19:09:37.000,,HPD,Department of Housing Preservation and Development,Paint/Plaster,Wall,Apartment,WADSWORTH AVENUE,MANHATTAN,NEW YORK,In Progress
 71485536,2026-12-15T19:09:37.000,,HPD,Department of Housing Preservation and Development,Unsanitary Condition,Mold,Apartment,WADSWORTH AVENUE,MANHATTAN,NEW YORK,In Progress
+71488476,2026-12-15T19:09:37.000,,HPD,Department of Housing Preservation and Development,Paint/Plaster,Wall,Apartment,WADSWORTH AVENUE,MANHATTAN,NEW YORK,In Progress
 71484109,2026-12-15T19:09:36.000,,HPD,Department of Housing Preservation and Development,Unsanitary Condition,Pests,Apartment,WADSWORTH AVENUE,MANHATTAN,NEW YORK,In Progress
 71486704,2026-12-15T19:09:26.000,,HPD,Department of Housing Preservation and Development,Heat/Hot Water,Apartment Only,Apartment,BOSTON ROAD,BRONX,BRONX,In Progress
 71482855,2026-12-15T19:09:23.000,,DEP,Department of Environmental Protection,Lead,Lead Kit,Residential Building,WEST 126 STREET,MANHATTAN,NEW YORK,In Progress
@@ -2455,11 +2455,11 @@ unique_key,created_date,closed_date,agency,agency_name,complaint_type,descriptor
 71490237,2026-12-15T19:04:52.000,2026-12-15T20:09:14.000,NYPD,New York City Police Department,Noise - Residential,Loud Television,Residential Building/House,6 AVENUE,BROOKLYN,BROOKLYN,Closed
 71489010,2026-12-15T19:04:50.000,,DOHMH,Department of Health and Mental Hygiene,Rodent,Condition Attracting Rodents,Street,EAST 11 STREET,MANHATTAN,NEW YORK,In Progress
 71481798,2026-12-15T19:04:27.000,,TLC,Taxi and Limousine Commission,Taxi Complaint,Driver Complaint - Passenger,Street,7 AVENUE,MANHATTAN,NEW YORK,In Progress
-71489729,2026-12-15T19:04:16.000,,HPD,Department of Housing Preservation and Development,Appliance,Electric/Gas Range,Apartment,BARNES AVENUE,BRONX,BRONX,In Progress
 71484164,2026-12-15T19:04:16.000,,HPD,Department of Housing Preservation and Development,Plumbing,Bathtub/Shower,Apartment,BARNES AVENUE,BRONX,BRONX,In Progress
+71489729,2026-12-15T19:04:16.000,,HPD,Department of Housing Preservation and Development,Appliance,Electric/Gas Range,Apartment,BARNES AVENUE,BRONX,BRONX,In Progress
 71491267,2026-12-15T19:04:15.000,,HPD,Department of Housing Preservation and Development,Unsanitary Condition,Mold,Apartment,BARNES AVENUE,BRONX,BRONX,In Progress
-71485561,2026-12-15T19:04:14.000,,HPD,Department of Housing Preservation and Development,Unsanitary Condition,Pests,Apartment,BARNES AVENUE,BRONX,BRONX,In Progress
 71482779,2026-12-15T19:04:14.000,,HPD,Department of Housing Preservation and Development,Paint/Plaster,Ceiling,Apartment,BARNES AVENUE,BRONX,BRONX,In Progress
+71485561,2026-12-15T19:04:14.000,,HPD,Department of Housing Preservation and Development,Unsanitary Condition,Pests,Apartment,BARNES AVENUE,BRONX,BRONX,In Progress
 71487034,2026-12-15T19:04:13.000,,HPD,Department of Housing Preservation and Development,Paint/Plaster,Ceiling,Apartment,BARNES AVENUE,BRONX,BRONX,In Progress
 71484215,2026-12-15T19:04:12.000,,HPD,Department of Housing Preservation and Development,Paint/Plaster,Wall,Apartment,BARNES AVENUE,BRONX,BRONX,In Progress
 71484467,2026-12-15T19:04:12.000,2026-12-15T21:21:21.000,NYPD,New York City Police Department,Traffic,Truck Route Violation,Street/Sidewalk,BEVERLEY ROAD,BROOKLYN,BROOKLYN,Closed
@@ -2720,8 +2720,8 @@ unique_key,created_date,closed_date,agency,agency_name,complaint_type,descriptor
 71484147,2026-12-15T18:25:15.000,,HPD,Department of Housing Preservation and Development,Plumbing,Water Supply,Building-Wide,WEST MOSHOLU PARKWAY SOUTH,BRONX,BRONX,In Progress
 71490245,2026-12-15T18:25:11.000,2026-12-15T18:51:32.000,NYPD,New York City Police Department,Illegal Parking,Double Parked Blocking Vehicle,Street/Sidewalk,SARATOGA AVENUE,BROOKLYN,BROOKLYN,Closed
 71486741,2026-12-15T18:25:11.000,,HPD,Department of Housing Preservation and Development,Heat/Hot Water,Entire Building,Apartment,ONDERDONK AVENUE,QUEENS,RIDGEWOOD,In Progress
-71487521,2026-12-15T18:25:00.000,,DOT,Department of Transportation,Street Light Condition,Street Light Out,,LEFFERTS BOULEVARD,QUEENS,QUEENS,Open
 71488922,2026-12-15T18:25:00.000,,DOT,Department of Transportation,Street Light Condition,Street Light Out,,,BROOKLYN,BROOKLYN,Open
+71487521,2026-12-15T18:25:00.000,,DOT,Department of Transportation,Street Light Condition,Street Light Out,,LEFFERTS BOULEVARD,QUEENS,QUEENS,Open
 71490611,2026-12-15T18:24:51.000,2026-12-15T19:11:20.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,223 PLACE,QUEENS,OAKLAND GARDENS,Closed
 71481245,2026-12-15T18:24:35.000,,HPD,Department of Housing Preservation and Development,Unsanitary Condition,Pests,Apartment,WEST 17 STREET,BROOKLYN,BROOKLYN,In Progress
 71484104,2026-12-15T18:24:34.000,,HPD,Department of Housing Preservation and Development,Unsanitary Condition,Pests,Apartment,WEST 17 STREET,BROOKLYN,BROOKLYN,In Progress
@@ -3048,8 +3048,8 @@ unique_key,created_date,closed_date,agency,agency_name,complaint_type,descriptor
 71485015,2026-12-15T17:42:43.000,,NYPD,New York City Police Department,Traffic,Congestion/Gridlock,Street/Sidewalk,BRUCKNER BOULEVARD,BRONX,,In Progress
 71490293,2026-12-15T17:42:39.000,2026-12-15T18:42:28.000,NYPD,New York City Police Department,Illegal Parking,Blocked Crosswalk,Street/Sidewalk,JAY STREET,BROOKLYN,BROOKLYN,Closed
 71490766,2026-12-15T17:42:10.000,,DSNY,Department of Sanitation,Sanitation Worker or Vehicle Complaint,Spilled Garbage,Street,NEVADA AVENUE,STATEN ISLAND,STATEN ISLAND,In Progress
-71491363,2026-12-15T17:41:49.000,,HPD,Department of Housing Preservation and Development,Paint/Plaster,Ceiling,Apartment,36 STREET,QUEENS,ASTORIA,In Progress
 71481253,2026-12-15T17:41:49.000,,HPD,Department of Housing Preservation and Development,Unsanitary Condition,Mold,Apartment,36 STREET,QUEENS,ASTORIA,In Progress
+71491363,2026-12-15T17:41:49.000,,HPD,Department of Housing Preservation and Development,Paint/Plaster,Ceiling,Apartment,36 STREET,QUEENS,ASTORIA,In Progress
 71481192,2026-12-15T17:41:48.000,,HPD,Department of Housing Preservation and Development,Water Leak,Slow Leak,Apartment,36 STREET,QUEENS,ASTORIA,In Progress
 71488286,2026-12-15T17:41:47.000,,HPD,Department of Housing Preservation and Development,Electric,Lighting,Apartment,36 STREET,QUEENS,ASTORIA,In Progress
 71489775,2026-12-15T17:41:46.000,,HPD,Department of Housing Preservation and Development,Water Leak,Heavy Flow,Apartment,36 STREET,QUEENS,ASTORIA,In Progress
@@ -3270,8 +3270,8 @@ unique_key,created_date,closed_date,agency,agency_name,complaint_type,descriptor
 71485414,2026-12-15T17:09:35.000,,HPD,Department of Housing Preservation and Development,Electric,Outlet/Switch,Apartment,128 STREET,QUEENS,SOUTH RICHMOND HILL,In Progress
 71482498,2026-12-15T17:09:31.000,,HPD,Department of Housing Preservation and Development,Heat/Hot Water,Apartment Only,Apartment,128 STREET,QUEENS,SOUTH RICHMOND HILL,In Progress
 71483683,2026-12-15T17:09:24.000,2026-12-15T19:46:29.000,NYPD,New York City Police Department,Abandoned Vehicle,With License Plate,Street/Sidewalk,232 STREET,QUEENS,SPRINGFIELD GARDENS,Closed
-71487560,2026-12-15T17:09:05.000,,DHS,Department of Homeless Services,Homeless Person Assistance,Non-Chronic,Street/Sidewalk,EAST 14 STREET,MANHATTAN,,In Progress
 71482063,2026-12-15T17:09:05.000,2026-12-15T17:30:14.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,36 AVENUE,QUEENS,ASTORIA,Closed
+71487560,2026-12-15T17:09:05.000,,DHS,Department of Homeless Services,Homeless Person Assistance,Non-Chronic,Street/Sidewalk,EAST 14 STREET,MANHATTAN,,In Progress
 71492075,2026-12-15T17:08:57.000,2026-12-15T18:19:58.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,67 AVENUE,QUEENS,REGO PARK,Closed
 71487905,2026-12-15T17:08:49.000,,DSNY,Department of Sanitation,Illegal Dumping,Removal Request,Sidewalk,169 STREET,QUEENS,,In Progress
 71483128,2026-12-15T17:08:43.000,,DOT,Department of Transportation,Street Condition,Dumpster - Construction Waste,Street,DRIGGS AVENUE,BROOKLYN,BROOKLYN,In Progress
@@ -3298,8 +3298,8 @@ unique_key,created_date,closed_date,agency,agency_name,complaint_type,descriptor
 71485396,2026-12-15T17:05:21.000,,HPD,Department of Housing Preservation and Development,General,Mailbox,Public Area,PENNSYLVANIA AVENUE,BROOKLYN,BROOKLYN,In Progress
 71482520,2026-12-15T17:05:17.000,,HPD,Department of Housing Preservation and Development,General,Ventilation System,Apartment,LEXINGTON AVENUE,MANHATTAN,NEW YORK,In Progress
 71484099,2026-12-15T17:05:16.000,,HPD,Department of Housing Preservation and Development,Unsanitary Condition,Mold,Apartment,LEXINGTON AVENUE,MANHATTAN,NEW YORK,In Progress
-71491258,2026-12-15T17:05:15.000,,HPD,Department of Housing Preservation and Development,Unsanitary Condition,Pests,Apartment,LEXINGTON AVENUE,MANHATTAN,NEW YORK,In Progress
 71491106,2026-12-15T17:05:15.000,,HPD,Department of Housing Preservation and Development,General,Cabinet,Apartment,LEXINGTON AVENUE,MANHATTAN,NEW YORK,In Progress
+71491258,2026-12-15T17:05:15.000,,HPD,Department of Housing Preservation and Development,Unsanitary Condition,Pests,Apartment,LEXINGTON AVENUE,MANHATTAN,NEW YORK,In Progress
 71481152,2026-12-15T17:05:13.000,,HPD,Department of Housing Preservation and Development,Electric,No Lighting,Public Area,MALCOLM X BOULEVARD,BROOKLYN,BROOKLYN,In Progress
 71487038,2026-12-15T17:05:06.000,,HPD,Department of Housing Preservation and Development,Plumbing,Basin/Sink,Apartment,EAST 132 STREET,BRONX,BRONX,In Progress
 71481322,2026-12-15T17:05:05.000,,HPD,Department of Housing Preservation and Development,Plumbing,Basin/Sink,Apartment,EAST 132 STREET,BRONX,BRONX,In Progress
@@ -3309,8 +3309,8 @@ unique_key,created_date,closed_date,agency,agency_name,complaint_type,descriptor
 71490278,2026-12-15T17:04:25.000,2026-12-15T17:09:26.000,NYPD,New York City Police Department,Noise - Vehicle,Car/Truck Horn,Street/Sidewalk,CARLTON AVENUE,BROOKLYN,BROOKLYN,Closed
 71491835,2026-12-15T17:04:17.000,,DOT,Department of Transportation,Sidewalk Condition,Sidewalk Violation,Sidewalk,HAIGHT AVENUE,BRONX,BRONX,In Progress
 71486175,2026-12-15T17:04:06.000,,DHS,Department of Homeless Services,Homeless Person Assistance,Non-Chronic,House of Worship,ASCAN AVENUE,QUEENS,,In Progress
-71486913,2026-12-15T17:04:03.000,,HPD,Department of Housing Preservation and Development,Unsanitary Condition,Pests,Apartment,PENNSYLVANIA AVENUE,BROOKLYN,BROOKLYN,In Progress
 71486938,2026-12-15T17:04:03.000,,HPD,Department of Housing Preservation and Development,Unsanitary Condition,Mold,Apartment,PENNSYLVANIA AVENUE,BROOKLYN,BROOKLYN,In Progress
+71486913,2026-12-15T17:04:03.000,,HPD,Department of Housing Preservation and Development,Unsanitary Condition,Pests,Apartment,PENNSYLVANIA AVENUE,BROOKLYN,BROOKLYN,In Progress
 71490506,2026-12-15T17:04:02.000,2026-12-15T18:42:26.000,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,SAINT EDWARD'S STREET,BROOKLYN,BROOKLYN,Closed
 71490192,2026-12-15T17:04:01.000,2026-12-15T20:37:20.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,74 STREET,BROOKLYN,BROOKLYN,Closed
 71481369,2026-12-15T17:03:59.000,,HPD,Department of Housing Preservation and Development,Paint/Plaster,Wall,Apartment,PENNSYLVANIA AVENUE,BROOKLYN,BROOKLYN,In Progress
@@ -3535,8 +3535,8 @@ unique_key,created_date,closed_date,agency,agency_name,complaint_type,descriptor
 71491223,2026-12-15T16:36:58.000,,HPD,Department of Housing Preservation and Development,Water Leak,Slow Leak,Apartment,EAST 117 STREET,MANHATTAN,NEW YORK,In Progress
 71486304,2026-12-15T16:36:54.000,2026-12-15T17:45:33.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,43 AVENUE,QUEENS,CORONA,Closed
 71492052,2026-12-15T16:36:42.000,2026-12-15T19:04:07.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,58 STREET,QUEENS,WOODSIDE,Closed
-71482343,2026-12-15T16:36:27.000,2026-12-15T16:36:27.000,DOB,Department of Buildings,General Construction/Plumbing,Working Contrary To Stop Work Order,,4 AVENUE,BROOKLYN,BROOKLYN,Closed
 71490991,2026-12-15T16:36:27.000,2026-12-15T16:36:27.000,DOB,Department of Buildings,General Construction/Plumbing,Sidewalk Shed/Pipe Scafford - Inadequate Defective/None,,WEST  107 STREET,MANHATTAN,NEW YORK,Open
+71482343,2026-12-15T16:36:27.000,2026-12-15T16:36:27.000,DOB,Department of Buildings,General Construction/Plumbing,Working Contrary To Stop Work Order,,4 AVENUE,BROOKLYN,BROOKLYN,Closed
 71485977,2026-12-15T16:36:26.000,2026-12-15T21:36:44.000,DOT,Department of Transportation,Street Condition,Plate Condition - Noisy,Street,AVENUE C,MANHATTAN,NEW YORK,Closed
 71488787,2026-12-15T16:36:25.000,2026-12-15T16:56:48.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,NORWOOD AVENUE,BROOKLYN,BROOKLYN,Closed
 71487442,2026-12-15T16:36:20.000,2026-12-15T16:56:46.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,MONTROSE AVENUE,BROOKLYN,BROOKLYN,Closed
@@ -3866,8 +3866,8 @@ unique_key,created_date,closed_date,agency,agency_name,complaint_type,descriptor
 71481497,2026-12-15T16:06:19.000,2026-12-15T16:37:21.000,NYPD,New York City Police Department,Abandoned Vehicle,With License Plate,Street/Sidewalk,SULLIVAN PLACE,BRONX,BRONX,Closed
 71487510,2026-12-15T16:06:11.000,,DOT,Department of Transportation,Sidewalk Condition,Sidewalk Violation,Sidewalk,46 STREET,QUEENS,ASTORIA,In Progress
 71481793,2026-12-15T16:06:11.000,,TLC,Taxi and Limousine Commission,For Hire Vehicle Report,Driver Report - Non Passenger,,9 AVENUE,MANHATTAN,NEW YORK,In Progress
-71481812,2026-12-15T16:06:00.000,2026-12-15T16:06:00.000,DOB,Department of Buildings,General Construction/Plumbing,Curb Cut/Driveway/Carport - Illegal,,SCHENECTADY AVENUE,BROOKLYN,BROOKLYN,Open
 71490363,2026-12-15T16:06:00.000,2026-12-15T16:06:00.000,DOB,Department of Buildings,General Construction/Plumbing,Posted Notice Or Order Removed/Tampered With,,FARMERS BOULEVARD,QUEENS,SAINT ALBANS,Open
+71481812,2026-12-15T16:06:00.000,2026-12-15T16:06:00.000,DOB,Department of Buildings,General Construction/Plumbing,Curb Cut/Driveway/Carport - Illegal,,SCHENECTADY AVENUE,BROOKLYN,BROOKLYN,Open
 71486151,2026-12-15T16:06:00.000,,DOT,Department of Transportation,Street Light Condition,Street Light Out,,DAVENPORT COURT,QUEENS,HOWARD BEACH,Open
 71490096,2026-12-15T16:05:48.000,2026-12-15T17:51:41.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,MATTHEWS AVENUE,BRONX,BRONX,Closed
 71491677,2026-12-15T16:05:45.000,2026-12-15T17:33:29.000,NYPD,New York City Police Department,Traffic,Truck Route Violation,Street/Sidewalk,CLINTON STREET,MANHATTAN,NEW YORK,Closed
@@ -3969,10 +3969,10 @@ unique_key,created_date,closed_date,agency,agency_name,complaint_type,descriptor
 71490405,2026-12-15T15:57:00.000,,DOT,Department of Transportation,Street Light Condition,Street Light Out,,STUART STREET,BROOKLYN,BROOKLYN,Open
 71484842,2026-12-15T15:56:55.000,2026-12-15T21:01:38.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,COOPER AVENUE,QUEENS,RIDGEWOOD,Closed
 71489792,2026-12-15T15:56:54.000,,HPD,Department of Housing Preservation and Development,Unsanitary Condition,Pests,Apartment,218 STREET,QUEENS,QUEENS VILLAGE,In Progress
+71488987,2026-12-15T15:56:38.000,2026-12-15T15:56:38.000,DOB,Department of Buildings,Elevator,Elevator - Single Device On Property/No Alternate Service,,ELTON STREET,BROOKLYN,BROOKLYN,Open
 71482113,2026-12-15T15:56:38.000,2026-12-15T17:19:50.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,9 AVENUE,MANHATTAN,NEW YORK,Closed
 71481772,2026-12-15T15:56:38.000,2026-12-15T15:56:38.000,DOB,Department of Buildings,Electrical,Electrical Wiring Defective/Exposed,,WEST  139 STREET,MANHATTAN,NEW YORK,Open
 71487495,2026-12-15T15:56:38.000,2026-12-15T15:56:38.000,DOB,Department of Buildings,General Construction/Plumbing,Curb Cut/Driveway/Carport - Illegal,,35 AVENUE,QUEENS,ASTORIA,Open
-71488987,2026-12-15T15:56:38.000,2026-12-15T15:56:38.000,DOB,Department of Buildings,Elevator,Elevator - Single Device On Property/No Alternate Service,,ELTON STREET,BROOKLYN,BROOKLYN,Open
 71488038,2026-12-15T15:56:37.000,2026-12-15T15:56:37.000,DOB,Department of Buildings,General Construction/Plumbing,Working Contrary To Stop Work Order,,NORTH   10 STREET,BROOKLYN,BROOKLYN,Open
 71486414,2026-12-15T15:56:35.000,2026-12-15T16:35:01.000,NYPD,New York City Police Department,Illegal Parking,Double Parked Blocking Traffic,Street/Sidewalk,CABRINI BOULEVARD,MANHATTAN,NEW YORK,Closed
 71488546,2026-12-15T15:56:35.000,,DEP,Department of Environmental Protection,Sewer Maintenance,Backup,Sewer,2 AVENUE,BROOKLYN,BROOKLYN,In Progress
@@ -4004,16 +4004,16 @@ unique_key,created_date,closed_date,agency,agency_name,complaint_type,descriptor
 71490722,2026-12-15T15:53:38.000,2026-12-16T00:10:10.000,NYPD,New York City Police Department,Noise - Commercial,Loud Music/Party,Store/Commercial,WEST 207 STREET,MANHATTAN,NEW YORK,Closed
 71483862,2026-12-15T15:53:36.000,2026-12-15T15:53:36.000,DOB,Department of Buildings,General Construction/Plumbing,Building Permit - None,,DUFFIELD STREET,BROOKLYN,BROOKLYN,Open
 71491728,2026-12-15T15:53:32.000,2026-12-15T15:59:04.000,NYPD,New York City Police Department,Abandoned Vehicle,With License Plate,Street/Sidewalk,SCHROEDERS AVENUE,BROOKLYN,BROOKLYN,Closed
-71489922,2026-12-15T15:53:30.000,,HPD,Department of Housing Preservation and Development,Paint/Plaster,Wall,Apartment,EAST 117 STREET,MANHATTAN,NEW YORK,In Progress
 71483919,2026-12-15T15:53:30.000,,HPD,Department of Housing Preservation and Development,Heat/Hot Water,Apartment Only,Apartment,EAST 117 STREET,MANHATTAN,NEW YORK,In Progress
+71489922,2026-12-15T15:53:30.000,,HPD,Department of Housing Preservation and Development,Paint/Plaster,Wall,Apartment,EAST 117 STREET,MANHATTAN,NEW YORK,In Progress
 71485942,2026-12-15T15:53:15.000,2026-12-15T15:56:02.000,NYPD,New York City Police Department,Traffic,Truck Route Violation,Street/Sidewalk,CLINTON STREET,MANHATTAN,NEW YORK,Closed
 71484949,2026-12-15T15:53:13.000,2026-12-15T16:43:39.000,NYPD,New York City Police Department,Abandoned Vehicle,With License Plate,Street/Sidewalk,80 STREET,QUEENS,EAST ELMHURST,Closed
 71483780,2026-12-15T15:53:12.000,2026-12-15T15:53:12.000,DOB,Department of Buildings,General Construction/Plumbing,Working Contrary To Stop Work Order,,7 STREET,BROOKLYN,BROOKLYN,Open
 71486362,2026-12-15T15:53:10.000,2026-12-15T15:54:59.000,NYPD,New York City Police Department,Animal-Abuse,Tortured,Residential Building/House,MILL ROAD,STATEN ISLAND,STATEN ISLAND,Closed
 71483567,2026-12-15T15:53:05.000,2026-12-15T23:33:50.000,NYPD,New York City Police Department,Noise - Street/Sidewalk,Loud Music/Party,Street/Sidewalk,WEST 190 STREET,MANHATTAN,NEW YORK,Closed
 71491359,2026-12-15T15:53:01.000,,HPD,Department of Housing Preservation and Development,Paint/Plaster,Ceiling,Apartment,9 AVENUE,MANHATTAN,NEW YORK,In Progress
-71486907,2026-12-15T15:52:57.000,,HPD,Department of Housing Preservation and Development,Unsanitary Condition,Pests,Apartment,ADAM CLAYTON POWELL JR BOULEVARD,MANHATTAN,NEW YORK,In Progress
 71481634,2026-12-15T15:52:57.000,2026-12-15T16:06:07.000,NYPD,New York City Police Department,Illegal Parking,Double Parked Blocking Traffic,Street/Sidewalk,72 STREET,BROOKLYN,,Closed
+71486907,2026-12-15T15:52:57.000,,HPD,Department of Housing Preservation and Development,Unsanitary Condition,Pests,Apartment,ADAM CLAYTON POWELL JR BOULEVARD,MANHATTAN,NEW YORK,In Progress
 71488354,2026-12-15T15:52:57.000,,HPD,Department of Housing Preservation and Development,Unsanitary Condition,Pests,Apartment,ADAM CLAYTON POWELL JR BOULEVARD,MANHATTAN,NEW YORK,In Progress
 71483589,2026-12-15T15:52:56.000,2026-12-15T21:44:09.000,DHS,Department of Homeless Services,Encampment,N/A,Park/Playground,EAST RIVER ESPLANADE,MANHATTAN,NEW YORK,Closed
 71489655,2026-12-15T15:52:56.000,,HPD,Department of Housing Preservation and Development,General,Cabinet,Apartment,ADAM CLAYTON POWELL JR BOULEVARD,MANHATTAN,NEW YORK,In Progress
@@ -4062,8 +4062,8 @@ unique_key,created_date,closed_date,agency,agency_name,complaint_type,descriptor
 71482034,2026-12-15T15:49:13.000,2026-12-15T18:39:25.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,162 STREET,QUEENS,FLUSHING,Closed
 71491950,2026-12-15T15:49:04.000,,DPR,Department of Parks and Recreation,Overgrown Tree/Branches,Hitting Building,Street,WARWICK STREET,BROOKLYN,BROOKLYN,In Progress
 71486299,2026-12-15T15:49:03.000,2026-12-15T17:32:32.000,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,12 AVENUE,QUEENS,WHITESTONE,Closed
-71480935,2026-12-15T15:49:00.000,,DOT,Department of Transportation,Traffic Signal Condition,Post,,,QUEENS,QUEENS,Open
 71487130,2026-12-15T15:49:00.000,,DEP,Department of Environmental Protection,Noise,Dog,Residential,BROADWAY,MANHATTAN,NEW YORK,In Progress
+71480935,2026-12-15T15:49:00.000,,DOT,Department of Transportation,Traffic Signal Condition,Post,,,QUEENS,QUEENS,Open
 71490847,2026-12-15T15:48:58.000,,DOT,Department of Transportation,Street Condition,Pothole,,SHEPHERD AVENUE,BROOKLYN,BROOKLYN,Open
 71483498,2026-12-15T15:48:53.000,2026-12-15T16:29:29.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,30 ROAD,QUEENS,ASTORIA,Closed
 71487031,2026-12-15T15:48:53.000,,HPD,Department of Housing Preservation and Development,Paint/Plaster,Ceiling,Apartment,ANDREWS AVENUE,BRONX,BRONX,In Progress
@@ -4319,8 +4319,8 @@ unique_key,created_date,closed_date,agency,agency_name,complaint_type,descriptor
 71487529,2026-12-15T15:22:00.000,,DOT,Department of Transportation,Street Light Condition,Street Light Lamp Missing,,,MANHATTAN,MANHATTAN,Open
 71481831,2026-12-15T15:21:48.000,,DOT,Department of Transportation,Sidewalk Condition,Sidewalk Violation,Sidewalk,FRANCIS LEWIS BOULEVARD,QUEENS,ROSEDALE,In Progress
 71483157,2026-12-15T15:21:42.000,2026-12-15T15:59:04.000,NYPD,New York City Police Department,Blocked Driveway,Partial Access,Street/Sidewalk,SCHROEDERS AVENUE,BROOKLYN,BROOKLYN,Closed
-71482313,2026-12-15T15:21:00.000,2026-12-15T16:10:00.000,DOT,Department of Transportation,Traffic Signal Condition,Controller,,,BROOKLYN,BROOKLYN,Closed
 71482833,2026-12-15T15:21:00.000,2026-12-15T15:51:08.000,DSNY,Department of Sanitation,Dirty Condition,Trash,Gutter,BROADWAY,BROOKLYN,BROOKLYN,Closed
+71482313,2026-12-15T15:21:00.000,2026-12-15T16:10:00.000,DOT,Department of Transportation,Traffic Signal Condition,Controller,,,BROOKLYN,BROOKLYN,Closed
 71492067,2026-12-15T15:21:00.000,2026-12-15T19:07:09.000,NYPD,New York City Police Department,Abandoned Vehicle,With License Plate,Street/Sidewalk,46 AVENUE,QUEENS,BAYSIDE,Closed
 71491901,2026-12-15T15:21:00.000,,DHS,Department of Homeless Services,Homeless Person Assistance,Chronic,Store/Commercial,77 STREET,BROOKLYN,BROOKLYN,In Progress
 71488784,2026-12-15T15:20:57.000,2026-12-15T15:59:04.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,NEW LOTS AVENUE,BROOKLYN,BROOKLYN,Closed
@@ -4360,8 +4360,8 @@ unique_key,created_date,closed_date,agency,agency_name,complaint_type,descriptor
 71489270,2026-12-15T15:17:21.000,2026-12-15T21:29:00.000,DHS,Department of Homeless Services,Encampment,N/A,Store/Commercial,UNION SQUARE,MANHATTAN,NEW YORK,Closed
 71482751,2026-12-15T15:17:17.000,,HPD,Department of Housing Preservation and Development,Plumbing,Toilet,Apartment,BOOTH STREET,QUEENS,FOREST HILLS,In Progress
 71489323,2026-12-15T15:17:16.000,,DSNY,Department of Sanitation,Illegal Dumping,Removal Request,Street,108 DRIVE,QUEENS,JAMAICA,In Progress
-71483373,2026-12-15T15:16:51.000,,DPR,Department of Parks and Recreation,Damaged Tree,Entire Tree Has Fallen Down,Street,38 AVENUE,QUEENS,LONG ISLAND CITY,In Progress
 71491054,2026-12-15T15:16:51.000,,HPD,Department of Housing Preservation and Development,Heat/Hot Water,Apartment Only,Apartment,EAST 34 STREET,BROOKLYN,BROOKLYN,In Progress
+71483373,2026-12-15T15:16:51.000,,DPR,Department of Parks and Recreation,Damaged Tree,Entire Tree Has Fallen Down,Street,38 AVENUE,QUEENS,LONG ISLAND CITY,In Progress
 71481227,2026-12-15T15:16:51.000,,HPD,Department of Housing Preservation and Development,Water Leak,Heavy Flow,Apartment,EASTERN PARKWAY,BROOKLYN,BROOKLYN,In Progress
 71482758,2026-12-15T15:16:50.000,,HPD,Department of Housing Preservation and Development,Plumbing,Bathtub/Shower,Apartment,EASTERN PARKWAY,BROOKLYN,BROOKLYN,In Progress
 71482633,2026-12-15T15:16:50.000,,HPD,Department of Housing Preservation and Development,Water Leak,Slow Leak,Apartment,FULTON STREET,BROOKLYN,BROOKLYN,In Progress
@@ -4383,8 +4383,8 @@ unique_key,created_date,closed_date,agency,agency_name,complaint_type,descriptor
 71481345,2026-12-15T15:13:51.000,,HPD,Department of Housing Preservation and Development,Paint/Plaster,Ceiling,Apartment,MERRIAM AVENUE,BRONX,BRONX,In Progress
 71488292,2026-12-15T15:13:51.000,,HPD,Department of Housing Preservation and Development,Door/Window,Window Pane,Apartment,MERRIAM AVENUE,BRONX,BRONX,In Progress
 71488381,2026-12-15T15:13:50.000,,HPD,Department of Housing Preservation and Development,Unsanitary Condition,Pests,Apartment,MERRIAM AVENUE,BRONX,BRONX,In Progress
-71489793,2026-12-15T15:13:49.000,,HPD,Department of Housing Preservation and Development,Unsanitary Condition,Pests,Apartment,MERRIAM AVENUE,BRONX,BRONX,In Progress
 71485674,2026-12-15T15:13:49.000,,HPD,Department of Housing Preservation and Development,Unsanitary Condition,Sewage,Apartment,MERRIAM AVENUE,BRONX,BRONX,In Progress
+71489793,2026-12-15T15:13:49.000,,HPD,Department of Housing Preservation and Development,Unsanitary Condition,Pests,Apartment,MERRIAM AVENUE,BRONX,BRONX,In Progress
 71485619,2026-12-15T15:13:48.000,,HPD,Department of Housing Preservation and Development,Plumbing,Bathtub/Shower,Apartment,MERRIAM AVENUE,BRONX,BRONX,In Progress
 71486823,2026-12-15T15:13:47.000,,HPD,Department of Housing Preservation and Development,Door/Window,Door Frame,Apartment,MERRIAM AVENUE,BRONX,BRONX,In Progress
 71488305,2026-12-15T15:13:46.000,,HPD,Department of Housing Preservation and Development,Water Leak,Slow Leak,Apartment,MERRIAM AVENUE,BRONX,BRONX,In Progress
@@ -4418,8 +4418,8 @@ unique_key,created_date,closed_date,agency,agency_name,complaint_type,descriptor
 71487220,2026-12-15T15:11:15.000,2026-12-15T16:31:01.000,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,WEBSTER AVENUE,BRONX,BRONX,Closed
 71482983,2026-12-15T15:11:09.000,2026-12-15T16:00:00.000,NYPD,New York City Police Department,Illegal Parking,Double Parked Blocking Vehicle,Street/Sidewalk,DYRE AVENUE,BRONX,BRONX,Closed
 71488862,2026-12-15T15:11:09.000,,DOHMH,Department of Health and Mental Hygiene,Food Establishment,Rodents/Insects/Garbage,Restaurant/Bar/Deli/Bakery,SURF AVENUE,BROOKLYN,BROOKLYN,In Progress
-71491854,2026-12-15T15:11:00.000,,DOT,Department of Transportation,Street Light Condition,Street Light Out,,,QUEENS,QUEENS,Open
 71490404,2026-12-15T15:11:00.000,,DOT,Department of Transportation,Street Light Condition,Street Light Out,,MILL AVENUE,BROOKLYN,BROOKLYN,Open
+71491854,2026-12-15T15:11:00.000,,DOT,Department of Transportation,Street Light Condition,Street Light Out,,,QUEENS,QUEENS,Open
 71488491,2026-12-15T15:10:55.000,,DSNY,Department of Sanitation,Dirty Condition,Dirt or Gravel,Street,71 AVENUE,QUEENS,FOREST HILLS,In Progress
 71481716,2026-12-15T15:10:52.000,2026-12-15T15:53:24.000,NYPD,New York City Police Department,Blocked Driveway,Partial Access,Street/Sidewalk,VERMONT STREET,BROOKLYN,BROOKLYN,Closed
 71491903,2026-12-15T15:10:50.000,2026-12-15T18:52:23.000,DHS,Department of Homeless Services,Homeless Person Assistance,Non-Chronic,Street/Sidewalk,WEST 42 STREET,MANHATTAN,NEW YORK,Closed
@@ -4507,8 +4507,8 @@ unique_key,created_date,closed_date,agency,agency_name,complaint_type,descriptor
 71488603,2026-12-15T15:04:51.000,2026-12-15T20:40:23.000,NYPD,New York City Police Department,Noise - Vehicle,Car/Truck Horn,Street/Sidewalk,ROCKWOOD STREET,BRONX,,Closed
 71487328,2026-12-15T15:04:42.000,2026-12-15T15:27:06.000,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,65 STREET,BROOKLYN,BROOKLYN,Closed
 71486094,2026-12-15T15:04:39.000,,DOHMH,Department of Health and Mental Hygiene,Day Care,Day Care Facility,Public School,PACIFIC STREET,BROOKLYN,BROOKLYN,In Progress
-71482338,2026-12-15T15:04:34.000,2026-12-15T15:04:34.000,DOB,Department of Buildings,General Construction/Plumbing,Building Shaking/Vibrating/Structural Stability,,WEST   56 STREET,MANHATTAN,NEW YORK,Open
 71482394,2026-12-15T15:04:34.000,2026-12-15T15:04:34.000,DOB,Department of Buildings,Real Time Enforcement,Work Without A Permit - Occupied Multiple Dwelling,,7 AVENUE,MANHATTAN,NEW YORK,Open
+71482338,2026-12-15T15:04:34.000,2026-12-15T15:04:34.000,DOB,Department of Buildings,General Construction/Plumbing,Building Shaking/Vibrating/Structural Stability,,WEST   56 STREET,MANHATTAN,NEW YORK,Open
 71483131,2026-12-15T15:04:30.000,,DOT,Department of Transportation,Street Condition,Blocked - Construction,Street,3 AVENUE,MANHATTAN,NEW YORK,In Progress
 71484788,2026-12-15T15:04:08.000,,DPR,Department of Parks and Recreation,Dead/Dying Tree,Planted More Than 2 Years Ago,Street,ALEXANDER AVENUE,STATEN ISLAND,STATEN ISLAND,In Progress
 71484977,2026-12-15T15:04:04.000,2026-12-15T15:45:53.000,NYPD,New York City Police Department,Illegal Parking,Blocked Bike Lane,Street/Sidewalk,EAST 62 STREET,MANHATTAN,NEW YORK,Closed
@@ -4725,8 +4725,8 @@ unique_key,created_date,closed_date,agency,agency_name,complaint_type,descriptor
 71483974,2026-12-15T14:44:09.000,,HPD,Department of Housing Preservation and Development,Flooring/Stairs,Floor,Apartment,THROGS NECK EXPRESSWAY,BRONX,BRONX,In Progress
 71485424,2026-12-15T14:44:08.000,,HPD,Department of Housing Preservation and Development,Door/Window,Window Frame,Apartment,THROGS NECK EXPRESSWAY,BRONX,BRONX,In Progress
 71488301,2026-12-15T14:44:07.000,,HPD,Department of Housing Preservation and Development,Appliance,Electric/Gas Range,Apartment,THROGS NECK EXPRESSWAY,BRONX,BRONX,In Progress
-71487517,2026-12-15T14:44:00.000,2026-11-20T14:43:00.000,DOT,Department of Transportation,Street Light Condition,Street Light Out,,WASHINGTON SQUARE,MANHATTAN,NEW YORK,Pending
 71480912,2026-12-15T14:44:00.000,2026-12-15T15:45:00.000,DOT,Department of Transportation,Traffic Signal Condition,Controller,,,MANHATTAN,MANHATTAN,Closed
+71487517,2026-12-15T14:44:00.000,2026-11-20T14:43:00.000,DOT,Department of Transportation,Street Light Condition,Street Light Out,,WASHINGTON SQUARE,MANHATTAN,NEW YORK,Pending
 71486160,2026-12-15T14:43:30.000,,DOT,Department of Transportation,Street Sign - Missing,"No Parking, Standing, Stopping",Street,MARKET STREET,MANHATTAN,NEW YORK,In Progress
 71481836,2026-12-15T14:43:25.000,,DOT,Department of Transportation,Sidewalk Condition,Broken Sidewalk,Sidewalk,107 AVENUE,QUEENS,SOUTH RICHMOND HILL,In Progress
 71490809,2026-12-15T14:43:24.000,,DSNY,Department of Sanitation,Dirty Condition,Trash,Sidewalk,WEST 140 STREET,MANHATTAN,NEW YORK,In Progress
@@ -4745,8 +4745,8 @@ unique_key,created_date,closed_date,agency,agency_name,complaint_type,descriptor
 71482345,2026-12-15T14:42:00.000,,DSNY,Department of Sanitation,Graffiti,Graffiti,Residential,66 PLACE,QUEENS,RIDGEWOOD,Open
 71481099,2026-12-15T14:41:56.000,,HPD,Department of Housing Preservation and Development,General,Bell/Buzzer/Intercom,Apartment,CLAY AVENUE,BRONX,BRONX,In Progress
 71481924,2026-12-15T14:41:56.000,,DPR,Department of Parks and Recreation,Damaged Tree,Branch or Limb Has Fallen Down,Street,CROWN STREET,BROOKLYN,BROOKLYN,In Progress
-71484052,2026-12-15T14:41:31.000,,HPD,Department of Housing Preservation and Development,Water Leak,Heavy Flow,Apartment,35 STREET,QUEENS,ASTORIA,In Progress
 71485379,2026-12-15T14:41:31.000,,HPD,Department of Housing Preservation and Development,Heat/Hot Water,Entire Building,Apartment,35 STREET,QUEENS,ASTORIA,In Progress
+71484052,2026-12-15T14:41:31.000,,HPD,Department of Housing Preservation and Development,Water Leak,Heavy Flow,Apartment,35 STREET,QUEENS,ASTORIA,In Progress
 71487414,2026-12-15T14:41:22.000,2026-12-15T18:35:52.000,NYPD,New York City Police Department,Noise - Street/Sidewalk,Loud Talking,Street/Sidewalk,8 STREET,BROOKLYN,BROOKLYN,Closed
 71485497,2026-12-15T14:41:13.000,,HPD,Department of Housing Preservation and Development,Water Leak,Heavy Flow,Apartment,ELDERT LANE,BROOKLYN,BROOKLYN,In Progress
 71491362,2026-12-15T14:41:13.000,,HPD,Department of Housing Preservation and Development,Paint/Plaster,Ceiling,Apartment,ELDERT LANE,BROOKLYN,BROOKLYN,In Progress
@@ -4814,8 +4814,8 @@ unique_key,created_date,closed_date,agency,agency_name,complaint_type,descriptor
 71487548,2026-12-15T14:35:24.000,,DOHMH,Department of Health and Mental Hygiene,Food Poisoning,1 or 2,Restaurant/Bar/Deli/Bakery,BROADWAY,QUEENS,ELMHURST,In Progress
 71491517,2026-12-15T14:35:23.000,2026-12-15T16:12:57.000,NYPD,New York City Police Department,Illegal Parking,Posted Parking Sign Violation,Street/Sidewalk,NEWBOLD AVENUE,BRONX,BRONX,Closed
 71482742,2026-12-15T14:35:11.000,,HPD,Department of Housing Preservation and Development,Plumbing,Water Supply,Building-Wide,OCEAN AVENUE,BROOKLYN,BROOKLYN,In Progress
-71480926,2026-12-15T14:35:00.000,,DOT,Department of Transportation,Traffic Signal Condition,Veh Signal Lamp,,,QUEENS,QUEENS,Open
 71482334,2026-12-15T14:35:00.000,,DOT,Department of Transportation,Traffic Signal Condition,Pedestrian Signal,,,QUEENS,QUEENS,Open
+71480926,2026-12-15T14:35:00.000,,DOT,Department of Transportation,Traffic Signal Condition,Veh Signal Lamp,,,QUEENS,QUEENS,Open
 71487353,2026-12-15T14:34:50.000,2026-12-15T20:12:42.000,NYPD,New York City Police Department,Noise - Vehicle,Car/Truck Horn,Street/Sidewalk,OCEAN AVENUE,BROOKLYN,BROOKLYN,Closed
 71484768,2026-12-15T14:34:47.000,,DOHMH,Department of Health and Mental Hygiene,Rodent,Condition Attracting Rodents,3+ Family Apt. Building,MANHATTAN AVENUE,MANHATTAN,NEW YORK,In Progress
 71488213,2026-12-15T14:34:43.000,,HPD,Department of Housing Preservation and Development,General,Cabinet,Apartment,WEST 175 STREET,MANHATTAN,NEW YORK,In Progress
@@ -4841,9 +4841,9 @@ unique_key,created_date,closed_date,agency,agency_name,complaint_type,descriptor
 71489131,2026-12-15T14:33:20.000,2026-12-15T19:40:26.000,NYPD,New York City Police Department,Abandoned Vehicle,With License Plate,Street/Sidewalk,6 AVENUE,QUEENS,COLLEGE POINT,Closed
 71483188,2026-12-15T14:33:09.000,2026-12-15T15:51:57.000,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,ELLERY STREET,BROOKLYN,BROOKLYN,Closed
 71483089,2026-12-15T14:33:01.000,2026-12-15T16:15:58.000,NYPD,New York City Police Department,Illegal Parking,Posted Parking Sign Violation,Street/Sidewalk,84 STREET,BROOKLYN,BROOKLYN,Closed
+71485187,2026-12-15T14:33:00.000,,DOT,Department of Transportation,Traffic Signal Condition,Pedestrian Signal,,,QUEENS,QUEENS,Open
 71483701,2026-12-15T14:33:00.000,2026-12-16T00:45:00.000,DOT,Department of Transportation,Street Condition,Pothole,,MAC DOUGAL STREET,MANHATTAN,MANHATTAN,Closed
 71482330,2026-12-15T14:33:00.000,,DOT,Department of Transportation,Traffic Signal Condition,Veh Signal Lamp,,,QUEENS,QUEENS,Open
-71485187,2026-12-15T14:33:00.000,,DOT,Department of Transportation,Traffic Signal Condition,Pedestrian Signal,,,QUEENS,QUEENS,Open
 71490622,2026-12-15T14:32:55.000,2026-12-15T15:34:51.000,NYPD,New York City Police Department,Noise - Residential,Rooftop Activity,Residential Building/House,31 AVENUE,QUEENS,ASTORIA,Closed
 71485700,2026-12-15T14:32:43.000,,DEP,Department of Environmental Protection,Lead,Lead Kit,Residential Building,183 STREET,QUEENS,HOLLIS,In Progress
 71486747,2026-12-15T14:32:39.000,,HPD,Department of Housing Preservation and Development,Heat/Hot Water,Entire Building,Building-Wide,MARCY PLACE,BRONX,BRONX,In Progress
@@ -4879,8 +4879,8 @@ unique_key,created_date,closed_date,agency,agency_name,complaint_type,descriptor
 71481896,2026-12-15T14:30:23.000,2026-12-15T14:30:23.000,DOB,Department of Buildings,Elevator,Elevator - Single Device On Property/No Alternate Service,,ANDERSON AVENUE,BRONX,BRONX,Open
 71488895,2026-12-15T14:30:23.000,2026-12-15T14:30:23.000,DOB,Department of Buildings,General Construction/Plumbing,Vent/Exhaust - Illegal/Improper,,GIFFORDS LANE,STATEN ISLAND,STATEN ISLAND,Open
 71488979,2026-12-15T14:30:04.000,2026-12-15T15:58:50.000,DOT,Department of Transportation,Broken Parking Meter,Coin or Card Did Not Register,Street,RIVERDALE AVENUE,BRONX,,Closed
-71490916,2026-12-15T14:30:00.000,2026-12-15T18:10:00.000,DOT,Department of Transportation,Traffic Signal Condition,Veh Sgnl Mult Lamps,,,QUEENS,QUEENS,Closed
 71480934,2026-12-15T14:30:00.000,,DOT,Department of Transportation,Traffic Signal Condition,Veh Signal Lamp,,,QUEENS,QUEENS,Open
+71490916,2026-12-15T14:30:00.000,2026-12-15T18:10:00.000,DOT,Department of Transportation,Traffic Signal Condition,Veh Sgnl Mult Lamps,,,QUEENS,QUEENS,Closed
 71490911,2026-12-15T14:30:00.000,,DOT,Department of Transportation,Traffic Signal Condition,Veh Signal Visor,,,QUEENS,QUEENS,Open
 71491886,2026-12-15T14:29:58.000,,DOHMH,Department of Health and Mental Hygiene,Food Poisoning,1 or 2,Restaurant/Bar/Deli/Bakery,168 STREET,QUEENS,,In Progress
 71481610,2026-12-15T14:29:52.000,2026-12-15T14:56:39.000,NYPD,New York City Police Department,Illegal Parking,Posted Parking Sign Violation,Street/Sidewalk,EAST 59 STREET,BROOKLYN,,Closed
@@ -4918,8 +4918,8 @@ unique_key,created_date,closed_date,agency,agency_name,complaint_type,descriptor
 71486103,2026-12-15T14:27:22.000,2026-12-15T14:27:22.000,DOB,Department of Buildings,Building/Use,Zoning - Non-Conforming/Illegal Vehicle Storage,,EARHART LANE,BRONX,BRONX,Open
 71484985,2026-12-15T14:27:02.000,,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,WEST 83 STREET,MANHATTAN,NEW YORK,In Progress
 71486379,2026-12-15T14:26:59.000,2026-12-15T14:38:26.000,NYPD,New York City Police Department,Non-Emergency Police Matter,Other (complaint details),Street/Sidewalk,BROADWAY,MANHATTAN,NEW YORK,Closed
-71484076,2026-12-15T14:26:58.000,,HPD,Department of Housing Preservation and Development,Unsanitary Condition,Pests,Apartment,HAWTHORNE STREET,BROOKLYN,BROOKLYN,In Progress
 71486948,2026-12-15T14:26:58.000,,HPD,Department of Housing Preservation and Development,Unsanitary Condition,Pests,Apartment,WEST 165 STREET,MANHATTAN,NEW YORK,In Progress
+71484076,2026-12-15T14:26:58.000,,HPD,Department of Housing Preservation and Development,Unsanitary Condition,Pests,Apartment,HAWTHORNE STREET,BROOKLYN,BROOKLYN,In Progress
 71489862,2026-12-15T14:26:57.000,,HPD,Department of Housing Preservation and Development,Plumbing,Toilet,Apartment,WEST 165 STREET,MANHATTAN,NEW YORK,In Progress
 71489965,2026-12-15T14:26:50.000,,DEP,Department of Environmental Protection,Water Maintenance,No Water,N/A,BEACH 31 STREET,QUEENS,FAR ROCKAWAY,In Progress
 71491271,2026-12-15T14:26:40.000,,HPD,Department of Housing Preservation and Development,Unsanitary Condition,Mold,Apartment,EAST 199 STREET,BRONX,BRONX,In Progress
@@ -4978,8 +4978,8 @@ unique_key,created_date,closed_date,agency,agency_name,complaint_type,descriptor
 71491111,2026-12-15T14:21:26.000,,HPD,Department of Housing Preservation and Development,General,Bell/Buzzer/Intercom,Apartment,WEST FARMS ROAD,BRONX,BRONX,In Progress
 71482677,2026-12-15T14:21:25.000,,HPD,Department of Housing Preservation and Development,Unsanitary Condition,Mold,Apartment,WEST FARMS ROAD,BRONX,BRONX,In Progress
 71491247,2026-12-15T14:21:24.000,,HPD,Department of Housing Preservation and Development,Unsanitary Condition,Pests,Apartment,WEST FARMS ROAD,BRONX,BRONX,In Progress
-71483514,2026-12-15T14:21:23.000,2026-12-15T18:55:29.000,NYPD,New York City Police Department,Abandoned Vehicle,With License Plate,Street/Sidewalk,VICTORY BOULEVARD,STATEN ISLAND,STATEN ISLAND,Closed
 71481283,2026-12-15T14:21:23.000,,HPD,Department of Housing Preservation and Development,Unsanitary Condition,Pests,Apartment,WEST FARMS ROAD,BRONX,BRONX,In Progress
+71483514,2026-12-15T14:21:23.000,2026-12-15T18:55:29.000,NYPD,New York City Police Department,Abandoned Vehicle,With License Plate,Street/Sidewalk,VICTORY BOULEVARD,STATEN ISLAND,STATEN ISLAND,Closed
 71485569,2026-12-15T14:21:23.000,,HPD,Department of Housing Preservation and Development,Unsanitary Condition,Pests,Apartment,WEST FARMS ROAD,BRONX,BRONX,In Progress
 71486386,2026-12-15T14:21:23.000,2026-12-15T14:53:53.000,NYPD,New York City Police Department,Illegal Parking,Posted Parking Sign Violation,Street/Sidewalk,EAST 69 STREET,MANHATTAN,NEW YORK,Closed
 71491087,2026-12-15T14:21:17.000,,HPD,Department of Housing Preservation and Development,Heat/Hot Water,Entire Building,Building-Wide,BEDFORD AVENUE,BROOKLYN,BROOKLYN,In Progress
